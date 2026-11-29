@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:42:55Z",
+ "updated": "2026-11-29T12:50:39Z",
  "offers": [
   {
    "offerId": "18530073766",
@@ -3416,7 +3416,7 @@
     "4": 0,
     "5": 1
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "18718015124",
@@ -6510,7 +6510,7 @@
     "4": 0,
     "5": 5
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17780180598",
@@ -6578,7 +6578,7 @@
     "4": 0,
     "5": 5
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
   },
   {
    "offerId": "16003584463",
@@ -7975,23 +7975,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "18789000876",
-   "name": "Poduszka 70x80 100% bawełna 1600g HOTELOWA wysoka biała TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18789000876",
-   "sku": "LN097",
-   "avg": 4.92,
-   "reviews": 25,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 2,
-    "5": 23
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "17931116022",
    "name": "Kapcie klapki pantofle unisex rozm 40-43 przepuszczające powietrze otwarte",
    "shop": "toratex_pl",
@@ -8024,6 +8007,23 @@
     "5": 22
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "18789000876",
+   "name": "Poduszka 70x80 100% bawełna 1600g HOTELOWA wysoka biała TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18789000876",
+   "sku": "LN097",
+   "avg": 4.92,
+   "reviews": 26,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 24
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "19148281910",
@@ -8074,7 +8074,7 @@
     "4": 1,
     "5": 26
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17622515513",
@@ -8159,7 +8159,7 @@
     "4": 3,
     "5": 28
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18260334434",
@@ -8244,7 +8244,7 @@
     "4": 2,
     "5": 32
    },
-   "salesBand": "100+"
+   "salesBand": "50-99"
   },
   {
    "offerId": "17215776241",
