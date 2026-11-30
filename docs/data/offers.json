@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:07:13Z",
+ "updated": "2026-11-30T14:47:41Z",
  "offers": [
   {
    "offerId": "18530073766",
@@ -495,23 +495,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18741096955",
-   "name": "Kosz popielnica biała klasyczna na ŚMIECI odpady do domu biura TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18741096955",
-   "sku": "K10",
-   "avg": 0,
-   "reviews": 0,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 0
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "18724002626",
    "name": "Poszwa 180x200 na kołdrę 100% BAWEŁNA paski ADAMASZEK hotelowa zakładka",
    "shop": "toratex_pl",
@@ -577,7 +560,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18580968394",
@@ -1345,6 +1328,23 @@
    "salesBand": "0"
   },
   {
+   "offerId": "18316135328",
+   "name": "POŚCIEL 140x200 KOMPLET + 2 POSZEWKI 50X70 SUPER JAKOŚĆ HOTELOWA troczki",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18316135328",
+   "sku": "LN080",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "18316022354",
    "name": "Poszwa na kołdrę 180x200 hotelowa 100% BAWEŁNA zakładka biała TORA",
    "shop": "toratex_pl",
@@ -1605,6 +1605,23 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/18161399376",
    "sku": "LN068",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "18158414308",
+   "name": "POŚCIEL 160x200 KOMPLET + 2 POSZEWKI 70X80 SUPER JAKOŚĆ HOTELOWA zakładka",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18158414308",
+   "sku": "LN069",
    "avg": 0,
    "reviews": 0,
    "dist": {
@@ -2064,23 +2081,6 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/18032024484",
    "sku": "MS6",
-   "avg": 0,
-   "reviews": 0,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 0
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "18006733528",
-   "name": "POŚCIEL BAWEŁNIANA 140x200 KOMPLET + 2 poszewki 70x80 zestaw HOTELOWY zamek",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18006733528",
-   "sku": "LN044",
    "avg": 0,
    "reviews": 0,
    "dist": {
@@ -2744,6 +2744,23 @@
    "shop": "TORATEX",
    "url": "https://allegro.pl/oferta/16378272547",
    "sku": "LN068 SIMPLE",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "16371518276",
+   "name": "POŚCIEL 160X200 KOMPLET + 2 POSZEWKI 70x80 BAWEŁNIANA HOTELOWA BIAŁA SIMPLE",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/16371518276",
+   "sku": "LN069",
    "avg": 0,
    "reviews": 0,
    "dist": {
@@ -3742,23 +3759,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "18316135328",
-   "name": "POŚCIEL 140x200 KOMPLET + 2 POSZEWKI 50X70 SUPER JAKOŚĆ HOTELOWA troczki",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18316135328",
-   "sku": "LN080",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "18225371983",
    "name": "Materac 180x200 kieszeniowy z TOPEREM wytrzymały H3 wysokiej gęstości",
    "shop": "toratex_pl",
@@ -3791,23 +3791,6 @@
     "5": 1
    },
    "salesBand": "1-9"
-  },
-  {
-   "offerId": "18158414308",
-   "name": "POŚCIEL 160x200 KOMPLET + 2 POSZEWKI 70X80 SUPER JAKOŚĆ HOTELOWA zakładka",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18158414308",
-   "sku": "LN069",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "0"
   },
   {
    "offerId": "18158327925",
@@ -4065,11 +4048,11 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18006650301",
-   "name": "POŚCIEL BAWEŁNIANA 160x200 KOMPLET + 2 poszewki 50X70 JAKOŚĆ HOTELOWA zamek",
+   "offerId": "18006733528",
+   "name": "POŚCIEL BAWEŁNIANA 140x200 KOMPLET + 2 poszewki 70x80 zestaw HOTELOWY zamek",
    "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18006650301",
-   "sku": "LN041",
+   "url": "https://allegro.pl/oferta/18006733528",
+   "sku": "LN044",
    "avg": 5.0,
    "reviews": 1,
    "dist": {
@@ -4079,7 +4062,7 @@
     "4": 0,
     "5": 1
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "17993463878",
@@ -4266,7 +4249,7 @@
     "4": 0,
     "5": 1
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "17736747034",
@@ -4558,23 +4541,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "16371518276",
-   "name": "POŚCIEL 160X200 KOMPLET + 2 POSZEWKI 70x80 BAWEŁNIANA HOTELOWA BIAŁA SIMPLE",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/16371518276",
-   "sku": "LN069",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "16369717755",
    "name": "POŚCIEL 160X200 KOMPLET + 2 POSZEWKI 50X70 BAWEŁNIANA HOTELOWA SUPREME",
    "shop": "TORATEX",
@@ -4643,25 +4609,8 @@
    "salesBand": "0"
   },
   {
-   "offerId": "16360757474",
-   "name": "POŚCIEL 160X200 KOMPLET + 2 POSZEWKI 70X80 BAWEŁNIANA HOTELOWA SUPREME",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/16360757474",
-   "sku": "LN045",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "16360525373",
-   "name": "POŚCIEL 140X200 KOMPLET + 2 POSZEWKI 70X80 BAWEŁNIANA HOTELOWA SUPREME",
+   "name": "POŚCIEL BAWEŁNIANA 140x200 KOMPLET + 2 poszewki 70x80 hotelowa SUPREME",
    "shop": "TORATEX",
    "url": "https://allegro.pl/oferta/16360525373",
    "sku": "LN044 SUPREME",
@@ -4682,23 +4631,6 @@
    "shop": "TORATEX",
    "url": "https://allegro.pl/oferta/16360431242",
    "sku": "LN042",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "16360352523",
-   "name": "POŚCIEL BAWEŁNIANA 160X200 KOMPLET + 2 poszewki 50x70 hotelowa SUPREME",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/16360352523",
-   "sku": "LN041",
    "avg": 5.0,
    "reviews": 1,
    "dist": {
@@ -5235,7 +5167,7 @@
     "4": 0,
     "5": 2
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "18034887773",
@@ -5328,6 +5260,23 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/18031586195",
    "sku": "MSP6",
+   "avg": 5.0,
+   "reviews": 2,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+   },
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "18006650301",
+   "name": "POŚCIEL BAWEŁNIANA 160x200 KOMPLET + 2 poszewki 50X70 JAKOŚĆ HOTELOWA zamek",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18006650301",
+   "sku": "LN041",
    "avg": 5.0,
    "reviews": 2,
    "dist": {
@@ -5481,6 +5430,40 @@
    "shop": "TORATEX",
    "url": "https://allegro.pl/oferta/16416008504",
    "sku": "LN051 SUPREME",
+   "avg": 5.0,
+   "reviews": 2,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "16360757474",
+   "name": "POŚCIEL BAWEŁNIANA 160x200 zamek KOMPLET + 2 poszewki 70x80 hotelowa TORA",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/16360757474",
+   "sku": "LN045",
+   "avg": 5.0,
+   "reviews": 2,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "16360352523",
+   "name": "POŚCIEL BAWEŁNIANA 160X200 KOMPLET + 2 poszewki 50x70 hotelowa SUPREME",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/16360352523",
+   "sku": "LN041",
    "avg": 5.0,
    "reviews": 2,
    "dist": {
@@ -6051,7 +6034,7 @@
     "4": 0,
     "5": 4
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18823601749",
@@ -7173,7 +7156,7 @@
     "4": 1,
     "5": 10
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18744074975",
@@ -7530,7 +7513,7 @@
     "4": 0,
     "5": 15
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "17700905931",
@@ -8026,23 +8009,6 @@
    "salesBand": "10-49"
   },
   {
-   "offerId": "19148281910",
-   "name": "Poduszka hotelowa 50x70 CERTYFIKOWANA antyalergiczna BAWEŁNA 1300g TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19148281910",
-   "sku": "LN096",
-   "avg": 4.96,
-   "reviews": 26,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 1,
-    "5": 25
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "18466527307",
    "name": "Poszewka 50x70 – 100% Bawełna Certyfikowana, Antyalergiczna BALANCE",
    "shop": "toratex_pl",
@@ -8065,6 +8031,23 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/19148290022",
    "sku": "LN017",
+   "avg": 4.96,
+   "reviews": 27,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 26
+   },
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "19148281910",
+   "name": "Poduszka hotelowa 50x70 CERTYFIKOWANA antyalergiczna BAWEŁNA 1300g TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19148281910",
+   "sku": "LN096",
    "avg": 4.96,
    "reviews": 27,
    "dist": {
@@ -8145,23 +8128,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "17739542007",
-   "name": "Poszewka na poduszkę 40x40 jasiek oddychający materiał przeciw poceniu",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17739542007",
-   "sku": "LN009",
-   "avg": 4.91,
-   "reviews": 32,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 3,
-    "5": 29
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "18260334434",
    "name": "Poduszka do Spania 70x80 Hotelowa 1200g Miękka Sprężysta Komfortowa",
    "shop": "tora_official",
@@ -8209,6 +8175,23 @@
     "3": 0,
     "4": 1,
     "5": 31
+   },
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "17739542007",
+   "name": "Poszewka na poduszkę 40x40 jasiek oddychający materiał przeciw poceniu",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17739542007",
+   "sku": "LN009",
+   "avg": 4.91,
+   "reviews": 33,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 3,
+    "5": 30
    },
    "salesBand": "10-49"
   },
