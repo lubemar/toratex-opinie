@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:47:41Z",
+ "updated": "2026-12-01T05:20:34Z",
  "offers": [
   {
    "offerId": "18530073766",
@@ -2910,7 +2910,7 @@
   },
   {
    "offerId": "16361632902",
-   "name": "POŚCIEL 160X200 KOMPLET + 2 POSZEWKI 50X70 BAWEŁNIANA HOTELOWA BIAŁA SIMPLE",
+   "name": "POŚCIEL BAWEŁNIANA 160x200 zamek KOMPLET + 2 poszewki 50x70 hotelowa TORA",
    "shop": "TORATEX",
    "url": "https://allegro.pl/oferta/16361632902",
    "sku": "LN057 SIMPLE",
@@ -2927,7 +2927,7 @@
   },
   {
    "offerId": "16361163786",
-   "name": "POŚCIEL 140X200 KOMPLET + 2 POSZEWKI 50X70 BAWEŁNIANA HOTELOWA BIAŁA SIMPLE",
+   "name": "POŚCIEL BAWEŁNIANA 140x200 zamek KOMPLET + 2 poszewki 50x70 hotelowa TORA",
    "shop": "TORATEX",
    "url": "https://allegro.pl/oferta/16361163786",
    "sku": "LN056 SIMPLE",
@@ -8159,7 +8159,7 @@
     "4": 1,
     "5": 31
    },
-   "salesBand": "50-99"
+   "salesBand": "100+"
   },
   {
    "offerId": "16003362238",
