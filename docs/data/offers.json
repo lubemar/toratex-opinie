@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:20:34Z",
+ "updated": "2026-12-02T00:47:58Z",
  "offers": [
   {
    "offerId": "18530073766",
@@ -2192,7 +2192,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "17780242984",
@@ -3705,7 +3705,7 @@
     "4": 0,
     "5": 1
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18485863722",
@@ -3994,7 +3994,7 @@
     "4": 0,
     "5": 1
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "18031915979",
@@ -4257,23 +4257,6 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/17736747034",
    "sku": "LN137",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "19165069628",
-   "name": "POŚCIEL BAWEŁNIANA 200x200 KOMPLET + 2 poszewki 50x70 hotelowa SUPREME",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19165069628",
-   "sku": "LN043",
    "avg": 5.0,
    "reviews": 1,
    "dist": {
@@ -5527,40 +5510,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "18530793466",
-   "name": "Materac DUAL 90x200 H3 H4 Premium 30cm + TOPPER kieszeniowy dwustronny TORA",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18530793466",
-   "sku": "MD1",
-   "avg": 4.33,
-   "reviews": 3,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 1,
-    "4": 0,
-    "5": 2
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "17923269029",
-   "name": "Materac 90x200 H3 H4 Dwustronny Sprężynowo kieszeniowy Antyalergiczny 30 cm",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17923269029",
-   "sku": "MD1",
-   "avg": 4.33,
-   "reviews": 3,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 1,
-    "4": 0,
-    "5": 2
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "18364501983",
    "name": "Prześcieradło 220x250 Białe Hotelowe 100% Bawełna Wysoka Jakość Tradycyjne",
    "shop": "tora_official",
@@ -5728,7 +5677,7 @@
     "4": 0,
     "5": 3
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18091150199",
@@ -5986,18 +5935,35 @@
    "salesBand": "10-49"
   },
   {
-   "offerId": "18006705428",
-   "name": "POŚCIEL BAWEŁNIANA 200x200 KOMPLET + 2 poszewki 50x70 zestaw HOTELOWY zamek",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18006705428",
-   "sku": "LN043",
-   "avg": 4.75,
+   "offerId": "18530793466",
+   "name": "Materac DUAL 90x200 H3 H4 Premium 30cm + TOPPER kieszeniowy dwustronny TORA",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/18530793466",
+   "sku": "MD1",
+   "avg": 4.5,
    "reviews": 4,
    "dist": {
     "1": 0,
     "2": 0,
-    "3": 0,
-    "4": 1,
+    "3": 1,
+    "4": 0,
+    "5": 3
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "17923269029",
+   "name": "Materac 90x200 H3 H4 Dwustronny Sprężynowo kieszeniowy Antyalergiczny 30 cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17923269029",
+   "sku": "MD1",
+   "avg": 4.5,
+   "reviews": 4,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 0,
     "5": 3
    },
    "salesBand": "1-9"
@@ -7258,7 +7224,7 @@
     "4": 0,
     "5": 12
    },
-   "salesBand": "50-99"
+   "salesBand": "10-49"
   },
   {
    "offerId": "17993397850",
@@ -7530,7 +7496,7 @@
     "4": 1,
     "5": 14
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17188965317",
@@ -8040,7 +8006,7 @@
     "4": 1,
     "5": 26
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "19148281910",
@@ -8159,7 +8125,7 @@
     "4": 1,
     "5": 31
    },
-   "salesBand": "100+"
+   "salesBand": "50-99"
   },
   {
    "offerId": "16003362238",
@@ -8176,7 +8142,7 @@
     "4": 1,
     "5": 31
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17739542007",
@@ -8196,57 +8162,6 @@
    "salesBand": "10-49"
   },
   {
-   "offerId": "18256405995",
-   "name": "Poduszka Hotelowa 50x70 1000g 100% Bawełna Antyalergiczna",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18256405995",
-   "sku": "LN093",
-   "avg": 4.78,
-   "reviews": 36,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 1,
-    "4": 2,
-    "5": 32
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "17649306642",
-   "name": "Poduszka 50x70 antyalergiczna hotelowa na zamek KOMFORT SNU BAWEŁNA 1000g",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17649306642",
-   "sku": "LN093",
-   "avg": 4.78,
-   "reviews": 36,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 1,
-    "4": 2,
-    "5": 32
-   },
-   "salesBand": "100+"
-  },
-  {
-   "offerId": "17215776241",
-   "name": "PODUSZKA 50x70 BAWEŁNA ANTYALERGICZNA PIKOWANA PREMIUM HOTELOWA ZAMEK",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17215776241",
-   "sku": "LN093",
-   "avg": 4.78,
-   "reviews": 36,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 1,
-    "4": 2,
-    "5": 32
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "17607027219",
    "name": "Ręcznik 30x30 cm biały do rąk twarzy ciała 100% bawełna chłonny miękki SPA",
    "shop": "toratex_pl",
@@ -8260,6 +8175,57 @@
     "3": 0,
     "4": 2,
     "5": 34
+   },
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "18256405995",
+   "name": "Poduszka Hotelowa 50x70 1000g 100% Bawełna Antyalergiczna",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/18256405995",
+   "sku": "LN093",
+   "avg": 4.78,
+   "reviews": 37,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "5": 33
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "17649306642",
+   "name": "Poduszka 50x70 antyalergiczna hotelowa na zamek KOMFORT SNU BAWEŁNA 1000g",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17649306642",
+   "sku": "LN093",
+   "avg": 4.78,
+   "reviews": 37,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "5": 33
+   },
+   "salesBand": "50-99"
+  },
+  {
+   "offerId": "17215776241",
+   "name": "PODUSZKA 50x70 BAWEŁNA ANTYALERGICZNA PIKOWANA PREMIUM HOTELOWA ZAMEK",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/17215776241",
+   "sku": "LN093",
+   "avg": 4.78,
+   "reviews": 37,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "5": 33
    },
    "salesBand": "1-9"
   },
