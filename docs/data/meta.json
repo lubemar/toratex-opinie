@@ -1,13 +1,13 @@
 {
- "lastSuccess": "2026-12-02T00:47:58Z",
- "lastRun": "2026-12-02T00:44:08Z",
- "offersChecked": 508,
- "lastDeltas": 5,
+ "lastSuccess": "2026-12-03T03:21:10Z",
+ "lastRun": "2026-12-03T03:18:16Z",
+ "offersChecked": 509,
+ "lastDeltas": 2,
  "lastNewReviews": 0,
  "apifyUsage": [
   {
    "token": 1,
-   "usedUsd": 0.0,
+   "usedUsd": 0.01,
    "limitUsd": 5.0,
    "pct": 0.1
   }
