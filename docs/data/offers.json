@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:04:08Z",
+ "updated": "2026-12-04T14:35:03Z",
  "offers": [
   {
    "offerId": "18530073766",
@@ -466,23 +466,6 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/18815997717",
    "sku": "LN02KPG",
-   "avg": 0,
-   "reviews": 0,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 0
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "18813609780",
-   "name": "Kołdra 160x200 PUCHOWA 100% bawełna ANTYALERGICZNA naturalna TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18813609780",
-   "sku": "LN01KPG",
    "avg": 0,
    "reviews": 0,
    "dist": {
@@ -3453,6 +3436,23 @@
    "salesBand": "0"
   },
   {
+   "offerId": "18813609780",
+   "name": "Kołdra 160x200 PUCHOWA 100% bawełna ANTYALERGICZNA naturalna TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18813609780",
+   "sku": "LN01KPG",
+   "avg": 5.0,
+   "reviews": 1,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+   },
+   "salesBand": "1-9"
+  },
+  {
    "offerId": "18718015124",
    "name": "Materac 180x200 H3 H4 Dwustronny Sprężynowo kieszeniowy Antyalergiczny 30cm",
    "shop": "toratex_pl",
@@ -4728,23 +4728,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18527078837",
-   "name": "Prześcieradło 150x260 Białe Hotelowe 100% Bawełna 300TC Tradycyjne TORA",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18527078837",
-   "sku": "LN133",
-   "avg": 5.0,
-   "reviews": 2,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 2
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "18521546582",
    "name": "Materac 80x200 Sprężynowy Kieszeniowy Twardy 25cm 7 Stref Zdrowy Sen",
    "shop": "tora_official",
@@ -5340,23 +5323,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "17736819859",
-   "name": "Prześcieradło bez gumki 90x200 tradycyjne białe hotelowe 100% bawełna TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17736819859",
-   "sku": "LN133",
-   "avg": 5.0,
-   "reviews": 2,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 2
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "17706281284",
    "name": "Kołdra 200x200 LETNIA 100% bawełna ANTYALERGICZNA delikatna TORA",
    "shop": "toratex_pl",
@@ -5379,23 +5345,6 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/17700930382",
    "sku": "LN103",
-   "avg": 5.0,
-   "reviews": 2,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 2
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "17346757025",
-   "name": "PRZEŚCIERADŁO 150x260 TRADYCYJNE KLASYCZNE GŁADKIE MEGA WYTRZYMAŁE 300 PRAŃ",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17346757025",
-   "sku": "LN133",
    "avg": 5.0,
    "reviews": 2,
    "dist": {
@@ -6156,23 +6105,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18093892606",
-   "name": "Prześcieradło bez gumki 140x200 tradycyjne białe hotelowe 100% bawełna TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18093892606",
-   "sku": "LN135",
-   "avg": 5.0,
-   "reviews": 4,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 4
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "18075645076",
    "name": "Prześcieradło z gumką 140x200x25 gładkie 100% bawełna HOTELOWE trwałe TORA",
    "shop": "toratex_pl",
@@ -6297,23 +6229,6 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/17619514619",
    "sku": "LN034",
-   "avg": 5.0,
-   "reviews": 4,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 4
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "17189498153",
-   "name": "PRZEŚCIERADŁO 200x260 TRADYCYJNE KLASYCZNE BAWEŁNA GŁADKIE SUPREME",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17189498153",
-   "sku": "LN135",
    "avg": 5.0,
    "reviews": 4,
    "dist": {
