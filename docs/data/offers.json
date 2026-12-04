@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:21:10Z",
+ "updated": "2026-12-04T04:57:02Z",
  "offers": [
   {
    "offerId": "18530073766",
@@ -3025,7 +3025,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18075716510",
@@ -3349,6 +3349,23 @@
     "5": 1
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "19183917739",
+   "name": "Materac 140x200 Twardy H5 kieszeniowy sprężynowy Antyalergiczny TORA 30 cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19183917739",
+   "sku": "MR3",
+   "avg": 5.0,
+   "reviews": 1,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+   },
+   "salesBand": "0"
   },
   {
    "offerId": "19148283448",
@@ -4351,7 +4368,7 @@
     "4": 0,
     "5": 1
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "17332868600",
@@ -5983,7 +6000,7 @@
     "4": 0,
     "5": 3
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17923269029",
@@ -6018,6 +6035,40 @@
     "5": 4
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "19183923882",
+   "name": "Materac 120x200 średnio twardy KIESZENIOWY z TOPEREM Kaszmir wysoki 25cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19183923882",
+   "sku": "MCP2",
+   "avg": 5.0,
+   "reviews": 4,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 4
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19183891249",
+   "name": "Materac 120x200 SPRĘŻYNOWO KIESZENIOWY twardy 7 stref ANTYALERGICZNY 25cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19183891249",
+   "sku": "MTP2",
+   "avg": 5.0,
+   "reviews": 4,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 4
+   },
+   "salesBand": "0"
   },
   {
    "offerId": "19148286010",
@@ -7006,6 +7057,23 @@
    "salesBand": "1-9"
   },
   {
+   "offerId": "19183895269",
+   "name": "Materac 90x200 cm TWARDY H4 sprężynowy kieszeniowy Antyalergiczny TORA 20cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19183895269",
+   "sku": "MT1",
+   "avg": 5.0,
+   "reviews": 9,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 9
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "19003863746",
    "name": "Poszewka na poduszkę 40x40 HOTELOWA jasiek bawełna/mikrofibra TORA",
    "shop": "toratex_pl",
@@ -7445,7 +7513,7 @@
     "4": 0,
     "5": 14
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18256249740",
@@ -7658,13 +7726,13 @@
    "url": "https://allegro.pl/oferta/18188079725",
    "sku": "LN035",
    "avg": 5.0,
-   "reviews": 19,
+   "reviews": 20,
    "dist": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 0,
-    "5": 19
+    "5": 20
    },
    "salesBand": "0"
   },
@@ -7675,49 +7743,15 @@
    "url": "https://allegro.pl/oferta/18744050657",
    "sku": "ZEST-X10LN035",
    "avg": 5.0,
-   "reviews": 19,
+   "reviews": 20,
    "dist": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 0,
-    "5": 19
+    "5": 20
    },
    "salesBand": "0"
-  },
-  {
-   "offerId": "17615651795",
-   "name": "Ręcznik kąpielowy 50x100 plażowy 100% BAWEŁNA mega gruby MIĘKKI trwały SPA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17615651795",
-   "sku": "LN035",
-   "avg": 5.0,
-   "reviews": 19,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 19
-   },
-   "salesBand": "10-49"
-  },
-  {
-   "offerId": "17533193438",
-   "name": "RĘCZNIK 50x100 KĄPIELOWY MIĘKKI DUŻY 100% BAWEŁNA SPA HOTELOWY 610GSM",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17533193438",
-   "sku": "ZEST-LN035-2",
-   "avg": 5.0,
-   "reviews": 19,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 19
-   },
-   "salesBand": "1-9"
   },
   {
    "offerId": "17736860426",
@@ -7737,6 +7771,40 @@
    "salesBand": "50-99"
   },
   {
+   "offerId": "17615651795",
+   "name": "Ręcznik kąpielowy 50x100 plażowy 100% BAWEŁNA mega gruby MIĘKKI trwały SPA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17615651795",
+   "sku": "LN035",
+   "avg": 5.0,
+   "reviews": 20,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 20
+   },
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "17533193438",
+   "name": "RĘCZNIK 50x100 KĄPIELOWY MIĘKKI DUŻY 100% BAWEŁNA SPA HOTELOWY 610GSM",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/17533193438",
+   "sku": "ZEST-LN035-2",
+   "avg": 5.0,
+   "reviews": 20,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 20
+   },
+   "salesBand": "1-9"
+  },
+  {
    "offerId": "18952633104",
    "name": "Poszewka na poduszkę 50x70 ANTYALERGICZNA 100% bawełna TORA",
    "shop": "toratex_pl",
@@ -7751,7 +7819,7 @@
     "4": 1,
     "5": 20
    },
-   "salesBand": "50-99"
+   "salesBand": "100+"
   },
   {
    "offerId": "18187585355",
@@ -8125,7 +8193,7 @@
     "4": 1,
     "5": 31
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "17702908317",
@@ -8576,13 +8644,13 @@
    "url": "https://allegro.pl/oferta/18602651799",
    "sku": "LN001KP",
    "avg": 4.96,
-   "reviews": 79,
+   "reviews": 81,
    "dist": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 3,
-    "5": 76
+    "5": 78
    },
    "salesBand": "0"
   },
@@ -8593,13 +8661,13 @@
    "url": "https://allegro.pl/oferta/18602647349",
    "sku": "LN001KP",
    "avg": 4.96,
-   "reviews": 79,
+   "reviews": 81,
    "dist": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 3,
-    "5": 76
+    "5": 78
    },
    "salesBand": "0"
   },
@@ -8610,13 +8678,13 @@
    "url": "https://allegro.pl/oferta/17898750810",
    "sku": "LN001KP",
    "avg": 4.96,
-   "reviews": 79,
+   "reviews": 81,
    "dist": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 3,
-    "5": 76
+    "5": 78
    },
    "salesBand": "1-9"
   },
@@ -8627,13 +8695,13 @@
    "url": "https://allegro.pl/oferta/17898747895",
    "sku": "LN001KP",
    "avg": 4.96,
-   "reviews": 79,
+   "reviews": 81,
    "dist": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 3,
-    "5": 76
+    "5": 78
    },
    "salesBand": "10-49"
   },
@@ -8652,7 +8720,7 @@
     "4": 2,
     "5": 94
    },
-   "salesBand": "10-49"
+   "salesBand": "50-99"
   }
  ]
 }
