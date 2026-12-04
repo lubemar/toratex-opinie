@@ -2,8 +2,11 @@
 """
 Monitoring opinii produktowych Allegro (TORATEX).
 Tier 1: delta tracking przez Allegro API (darmowe).
-Tier 2: targeted scraping przez Apify — tylko oferty ze zmianą ratingu.
-Alerty e-mail: negatywne opinie, awarie tokenów, kredyt Apify, digest poniedziałkowy.
+Tier 2: targeted scraping przez Apify — tylko produkty ze zmianą ratingu.
+         Zmiany trafiają do kolejki (data/pending.json), scrape raz dziennie wieczorem
+         (oszczędność kredytu). Aktor: memo23/allegro-scraper (tryb productReviews).
+Alerty e-mail: negatywne opinie, awarie tokenów, kredyt Apify, puste wyniki aktora,
+digest poniedziałkowy.
 """
 import datetime as dt
 import hashlib
@@ -16,6 +19,7 @@ import sys
 import time
 from email.mime.text import MIMEText
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import requests
 from requests.adapters import HTTPAdapter, Retry
@@ -31,18 +35,29 @@ PUB = ROOT / "docs" / "data"        # dane publiczne dla dashboardu
 
 ENV = os.environ.get
 
+# login = nazwa konta na Allegro (pole sellerLogin w wynikach aktora) — po nim
+# przypisujemy opinię do sklepu. Opinie z innych loginów (obcy sprzedawcy) odrzucamy.
 SHOPS = [
-    {"key": "tora_official", "secret_name": "ALLEGRO_REFRESH_TOKEN_TORA"},
-    {"key": "toratex_pl", "secret_name": "ALLEGRO_REFRESH_TOKEN_TORATEX"},
-    {"key": "TORATEX", "secret_name": "ALLEGRO_REFRESH_TOKEN_BIURO"},
+    {"key": "tora_official", "secret_name": "ALLEGRO_REFRESH_TOKEN_TORA", "login": "Tora_official"},
+    {"key": "toratex_pl", "secret_name": "ALLEGRO_REFRESH_TOKEN_TORATEX", "login": "Toratex_pl"},
+    {"key": "TORATEX", "secret_name": "ALLEGRO_REFRESH_TOKEN_BIURO", "login": "Toratex"},
 ]
+LOGIN_TO_SHOP = {s["login"].lower(): s["key"] for s in SHOPS}
 
 PROJEKT = "OPINIE dashboard (Claude)"
 NEGATIVE_THRESHOLD = 3
 _RATING_DEBUGGED = False
 _OFFER_DEBUGGED = False
+_PRODUCT_DEBUGGED = False
 ROTATION_WARN_DAYS = 75   # ostrzeżenie, gdy rotacja refresh tokena nie działa tyle dni
 APIFY_CREDIT_WARN = 0.80  # alert przy 80% zużycia miesięcznego kredytu
+
+# Tier 2 raz dziennie: pierwszy przebieg po TIER2_HOUR (czas PL) albo gdy kolejka
+# czeka dłużej niż TIER2_MAX_WAIT_H (np. gdy wieczorem GitHub nie odpalił przebiegu).
+TIER2_HOUR = 17
+TIER2_MAX_WAIT_H = 26
+REVIEWS_ACTOR = "memo23/allegro-scraper"
+TOKENS = {}  # access tokeny Allegro z bieżącego przebiegu (tylko w pamięci)
 
 
 # ---------------------------------------------------------------- narzędzia
@@ -275,6 +290,30 @@ def fetch_rating(token, offer_id):
     return {"avg": round(avg or 0, 2), "total": int(total), "dist": dist}
 
 
+def fetch_product_id(token, offer_id):
+    """ID produktu katalogowego Allegro dla oferty (darmowe API). Opinie na Allegro
+    są przypięte do PRODUKTU, wspólne dla wszystkich naszych ofert tego produktu —
+    dzięki temu pytamy aktora raz na produkt, a nie raz na ofertę."""
+    try:
+        r = SESSION.get(f"https://api.allegro.pl/sale/product-offers/{offer_id}",
+                        headers=allegro_headers(token), timeout=30)
+        if r.status_code != 200:
+            return None
+        j = r.json()
+        global _PRODUCT_DEBUGGED
+        ps = j.get("productSet") or []
+        pid = None
+        if ps and isinstance(ps[0], dict):
+            pid = (ps[0].get("product") or {}).get("id")
+        if not _PRODUCT_DEBUGGED:
+            _PRODUCT_DEBUGGED = True
+            log(f"PRODUCT ID (oferta {offer_id}): {pid}")
+        return str(pid) if pid else None
+    except Exception as e:
+        log(f"productId dla {offer_id}: blad {e}")
+        return None
+
+
 # ---------------------------------------------------------------- Tier 1: delta
 
 def collect_current_state(meta, alerts):
@@ -285,6 +324,7 @@ def collect_current_state(meta, alerts):
     for shop in SHOPS:
         try:
             token = refresh_allegro_token(shop, meta)
+            TOKENS[shop["key"]] = token
             offers = fetch_offers(token)
             log(f"{shop['key']}: {len(offers)} aktywnych ofert")
             global _OFFER_DEBUGGED
@@ -424,21 +464,24 @@ def run_actor(actor, token, payload, timeout_s=1500, actor_timeout=600):
 
 CHUNK_SIZE = 25  # ofert na jeden run aktora — Allegro blokuje masowe wejscia, wiec male paczki
 
-def apify_scrape(urls, alerts, full=False):
-    """Scrapuje opinie partiami (CHUNK_SIZE ofert/run). Tolerancja czesciowych bledow:
+def apify_scrape(urls, alerts):
+    """Scrapuje opinie partiami (CHUNK_SIZE produktow/run). Tolerancja czesciowych bledow:
     jedna paczka padnie -> reszta leci dalej, zebrane opinie sie zapisuja.
-    Fallback na drugi token przy braku kredytu. Zwraca (items, liczba_nieudanych_paczek).
+    Fallback na drugi token przy braku kredytu. Zwraca (items, lista_url_z_nieudanych_paczek).
 
-    full=True (backfill): bez limitu opinii na produkt - komplet.
-    full=False (codziennie): limit maxReviewsPerProduct z apify_input.json.
+    Zawsze komplet opinii produktu (maxReviewsPerProduct=0): aktor zwraca opinie
+    w kolejnosci Allegro, nie od najnowszych — limit gubilby nowe opinie.
     """
-    actor = (ENV("APIFY_ACTOR_ID") or "e-commerce/allegro-reviews-scraper").replace("/", "~")
+    # Uwaga: stara zmienna APIFY_ACTOR_ID celowo ignorowana (wskazywala na zepsutego
+    # aktora e-commerce/allegro-reviews-scraper, ktory od 28.10.2026 zwraca 0 wynikow).
+    actor = (ENV("APIFY_REVIEWS_ACTOR") or REVIEWS_ACTOR).replace("/", "~")
     template = load_json(ROOT / "apify_input.json", {})
     urls_key = template.pop("__urlsKey", "startUrls")
     urls_format = template.pop("__urlsFormat", "objects")
     base = dict(template)
-    if full:
-        base.pop("maxReviewsPerProduct", None)
+    base.setdefault("dataType", "productReviews")
+    base.setdefault("maxItemsPerQuery", 1)
+    base["maxReviewsPerProduct"] = 0
 
     tokens = apify_tokens()
     if not tokens:
@@ -446,7 +489,7 @@ def apify_scrape(urls, alerts, full=False):
 
     urls = list(urls)
     chunks = [urls[i:i + CHUNK_SIZE] for i in range(0, len(urls), CHUNK_SIZE)]
-    all_items, failed = [], 0
+    all_items, failed, failed_urls = [], 0, []
     credit_dead = set()  # tokeny bez kredytu — nie probujemy ich ponownie
 
     for ci, chunk in enumerate(chunks, start=1):
@@ -475,9 +518,12 @@ def apify_scrape(urls, alerts, full=False):
                 break  # blad nie-kredytowy: nie probuj innego tokena dla tej paczki
         if not ok:
             failed += 1
+            failed_urls.extend(chunk)
         if len(credit_dead) == len(tokens):
             log("Wszystkie tokeny Apify bez kredytu — przerywam dalsze paczki")
-            failed += len(chunks) - ci
+            for rest in chunks[ci:]:
+                failed += 1
+                failed_urls.extend(rest)
             break
 
     if not all_items and failed:
@@ -485,7 +531,7 @@ def apify_scrape(urls, alerts, full=False):
     if failed:
         log(f"Apify: {failed}/{len(chunks)} paczek nieudanych, "
             f"{len(all_items)} itemow zebranych mimo to")
-    return all_items, failed
+    return all_items, failed_urls
 
 
 # ----------------------------------------------------- normalizacja opinii
@@ -510,86 +556,147 @@ def extract_offer_id(item):
     return None
 
 
-def normalize_review(item, offer_lookup):
-    """Schemat aktora e-commerce/allegro-reviews-scraper (zweryfikowany 06.2026):
-    id, author{name}, opinion, rating{label,percentage}, pros, cons, createdAt,
-    productTitle, url, seller{login}. Parsowanie pozostaje defensywne na wypadek zmian."""
-    oid = extract_offer_id(item)
+def _clean(v):
+    """None / 'null' -> ''."""
+    if v is None:
+        return ""
+    s = str(v).strip()
+    return "" if s.lower() in ("null", "none") else s
+
+
+def _norm_date(s):
+    """'2025-12-03 20:28:02 UTC' -> '2025-12-03T20:28:02Z' (format czytelny dla dashboardu)."""
+    s = _clean(s)
+    m = re.match(r"^(\d{4}-\d\d-\d\d)[ T](\d\d:\d\d:\d\d)(?:\.\d+)?\s*(?:UTC|Z)?$", s)
+    return f"{m.group(1)}T{m.group(2)}Z" if m else s
+
+
+def pick_offer(queried_oid, review_shop, sku, group_offers, offer_lookup):
+    """Opinia jest przypieta do produktu, a aktor podaje tylko oferte, o ktora pytalismy.
+    Wybieramy nasza oferte tego produktu w sklepie, w ktorym wystawiono opinie:
+    1) oferta z tej samej grupy produktu, 2) oferta z tym samym LN, 3) oferta pytana."""
+    if review_shop:
+        for oid in group_offers or []:
+            if offer_lookup.get(oid, {}).get("shop") == review_shop:
+                return oid
+        if sku:
+            for oid, c in offer_lookup.items():
+                if c.get("shop") == review_shop and (c.get("sku") or "") == sku:
+                    return oid
+    return queried_oid
+
+
+def normalize_review(item, offer_lookup, groups_by_offer=None):
+    """Schemat aktora memo23/allegro-scraper, dataType=productReviews (zweryfikowany 04.12.2026):
+    reviewId, author (np. 'r...9'), text, pros, cons, rating (1-5), createdAt, offerId
+    (= oferta, o ktora pytalismy), productId, sellerLogin (konto, na ktorym wystawiono opinie).
+    Parsowanie defensywne — obsluguje tez stary schemat (id, opinion, author{name}).
+    Zwraca None dla opinii z obcego konta."""
+    queried = extract_offer_id(item)
 
     rating_raw = _pick(item, ["rating", "score", "stars", "ratingValue"])
     if isinstance(rating_raw, dict):
         rating_raw = (rating_raw.get("label") or rating_raw.get("value")
                       or rating_raw.get("rating") or rating_raw.get("score"))
-    try:
-        rating = float(str(rating_raw).replace(",", ".")) if rating_raw is not None else None
-    except (ValueError, TypeError):
-        rating = None
+    rating = None
+    if rating_raw is not None:
+        m = re.search(r"\d+(?:[.,]\d+)?", str(rating_raw))  # obsluguje tez '5/5'
+        rating = float(m.group(0).replace(",", ".")) if m else None
 
     author_raw = _pick(item, ["author", "user", "username", "login", "reviewer", "buyer"]) or ""
     if isinstance(author_raw, dict):
         author_raw = author_raw.get("name") or author_raw.get("login") or ""
 
-    content = _pick(item, ["opinion", "content", "text", "comment", "review", "description"]) or ""
-    date = _pick(item, ["createdAt", "date", "publishedAt", "creationDate", "reviewDate"]) or ""
-    pros = _pick(item, ["pros", "advantages", "positives"]) or ""
-    cons = _pick(item, ["cons", "disadvantages", "negatives"]) or ""
+    content = _clean(_pick(item, ["text", "opinion", "content", "comment", "review", "description"]))
+    date = _norm_date(_pick(item, ["createdAt", "date", "publishedAt", "creationDate", "reviewDate"]))
+    pros = _clean(_pick(item, ["pros", "advantages", "positives"]))
+    cons = _clean(_pick(item, ["cons", "disadvantages", "negatives"]))
 
+    # sklep: z konta, na ktorym wystawiono opinie (sellerLogin); obce konta odrzucamy
+    seller = item.get("sellerLogin")
+    if isinstance(item.get("seller"), dict):
+        seller = seller or item["seller"].get("login")
+    review_shop = ""
+    if seller:
+        review_shop = LOGIN_TO_SHOP.get(str(seller).lower(), "")
+        if not review_shop:
+            return None
+
+    qinfo = offer_lookup.get(queried, {})
+    oid = pick_offer(queried, review_shop, qinfo.get("sku", ""),
+                     (groups_by_offer or {}).get(queried), offer_lookup)
     info = offer_lookup.get(oid, {})
     name = info.get("name") or str(item.get("productTitle") or "")[:90]
 
-    rid = item.get("id")
+    rid = item.get("reviewId") or item.get("id")
     if not rid:
         rid = hashlib.sha1(f"{oid}|{author_raw}|{date}|{content}".encode()).hexdigest()[:16]
 
     return {
         "id": str(rid), "offerId": oid,
-        "offerName": name, "shop": info.get("shop", ""),
+        "offerName": name, "shop": review_shop or info.get("shop", ""),
         "url": info.get("url", f"https://allegro.pl/oferta/{oid}" if oid else ""),
-        "rating": rating, "content": str(content).strip(),
-        "author": str(author_raw), "date": str(date),
-        "pros": str(pros), "cons": str(cons),
+        "rating": rating, "content": content,
+        "author": str(author_raw), "date": date,
+        "pros": pros, "cons": cons,
         "sku": info.get("sku", ""), "ean": info.get("ean", ""),
     }
 
 
-def merge_reviews(stored, scraped_items, offer_lookup, requested_ids):
+def merge_reviews(stored, scraped_items, offer_lookup, groups_by_offer=None):
     """
     Dopisuje nowe opinie ORAZ aktualizuje edytowane (ta sama id, zmieniona ocena/tresc).
-    Nie usuwa starych - codzienny scrape jest przyciety limitem maxReviewsPerProduct.
-    Zwraca (nowa_lista, nowe_opinie, spadly_do_negatywnej).
+    Poprawia tez sklep istniejacych opinii (stary aktor przypisywal sklep pytanej oferty,
+    nowy podaje konto, na ktorym opinie wystawiono). Nie usuwa starych opinii.
+    Zwraca (nowa_lista, nowe_opinie, spadly_do_negatywnej, liczba_odrzuconych_obcych).
     """
-    normalized = [normalize_review(it, offer_lookup) for it in scraped_items]
-    normalized = [n for n in normalized if n["offerId"]]
+    normalized, foreign = [], 0
+    for it in scraped_items:
+        n = normalize_review(it, offer_lookup, groups_by_offer)
+        if n is None:
+            foreign += 1
+            continue
+        if n["offerId"]:
+            normalized.append(n)
 
     by_id = {rv["id"]: rv for rv in stored}
-    scraped_offers = {n["offerId"] for n in normalized}
     ts = iso()
-    new_reviews, updated, newly_negative = [], 0, []
+    new_reviews, updated, newly_negative, shop_fixed = [], 0, [], 0
     for n in normalized:
         old = by_id.get(n["id"])
         if old is None:
             n["firstSeen"] = ts
             by_id[n["id"]] = n
             new_reviews.append(n)
-        elif (old.get("rating") != n["rating"] or old.get("content") != n["content"]
-              or old.get("pros") != n["pros"] or old.get("cons") != n["cons"]):
-            n["firstSeen"] = old.get("firstSeen", ts)
-            n["updatedAt"] = ts
+            continue
+        if n["shop"] and old.get("shop") != n["shop"]:
+            # korekta sklepu: przepinamy na nasza oferte w wlasciwym sklepie
+            old["shop"] = n["shop"]
+            if offer_lookup.get(n["offerId"], {}).get("shop") == n["shop"]:
+                old["offerId"], old["url"] = n["offerId"], n["url"]
+                old["offerName"], old["sku"] = n["offerName"], n["sku"] or old.get("sku", "")
+            shop_fixed += 1
+        def _ws(s):  # porownanie odporne na roznice w bialych znakach miedzy aktorami
+            return re.sub(r"\s+", " ", s or "").strip()
+        if (old.get("rating") != n["rating"] or _ws(old.get("content")) != _ws(n["content"])
+                or _ws(old.get("pros")) != _ws(n["pros"]) or _ws(old.get("cons")) != _ws(n["cons"])):
             orat, nrat = old.get("rating"), n.get("rating")
+            old.update({"rating": nrat, "content": n["content"], "pros": n["pros"],
+                        "cons": n["cons"], "updatedAt": ts})
             if nrat is not None and nrat <= NEGATIVE_THRESHOLD and (orat is None or orat > NEGATIVE_THRESHOLD):
-                newly_negative.append(n)
-            by_id[n["id"]] = n
+                newly_negative.append(old)
             updated += 1
 
-    missing = requested_ids - scraped_offers
-    if missing:
-        log(f"UWAGA: aktor nie zwrocil opinii dla ofert: {sorted(missing)}")
+    if foreign:
+        log(f"Odrzucono {foreign} opinii z obcych kont (nie nasze loginy)")
     if updated:
         log(f"Zaktualizowano {updated} edytowanych opinii")
+    if shop_fixed:
+        log(f"Poprawiono sklep w {shop_fixed} opiniach (wg konta, na ktorym je wystawiono)")
 
     result = list(by_id.values())
     result.sort(key=lambda r: (r.get("date") or "", r.get("firstSeen") or ""), reverse=True)
-    return result, new_reviews, newly_negative
+    return result, new_reviews, newly_negative, foreign
 
 
 # ---------------------------------------------------------------- alerty
@@ -612,6 +719,33 @@ def alert_negative_reviews(new_reviews):
         f"<p>Nowe opinie z oceną ≤ {NEGATIVE_THRESHOLD}★:</p><ul>{rows}</ul>{dashboard_link()}",
         todo=("Przeczytaj opinię i zdecyduj o reakcji (kontakt z klientem, poprawa opisu/produktu). "
               "System nic więcej nie wymaga — to alert operacyjny, nie awaria."))
+
+
+def check_empty_results(meta, products_asked, rows):
+    """Wykrywa cicha awarie aktora: run 'udany', ale 0 opinii (tak padl stary aktor 28.10.2026
+    i przez 5 tygodni nikt nie wiedzial). Zwraca True, gdy to awaria (przebieg ma byc czerwony)."""
+    if rows > 0:
+        meta["emptyStreak"] = 0
+        return False
+    meta["emptyStreak"] = meta.get("emptyStreak", 0) + 1
+    streak = meta["emptyStreak"]
+    log(f"UWAGA: aktor zwrocil 0 opinii dla {products_asked} produktow (seria pustych: {streak})")
+    if streak >= 3 or (streak >= 2 and products_asked >= 3):
+        today = now().strftime("%Y-%m-%d")
+        if meta.get("emptyAlertSent") != today:
+            send_email(
+                "[AWARIA] Aktor Apify zwraca puste wyniki",
+                f"<p>Kolejny raz z rzędu (seria: <b>{streak}</b>) aktor opinii skończył się "
+                f"„sukcesem”, ale nie zwrócił ani jednej opinii (pytane produkty: {products_asked}).</p>"
+                f"<p>Tak wyglądała awaria z 28.10.2026: aktor przestał działać, a system milczał. "
+                f"Produkty czekają w kolejce — nic nie przepada, ale nowych opinii nie ma.</p>",
+                todo=("1. apify.com → Runs → ostatni run aktora <code>memo23/allegro-scraper</code> → "
+                      "zakładka Log: szukaj „403”, „blocked”, „0 rows”.<br>"
+                      "2. Prześlij log do analizy (wątek OPINIE dashboard w Claude) — "
+                      "może trzeba zmienić aktora."))
+            meta["emptyAlertSent"] = today
+        return True
+    return False
 
 
 def alert_token_failures(alerts):
@@ -700,8 +834,12 @@ def monday_digest(meta, history):
         f"<td>{h.get('negativeNew', 0)}</td></tr>"
         for h in week
     )
+    if meta.get("emptyStreak", 0) >= 2:
+        status = "[UWAGA] Tygodniowy digest — aktor opinii zwraca puste wyniki"
+    else:
+        status = "[OK] Tygodniowy digest opinii — system działa"
     send_email(
-        f"[OK] Tygodniowy digest opinii — system działa ({new_total} nowych, {neg_total} negatywnych)",
+        f"{status} ({new_total} nowych, {neg_total} negatywnych)",
         f"<p>System monitoringu opinii <b>działa</b>. Ostatni udany przebieg: {iso()}.</p>"
         f"<p>Ostatnie {runs} przebiegów:</p>"
         f"<table border='1' cellpadding='4' cellspacing='0'>"
@@ -796,54 +934,107 @@ def main():
     log(f"Tier 1: {len(current)} ofert, {len(deltas)} z deltą"
         + (" (baseline — pierwszy przebieg)" if baseline else ""))
 
-    # --- wybór ofert do scrape'u
-    if backfill:
-        to_scrape = {oid: c for oid, c in current.items() if c["total"] > 0}
-        log(f"BACKFILL: scrape wszystkich {len(to_scrape)} ofert z opiniami")
-    elif baseline:
-        to_scrape = {}
+    # --- kolejka: oferty ze zmiana czekaja na wieczorny scrape (data/pending.json)
+    pending = load_json(DATA / "pending.json", {})
+    if not baseline:
+        for d in deltas:
+            pending.setdefault(d["offerId"], iso())
+    if baseline:
         log("Baseline: zapisuję stan początkowy, bez scrape'u (użyj backfill, by pobrać historię)")
-    else:
-        to_scrape = {d["offerId"]: current[d["offerId"]] for d in deltas}
 
+    forced = {}
     if force_lns:
         forced = {oid: c for oid, c in current.items()
                   if ((c.get("sku") or "").upper() in force_lns) or (oid in force_lns)}
-        for oid, c in forced.items():
-            to_scrape[oid] = c
-        log(f"FORCE: dodano {len(forced)} ofert do scrape wg LN/ID {sorted(force_lns)}")
+        log(f"FORCE: {len(forced)} ofert do natychmiastowego scrape wg LN/ID {sorted(force_lns)}")
 
-    new_reviews = []
-    newly_negative = []
-    scrape_failed = False
-    if to_scrape:
-        urls = [c["url"] for c in to_scrape.values()]
+    # --- czy Tier 2 ma ruszyc w tym przebiegu
+    local = now().astimezone(ZoneInfo("Europe/Warsaw"))
+    today_pl = local.strftime("%Y-%m-%d")
+    oldest_h = max([(now() - dt.datetime.fromisoformat(t.replace("Z", "+00:00"))).total_seconds() / 3600
+                    for t in pending.values()] or [0])
+    if backfill:
+        to_scrape_ids = [oid for oid, c in current.items() if c["total"] > 0]
+        reason = "BACKFILL (wszystkie produkty z opiniami)"
+    elif forced:
+        to_scrape_ids = list(forced.keys())
+        reason = "FORCE"
+    elif pending and ((local.hour >= TIER2_HOUR and meta.get("tier2Date") != today_pl)
+                      or oldest_h >= TIER2_MAX_WAIT_H):
+        to_scrape_ids = list(pending.keys())
+        reason = (f"wieczorny scrape kolejki" if local.hour >= TIER2_HOUR
+                  else f"kolejka czeka {oldest_h:.0f} h")
+    else:
+        to_scrape_ids = []
+        reason = ""
+        if pending:
+            log(f"Tier 2: {len(pending)} ofert w kolejce — scrape po {TIER2_HOUR}:00 (czas PL)")
+
+    # --- grupowanie po produkcie: jedna oferta na produkt (opinie sa wspolne dla produktu)
+    pcache = load_json(DATA / "products.json", {})
+    groups = {}
+    for oid in to_scrape_ids:
+        pid = pcache.get(oid)
+        if not pid:
+            tok = TOKENS.get(current.get(oid, {}).get("shop", ""))
+            pid = fetch_product_id(tok, oid) if tok else None
+            if pid:
+                pcache[oid] = pid
+            time.sleep(0.05)
+        groups.setdefault(pid or f"offer:{oid}", []).append(oid)
+    rep_of = {}             # oferta reprezentujaca produkt -> wszystkie oferty produktu
+    for key, oids in groups.items():
+        rep = next((o for o in oids if o in current), oids[0])
+        rep_of[rep] = oids
+
+    new_reviews, newly_negative = [], []
+    scrape_failed = empty_failure = False
+    rows = 0
+    if rep_of:
+        log(f"Tier 2 ({reason}): {len(to_scrape_ids)} ofert -> {len(rep_of)} produktow")
+        urls = [current.get(o, {}).get("url") or f"https://allegro.pl/oferta/{o}" for o in rep_of]
         try:
-            items, failed_chunks = apify_scrape(urls, alerts, full=(backfill or bool(force_lns)))
-            stored, new_reviews, newly_negative = merge_reviews(stored, items, current, set(to_scrape.keys()))
-            log(f"Tier 2: {len(new_reviews)} nowych opinii, {len(newly_negative)} spadlo do negatywnej"
-                + (f" ({failed_chunks} paczek nieudanych — sprobuje ponownie nastepnym razem)"
-                   if failed_chunks else ""))
+            items, failed_urls = apify_scrape(urls, alerts)
+            rows = len(items)
+            for it in items:   # aktor podaje productId — uzupelniamy cache
+                q, pid = extract_offer_id(it), it.get("productId")
+                if q and pid:
+                    for o in rep_of.get(q, [q]):
+                        pcache.setdefault(o, str(pid))
+            groups_by_offer = {rep: oids for rep, oids in rep_of.items()}
+            stored, new_reviews, newly_negative, _ = merge_reviews(stored, items, current, groups_by_offer)
+            failed_ids = {extract_offer_id({"url": u}) for u in failed_urls}
+            done = [o for rep, oids in rep_of.items() if rep not in failed_ids for o in oids]
+            if rows > 0:      # pusty wynik = podejrzenie awarii aktora -> kolejka zostaje
+                for o in done:
+                    pending.pop(o, None)
+            if not forced:   # reczny FORCE nie blokuje wieczornego scrape'u kolejki
+                meta["tier2Date"] = today_pl
+            log(f"Tier 2: {rows} opinii pobranych, {len(new_reviews)} nowych, "
+                f"{len(newly_negative)} spadlo do negatywnej"
+                + (f"; {len(failed_ids)} produktow zostaje w kolejce (nieudane paczki)" if failed_ids else ""))
+            empty_failure = check_empty_results(meta, len(rep_of) - len(failed_ids), rows) \
+                if len(rep_of) > len(failed_ids) else False
         except Exception as e:
             scrape_failed = True
             log(f"BŁĄD Tier 2: {e}")
             send_email(
                 "[AWARIA] Scraping opinii (Apify) nie powiódł się",
-                f"<p>Wykryto zmiany w {len(to_scrape)} ofertach, ale scrape nie zadziałał:</p>"
-                f"<pre>{e}</pre><p>Stan NIE został nadpisany — następny przebieg spróbuje ponownie. "
-                f"</p>",
+                f"<p>W kolejce jest {len(rep_of)} produktów do pobrania opinii, ale scrape nie zadziałał:</p>"
+                f"<pre>{e}</pre><p>Kolejka zostaje — następny przebieg spróbuje ponownie. "
+                f"Nic nie przepada.</p>",
                 todo=("Zwykle <b>nic nie trzeba robić</b> — następny przebieg spróbuje ponownie. "
-                      "Jeśli błąd powtarza się przez kilka przebiegów: sprawdź kredyt na apify.com "
-                      "(Usage) oraz czy aktor "
-                      f"<code>{ENV('APIFY_ACTOR_ID') or 'e-commerce/allegro-reviews-scraper'}</code> "
+                      "Jeśli błąd powtarza się przez kilka dni: sprawdź kredyt na apify.com "
+                      "(Usage) oraz czy aktor <code>memo23/allegro-scraper</code> "
                       "nadal działa (Runs → ostatni run → Log)."))
 
-    # --- zapis stanu (przy porażce scrape'u zostawiamy stary stan => retry jutro)
-    if not scrape_failed:
-        slim_state = {oid: {"avg": c.get("avg", 0), "total": c.get("total", 0),
-                            "dist": c.get("dist", {}), "shop": c.get("shop", "")}
-                      for oid, c in current.items()}
-        save_json(DATA / "state.json", slim_state)
+    # --- zapis stanu: zawsze (zmiany czekaja w kolejce, wiec nic nie ginie)
+    slim_state = {oid: {"avg": c.get("avg", 0), "total": c.get("total", 0),
+                        "dist": c.get("dist", {}), "shop": c.get("shop", "")}
+                  for oid, c in current.items()}
+    save_json(DATA / "state.json", slim_state)
+    save_json(DATA / "pending.json", pending)
+    save_json(DATA / "products.json", pcache)
     # LN zostaje (niskoryzykowne); wzbogacamy istniejace opinie o LN z aktualnych ofert (za darmo)
     for rv in stored:
         info = current.get(rv.get("offerId"))
@@ -862,7 +1053,8 @@ def main():
                    if r.get("rating") is not None and r["rating"] <= NEGATIVE_THRESHOLD])
     entry = {"date": now().strftime("%Y-%m-%d"), "offersChecked": len(current),
              "deltas": len(deltas), "newReviews": len(new_reviews), "negativeNew": neg_new,
-             "scrapeFailed": scrape_failed}
+             "scrapeFailed": scrape_failed or empty_failure,
+             "products": len(rep_of), "rows": rows, "pending": len(pending)}
     history.append(entry)
     (DATA / "history.jsonl").parent.mkdir(parents=True, exist_ok=True)
     (DATA / "history.jsonl").write_text(
@@ -871,8 +1063,9 @@ def main():
     monday_digest(meta, history)
 
     # --- meta dla dashboardu
-    if not scrape_failed:
+    if not (scrape_failed or empty_failure):
         meta["lastSuccess"] = iso()
+    meta["pendingOffers"] = len(pending)
     meta["offersChecked"] = len(current)
     meta["lastDeltas"] = len(deltas)
     meta["lastNewReviews"] = len(new_reviews)
@@ -894,9 +1087,10 @@ def main():
         "lastSuccess": meta.get("lastSuccess"), "lastRun": meta["lastRun"],
         "offersChecked": len(current), "lastDeltas": len(deltas),
         "lastNewReviews": len(new_reviews), "apifyUsage": meta.get("apifyUsage", []),
+        "pendingOffers": len(pending), "lastTier2": meta.get("tier2Date"),
     })
 
-    if scrape_failed:
+    if scrape_failed or empty_failure:
         sys.exit(1)
     log("OK — przebieg zakończony")
 
