@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:35:03Z",
+ "updated": "2026-12-04T21:50:46Z",
  "offers": [
   {
    "offerId": "18530073766",
@@ -4062,7 +4062,7 @@
     "4": 0,
     "5": 1
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17993463878",
@@ -5609,7 +5609,7 @@
     "4": 0,
     "5": 3
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19003001331",
@@ -6649,23 +6649,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "19068909539",
-   "name": "Poduszka 70x80 antyalergiczna HOTELOWA 100% mikrofibra 1600g do domu TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19068909539",
-   "sku": "LN100 CLASSIC",
-   "avg": 5.0,
-   "reviews": 6,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 6
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "18486017245",
    "name": "MATA łazienkowa DYWANIK stopka hotelowa stopki 50x60cm",
    "shop": "toratex_pl",
@@ -6800,6 +6783,23 @@
     "5": 7
    },
    "salesBand": "0"
+  },
+  {
+   "offerId": "19068909539",
+   "name": "Poduszka 70x80 antyalergiczna HOTELOWA 100% mikrofibra 1600g do domu TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19068909539",
+   "sku": "LN100 CLASSIC",
+   "avg": 5.0,
+   "reviews": 7,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 7
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "18459736436",
@@ -7754,23 +7754,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "17736860426",
-   "name": "Poszewka na poduszkę 70x80 ANTYALERGICZNA certyfikowana bawełna 100%koperta",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17736860426",
-   "sku": "LN106",
-   "avg": 5.0,
-   "reviews": 20,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 20
-   },
-   "salesBand": "50-99"
-  },
-  {
    "offerId": "17615651795",
    "name": "Ręcznik kąpielowy 50x100 plażowy 100% BAWEŁNA mega gruby MIĘKKI trwały SPA",
    "shop": "toratex_pl",
@@ -7819,7 +7802,24 @@
     "4": 1,
     "5": 20
    },
-   "salesBand": "100+"
+   "salesBand": "50-99"
+  },
+  {
+   "offerId": "17736860426",
+   "name": "Poszewka na poduszkę 70x80 ANTYALERGICZNA certyfikowana bawełna 100%koperta",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17736860426",
+   "sku": "LN106",
+   "avg": 5.0,
+   "reviews": 21,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 21
+   },
+   "salesBand": "50-99"
   },
   {
    "offerId": "18187585355",
@@ -8210,7 +8210,7 @@
     "4": 1,
     "5": 31
    },
-   "salesBand": "50-99"
+   "salesBand": "100+"
   },
   {
    "offerId": "16003362238",
@@ -8321,15 +8321,15 @@
    "url": "https://allegro.pl/oferta/19148289151",
    "sku": "LN195",
    "avg": 5.0,
-   "reviews": 38,
+   "reviews": 39,
    "dist": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 0,
-    "5": 38
+    "5": 39
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "17817794007",
@@ -8338,13 +8338,13 @@
    "url": "https://allegro.pl/oferta/17817794007",
    "sku": "LN195",
    "avg": 5.0,
-   "reviews": 38,
+   "reviews": 39,
    "dist": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 0,
-    "5": 38
+    "5": 39
    },
    "salesBand": "10-49"
   },
