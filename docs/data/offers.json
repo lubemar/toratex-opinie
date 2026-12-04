@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:57:02Z",
+ "updated": "2026-12-04T14:04:08Z",
  "offers": [
   {
    "offerId": "18530073766",
@@ -544,23 +544,6 @@
     "5": 0
    },
    "salesBand": "0"
-  },
-  {
-   "offerId": "18638233463",
-   "name": "Komplet ręczników bawełna 30x30 cm hotelowe 500 GSM barberskie 10 sztuk SPA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18638233463",
-   "sku": "LN032-ZEST-BARB",
-   "avg": 0,
-   "reviews": 0,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 0
-   },
-   "salesBand": "1-9"
   },
   {
    "offerId": "18580968394",
@@ -3725,23 +3708,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18486556980",
-   "name": "Szlafrok dziecięcy 100% BAWEŁNA hotelowy TRWAŁY wafel 5-10 lat SPA premium",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18486556980",
-   "sku": "LN238",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "18485863722",
    "name": "MATA łazienkowa DYWANIK stopka hotelowa kratka 50x60cm",
    "shop": "toratex_pl",
@@ -4131,6 +4097,23 @@
     "5": 1
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "17960874210",
+   "name": "Materac 140x200 Twardy H5 kieszeniowy sprężynowy Antyalergiczny TORA 30 cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17960874210",
+   "sku": "MR3",
+   "avg": 5.0,
+   "reviews": 1,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+   },
+   "salesBand": "0"
   },
   {
    "offerId": "17943063136",
@@ -5136,6 +5119,23 @@
    "salesBand": "1-9"
   },
   {
+   "offerId": "18486556980",
+   "name": "Szlafrok dziecięcy 100% BAWEŁNA hotelowy TRWAŁY wafel 5-10 lat SPA premium",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18486556980",
+   "sku": "LN238",
+   "avg": 5.0,
+   "reviews": 2,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+   },
+   "salesBand": "1-9"
+  },
+  {
    "offerId": "18141905984",
    "name": "Pościel bawełniana komplet 140X200CM + 2 POSZEWKI 50X70CM hotelowa troczki",
    "shop": "toratex_pl",
@@ -5311,6 +5311,23 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/17942947468",
    "sku": "MP1",
+   "avg": 5.0,
+   "reviews": 2,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "17930818614",
+   "name": "Materac 160x200 H3 H4 Dwustronny Sprężynowo kieszeniowy Antyalergiczny 30cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17930818614",
+   "sku": "MD4",
    "avg": 5.0,
    "reviews": 2,
    "dist": {
@@ -5796,7 +5813,7 @@
     "4": 0,
     "5": 3
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18031413625",
@@ -5967,23 +5984,6 @@
     "5": 3
    },
    "salesBand": "1-9"
-  },
-  {
-   "offerId": "18500004422",
-   "name": "Kołdra 220x200 ZIMOWA antyalergiczna 100% BAWEŁNA super jakość TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18500004422",
-   "sku": "LN101Z",
-   "avg": 4.0,
-   "reviews": 4,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 3
-   },
-   "salesBand": "10-49"
   },
   {
    "offerId": "18530793466",
@@ -6190,6 +6190,40 @@
    "salesBand": "1-9"
   },
   {
+   "offerId": "18034807609",
+   "name": "Materac 120x200 SPRĘŻYNOWO KIESZENIOWY twardy 7 stref ANTYALERGICZNY 25cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18034807609",
+   "sku": "MTP2",
+   "avg": 5.0,
+   "reviews": 4,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 4
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "18034359370",
+   "name": "Materac 120x200 średnio twardy KIESZENIOWY z TOPEREM Kaszmir wysoki 25cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18034359370",
+   "sku": "MCP2",
+   "avg": 5.0,
+   "reviews": 4,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 4
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "17994251488",
    "name": "Pokrowiec na materac 200x200 ochraniacz nakładka wodoodporna pikowana",
    "shop": "toratex_pl",
@@ -6324,6 +6358,23 @@
     "5": 4
    },
    "salesBand": "0"
+  },
+  {
+   "offerId": "18500004422",
+   "name": "Kołdra 220x200 ZIMOWA antyalergiczna 100% BAWEŁNA super jakość TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18500004422",
+   "sku": "LN101Z",
+   "avg": 4.2,
+   "reviews": 5,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 4
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "18031930528",
@@ -6935,7 +6986,7 @@
     "4": 1,
     "5": 7
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18457156099",
@@ -7106,6 +7157,23 @@
     "5": 9
    },
    "salesBand": "10-49"
+  },
+  {
+   "offerId": "18034882348",
+   "name": "Materac 90x200 cm TWARDY H4 sprężynowy kieszeniowy Antyalergiczny TORA 20cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18034882348",
+   "sku": "MT1",
+   "avg": 5.0,
+   "reviews": 9,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 9
+   },
+   "salesBand": "0"
   },
   {
    "offerId": "17626682772",
@@ -7309,7 +7377,7 @@
     "4": 0,
     "5": 12
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "18488887868",
@@ -7514,6 +7582,23 @@
     "5": 14
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "17871717400",
+   "name": "Materac 160x200cm Twardy H5 sprężynowy kieszeniowy ANTYALERGICZNY TORA 30cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17871717400",
+   "sku": "MR4",
+   "avg": 5.0,
+   "reviews": 14,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 14
+   },
+   "salesBand": "0"
   },
   {
    "offerId": "18256249740",
@@ -8210,7 +8295,7 @@
     "4": 1,
     "5": 31
    },
-   "salesBand": "100+"
+   "salesBand": "50-99"
   },
   {
    "offerId": "16003362238",
