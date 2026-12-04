@@ -1,5 +1,1 @@
-{
- "__urlsKey": "startUrls",
- "__urlsFormat": "strings",
- "maxReviewsPerProduct": 10
-}
+{"__urlsKey": "startUrls", "__urlsFormat": "objects", "dataType": "productReviews", "maxItemsPerQuery": 1, "maxReviewsPerProduct": 0}
