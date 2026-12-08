@@ -1,6 +1,210 @@
 {
- "updated": "2026-12-08T03:55:20Z",
+ "updated": "2026-12-08T15:03:39Z",
  "offers": [
+  {
+   "offerId": "19203078036",
+   "name": "Poszewka 50x70 na poduszkę HOTELOWA bawełna/mikrofibra TORA",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/19203078036",
+   "sku": "LN105Z",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19203074670",
+   "name": "Poszewka 70x80 na poduszkę HOTELOWA bawełna/mikrofibra TORA",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/19203074670",
+   "sku": "LN107Z",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19203072026",
+   "name": "Poszewka na poduszkę 40x40 jasiek 100% BAWEŁNA oddychająca na zamek TORA",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/19203072026",
+   "sku": "LN009Z",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19203070312",
+   "name": "Poszewka na poduszkę 50x70 ANTYALERGICZNA 100% bawełna na zamek TORA",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/19203070312",
+   "sku": "LN104Z",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19203067265",
+   "name": "Poszewka na poduszkę 70x80 antyalergiczna 100% bawełna na zamek TORA",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/19203067265",
+   "sku": "LN106Z",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19203059672",
+   "name": "Poszewka na poduszkę 40x40 100% bawełna ADAMASZEK paski na zamek TORA",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/19203059672",
+   "sku": "LN009AZ",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19203056883",
+   "name": "Ręczniki 40x40 cm 100% BAWEŁNA do rąk twarzy 700GSM SPA ZESTAW x10 TORA",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/19203056883",
+   "sku": "LN237L-zestaw",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19203048110",
+   "name": "Poszewka typu OXFORD 70x80 cm 100% BAWEŁNA hotelowa PREMIUM biała TORA",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/19203048110",
+   "sku": "LN258",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19203044583",
+   "name": "Poszewka typu OXFORD 50x70 cm 100% BAWEŁNA hotelowa PREMIUM biała TORA",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/19203044583",
+   "sku": "LN257",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19203040824",
+   "name": "Poszewka typu OXFORD 45x80 cm 100% BAWEŁNA hotelowa PREMIUM biała TORA",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/19203040824",
+   "sku": "LN256",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19203034678",
+   "name": "Poszewka na poduszkę 50x70 100% bawełna ADAMASZEK paski na zamek TORA",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/19203034678",
+   "sku": "LN195Z",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19203029842",
+   "name": "Poszewka na poduszkę 70x80 ADAMASZEK paski 100% BAWEŁNA na zamek TORA",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/19203029842",
+   "sku": "LN196Z",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
   {
    "offerId": "18530073766",
    "name": "Materac VELVET 120x200 H4 H5 30cm + TOPPER kieszeniowy dwustronny TORA",
@@ -257,6 +461,244 @@
    "salesBand": "0"
   },
   {
+   "offerId": "19202515756",
+   "name": "Poszewka na poduszkę 70x80 ADAMASZEK paski 100% BAWEŁNA na zamek TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19202515756",
+   "sku": "LN196Z",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19202491067",
+   "name": "Poszewka na poduszkę 50x70 100% bawełna ADAMASZEK paski na zamek TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19202491067",
+   "sku": "LN195Z",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19202426549",
+   "name": "Poszewka typu OXFORD 45x80 cm 100% BAWEŁNA hotelowa PREMIUM biała TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19202426549",
+   "sku": "LN256",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19202387615",
+   "name": "Poszewka typu OXFORD 50x70 cm 100% BAWEŁNA hotelowa PREMIUM biała TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19202387615",
+   "sku": "LN257",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19202322227",
+   "name": "Poszewka typu OXFORD 70x80 cm 100% BAWEŁNA hotelowa PREMIUM biała TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19202322227",
+   "sku": "LN258",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19202136799",
+   "name": "Ręczniki 40x40 cm 100% BAWEŁNA do rąk twarzy 700GSM SPA ZESTAW x10 TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19202136799",
+   "sku": "LN237L-zestaw",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19202002558",
+   "name": "Poszewka na poduszkę 40x40 100% bawełna ADAMASZEK paski na zamek TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19202002558",
+   "sku": "LN009AZ",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19201980912",
+   "name": "Poszewka na poduszkę 70x80 antyalergiczna 100% bawełna na zamek TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19201980912",
+   "sku": "LN106Z",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19201966148",
+   "name": "Poszewka na poduszkę 50x70 ANTYALERGICZNA 100% bawełna na zamek TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19201966148",
+   "sku": "LN104Z",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19201932225",
+   "name": "Poszewka na poduszkę 40x40 jasiek 100% BAWEŁNA oddychająca na zamek TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19201932225",
+   "sku": "LN009Z",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19201899881",
+   "name": "Poszewka 70x80 na poduszkę HOTELOWA bawełna/mikrofibra TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19201899881",
+   "sku": "LN107Z",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19201880415",
+   "name": "Poszewka 50x70 na poduszkę HOTELOWA bawełna/mikrofibra TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19201880415",
+   "sku": "LN105Z",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19201867716",
+   "name": "Poszewka na poduszkę 40x40 HOTELOWA jasiek bawełna/mikrofibra TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19201867716",
+   "sku": "LN010Z",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19201818194",
+   "name": "Ręcznik 90x150 cm plażowy 100% bawełna 700GSM gruby MIĘKKI premium SPA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19201818194",
+   "sku": "LN251",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "19088691670",
    "name": "Poszwa 200x200 na kołdrę BAWEŁNA mikrofibra HOTELOWA zamek TORA",
    "shop": "toratex_pl",
@@ -493,23 +935,6 @@
     "5": 0
    },
    "salesBand": "0"
-  },
-  {
-   "offerId": "18723884337",
-   "name": "Komplet pościeli 160X200CM + 2 poszewki 50X70CM 100% BAWEŁNA troczki TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18723884337",
-   "sku": "LN073",
-   "avg": 0,
-   "reviews": 0,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 0
-   },
-   "salesBand": "1-9"
   },
   {
    "offerId": "18723828816",
@@ -4256,7 +4681,7 @@
    "name": "Poszewka 70x80 na poduszkę hotelowa wytrzymała oddychający materiał koperta",
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/17736747631",
-   "sku": "LN107 SIMPLE",
+   "sku": "LN107",
    "avg": 5.0,
    "reviews": 1,
    "dist": {
@@ -4495,23 +4920,6 @@
    "shop": "TORATEX",
    "url": "https://allegro.pl/oferta/16409471160",
    "sku": "LN081 SIMPLE",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "16380017821",
-   "name": "POŚCIEL 160X200 KOMPLET + 2 POSZEWKI 50X70 BAWEŁNIANA HOTELOWA SUPREME",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/16380017821",
-   "sku": "LN073",
    "avg": 5.0,
    "reviews": 1,
    "dist": {
@@ -4886,23 +5294,6 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/19002983599",
    "sku": "MV5",
-   "avg": 5.0,
-   "reviews": 2,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 2
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "19002974964",
-   "name": "Materac 140x200 H4 H5 DWUSTRONNY Sprężynowo kieszeniowy Antyalergiczny 30cm",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19002974964",
-   "sku": "MV3",
    "avg": 5.0,
    "reviews": 2,
    "dist": {
@@ -5544,23 +5935,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "18357289988",
-   "name": "Materac 90x200 Sprężynowy Kieszeniowy Twardy 25cm 7 Stref Zdrowy Sen",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18357289988",
-   "sku": "MTP1",
-   "avg": 5.0,
-   "reviews": 3,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 3
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "18354920344",
    "name": "Materac 160x200 Sprężynowy Kieszeniowy TWARDY 7 Stref PREMIUM",
    "shop": "tora_official",
@@ -5629,11 +6003,11 @@
    "salesBand": "0"
   },
   {
-   "offerId": "18524167685",
-   "name": "Kołdra 160x200 LETNIA antyalergiczna hotelowa do domu TORA",
+   "offerId": "19002974964",
+   "name": "Materac 140x200 H4 H5 DWUSTRONNY Sprężynowo kieszeniowy Antyalergiczny 30cm",
    "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18524167685",
-   "sku": "LN024B",
+   "url": "https://allegro.pl/oferta/19002974964",
+   "sku": "MV3",
    "avg": 5.0,
    "reviews": 3,
    "dist": {
@@ -5697,40 +6071,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18034879758",
-   "name": "Materac 90x200 SPRĘŻYNOWO KIESZENIOWY twardy 7 stref ANTYALERGICZNY 25cm",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18034879758",
-   "sku": "MTP1",
-   "avg": 5.0,
-   "reviews": 3,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 3
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "18034801370",
-   "name": "Materac 90x200 TWARDY H5 Sprężynowy kieszeniowy ANTYALERGICZNY TORA 25 cm",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18034801370",
-   "sku": "MTP1",
-   "avg": 5.0,
-   "reviews": 3,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 3
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "18034685396",
    "name": "Materac 160x200 TWARDY H5 SPRĘŻYNOWO KIESZENIOWY Hotelowy Tora 20cm",
    "shop": "toratex_pl",
@@ -5779,7 +6119,7 @@
     "4": 0,
     "5": 3
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17988539895",
@@ -6086,6 +6426,23 @@
     "5": 4
    },
    "salesBand": "0"
+  },
+  {
+   "offerId": "18524167685",
+   "name": "Kołdra 160x200 LETNIA antyalergiczna hotelowa do domu TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18524167685",
+   "sku": "LN024B",
+   "avg": 5.0,
+   "reviews": 4,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 4
+   },
+   "salesBand": "1-9"
   },
   {
    "offerId": "18485739957",
@@ -6462,23 +6819,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "17811949361",
-   "name": "Komplet pościeli 160x200 50x70 x2 zestaw adamaszek paski bawełna hotelowa",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17811949361",
-   "sku": "LN191",
-   "avg": 5.0,
-   "reviews": 5,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 5
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "17780718452",
    "name": "Pokrowiec na materac 90x200 ochraniacz WODOODPORNY nakładka pikowana",
    "shop": "toratex_pl",
@@ -6681,6 +7021,23 @@
     "5": 6
    },
    "salesBand": "0"
+  },
+  {
+   "offerId": "17811949361",
+   "name": "Komplet pościeli 160x200 50x70 x2 zestaw adamaszek paski bawełna hotelowa",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17811949361",
+   "sku": "LN191",
+   "avg": 5.0,
+   "reviews": 6,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 6
+   },
+   "salesBand": "1-9"
   },
   {
    "offerId": "17755988156",
@@ -7088,7 +7445,7 @@
     "4": 0,
     "5": 9
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17626682772",
@@ -7292,7 +7649,7 @@
     "4": 0,
     "5": 12
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18488887868",
@@ -7516,57 +7873,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "18256249740",
-   "name": "Poduszka Hotelowa 50x70 1250g Antyalergiczna Gruba Wysoka Jakość",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18256249740",
-   "sku": "LN099",
-   "avg": 4.93,
-   "reviews": 15,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 1,
-    "5": 14
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "17649517391",
-   "name": "Poduszka 50x70 hotelowa 100% mikrofibra miękka puszysta komfort 1250g",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17649517391",
-   "sku": "LN099",
-   "avg": 4.93,
-   "reviews": 15,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 1,
-    "5": 14
-   },
-   "salesBand": "10-49"
-  },
-  {
-   "offerId": "17220034861",
-   "name": "PODUSZKA 50x70 ANTYALERGICZNA PIKOWANA PREMIUM HOTELOWA",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17220034861",
-   "sku": "LN099",
-   "avg": 4.93,
-   "reviews": 15,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 1,
-    "5": 14
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "18485608818",
    "name": "Ręczniki 30x30 cm 100% BAWEŁNA do rąk twarzy 400GSM SPA ZESTAW x10 TORA",
    "shop": "toratex_pl",
@@ -7614,6 +7920,57 @@
     "3": 0,
     "4": 1,
     "5": 14
+   },
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "18256249740",
+   "name": "Poduszka Hotelowa 50x70 1250g Antyalergiczna Gruba Wysoka Jakość",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/18256249740",
+   "sku": "LN099",
+   "avg": 4.94,
+   "reviews": 16,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 15
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "17649517391",
+   "name": "Poduszka 50x70 hotelowa 100% mikrofibra miękka puszysta komfort 1250g",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17649517391",
+   "sku": "LN099",
+   "avg": 4.94,
+   "reviews": 16,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 15
+   },
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "17220034861",
+   "name": "PODUSZKA 50x70 ANTYALERGICZNA PIKOWANA PREMIUM HOTELOWA",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/17220034861",
+   "sku": "LN099",
+   "avg": 4.94,
+   "reviews": 16,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 15
    },
    "salesBand": "1-9"
   },
@@ -8023,7 +8380,7 @@
     "4": 0,
     "5": 24
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19148285134",
@@ -8499,7 +8856,7 @@
     "4": 2,
     "5": 69
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "17532987937",
@@ -8638,6 +8995,23 @@
    "salesBand": "0"
   },
   {
+   "offerId": "18999698439",
+   "name": "POPIELNICA ZEWNĘTRZNA STOJĄCA KOSZ ŚMIETNIK METALOWY OGRODOWY 30L 2W1",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18999698439",
+   "sku": "LN001KP",
+   "avg": 4.96,
+   "reviews": 82,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 3,
+    "5": 79
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "18602651799",
    "name": "Kosz na śmieci Popielnica zewnętrzna STAL NIERDZEWNA Wiaderko 2w1 30L",
    "shop": "toratex_pl",
@@ -8704,6 +9078,40 @@
     "5": 79
    },
    "salesBand": "10-49"
+  },
+  {
+   "offerId": "17899261156",
+   "name": "KOSZO-POPIELNICA 30L KOSZ NA ŚMIECI POPIELNICA POPIELNICZKA Z WIADERKIEM",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/17899261156",
+   "sku": "LN001KP",
+   "avg": 4.96,
+   "reviews": 82,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 3,
+    "5": 79
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "17899257378",
+   "name": "POPIELNICA METALOWY ŚMIETNIK KOSZ OGRODOWY STAL NIERDZEWNA POPIELNICZKA 30L",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/17899257378",
+   "sku": "LN001KP",
+   "avg": 4.96,
+   "reviews": 82,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 3,
+    "5": 79
+   },
+   "salesBand": "0"
   },
   {
    "offerId": "19126473132",
