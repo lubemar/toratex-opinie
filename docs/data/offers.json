@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:32:34Z",
+ "updated": "2026-12-09T17:33:48Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -492,7 +492,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19202426549",
@@ -1651,6 +1651,23 @@
    "salesBand": "0"
   },
   {
+   "offerId": "18445304695",
+   "name": "Koszo popielnica ZEWNĘTRZNA z granulatem STAL NIERDZEWNA 80L premium TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18445304695",
+   "sku": "LN003Kp",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "18444546798",
    "name": "Kosz na śmieci wysuwany STAL NIERDZEWNA 80L PREMIUM wytrzymały TORA",
    "shop": "toratex_pl",
@@ -2566,7 +2583,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "17871702301",
@@ -2875,23 +2892,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "18521655288",
-   "name": "Kosz na śmieci STAL NIERDZEWNA 80L nowoczesny HOTEL BIURO premium TORA",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/18521655288",
-   "sku": "LN002KOSZ",
-   "avg": 0,
-   "reviews": 0,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 0
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "18466344989",
    "name": "POŚCIEL 180X200 KOMPLET + 2 POSZEWKI 50X70 BAWEŁNIANA HOTELOWA SUPREME",
    "shop": "TORATEX",
@@ -2965,40 +2965,6 @@
    "shop": "TORATEX",
    "url": "https://allegro.pl/oferta/17220197219",
    "sku": "LN129",
-   "avg": 0,
-   "reviews": 0,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 0
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "17189577952",
-   "name": "PRZEŚCIERADŁO 240x260 TRADYCYJNE KLASYCZNE PREMIUM BAWEŁNA GŁADKIE SUPREME",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17189577952",
-   "sku": "LN139",
-   "avg": 0,
-   "reviews": 0,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 0
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "17189577832",
-   "name": "PRZEŚCIERADŁO 240x260 TRADYCYJNE KLASYCZNE BAWEŁNA GŁADKIE SIMPLE",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17189577832",
-   "sku": "LN140",
    "avg": 0,
    "reviews": 0,
    "dist": {
@@ -3858,7 +3824,7 @@
     "4": 0,
     "5": 1
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18813609780",
@@ -4165,23 +4131,6 @@
     "5": 1
    },
    "salesBand": "1-9"
-  },
-  {
-   "offerId": "18445304695",
-   "name": "Koszo popielnica ZEWNĘTRZNA z granulatem STAL NIERDZEWNA 80L premium TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18445304695",
-   "sku": "LN003Kp",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "0"
   },
   {
    "offerId": "18225371983",
@@ -4745,23 +4694,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "18521765968",
-   "name": "Kosz z popielnicą STAL NIERDZEWNA 80L z granulatem ZEWNĘTRZNY TORA",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/18521765968",
-   "sku": "LN003Kp",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "17336623740",
    "name": "PRZEŚCIERADŁO 220x260 TRADYCYJNE KLASYCZNE GŁADKIE MEGA WYTRZYMAŁE 300 PRAŃ",
    "shop": "TORATEX",
@@ -4864,23 +4796,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "17189578067",
-   "name": "PRZEŚCIERADŁO 220x260 TRADYCYJNE KLASYCZNE GŁADKIE MEGA WYTRZYMAŁE 300 PRAŃ",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17189578067",
-   "sku": "LN138",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "17189577724",
    "name": "PRZEŚCIERADŁO 260x260 TRADYCYJNE KLASYCZNE BAWEŁNA GŁADKIE SUPREME",
    "shop": "TORATEX",
@@ -4946,7 +4861,7 @@
     "4": 0,
     "5": 1
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "16369717755",
@@ -5491,23 +5406,6 @@
     "5": 2
    },
    "salesBand": "1-9"
-  },
-  {
-   "offerId": "18141905984",
-   "name": "Pościel bawełniana komplet 140X200CM + 2 POSZEWKI 50X70CM hotelowa troczki",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18141905984",
-   "sku": "LN072",
-   "avg": 5.0,
-   "reviews": 2,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 2
-   },
-   "salesBand": "0"
   },
   {
    "offerId": "18075807993",
@@ -6649,23 +6547,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18466561803",
-   "name": "Poszewka 70x80 – 100% Bawełna Certyfikowana, Antyalergiczna BALANCE",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18466561803",
-   "sku": "LN106B",
-   "avg": 4.4,
-   "reviews": 5,
-   "dist": {
-    "1": 0,
-    "2": 1,
-    "3": 0,
-    "4": 0,
-    "5": 4
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "17931151326",
    "name": "Kapcie pantofle domowe twarda podeszwa odporna na ścieranie 40-43",
    "shop": "toratex_pl",
@@ -6921,21 +6802,21 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18500004422",
-   "name": "Kołdra 220x200 ZIMOWA antyalergiczna 100% BAWEŁNA super jakość TORA",
+   "offerId": "18466561803",
+   "name": "Poszewka 70x80 – 100% Bawełna Certyfikowana, Antyalergiczna BALANCE",
    "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18500004422",
-   "sku": "LN101Z",
-   "avg": 4.17,
+   "url": "https://allegro.pl/oferta/18466561803",
+   "sku": "LN106B",
+   "avg": 4.33,
    "reviews": 6,
    "dist": {
-    "1": 1,
-    "2": 0,
+    "1": 0,
+    "2": 1,
     "3": 0,
     "4": 1,
     "5": 4
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18358210515",
@@ -7071,7 +6952,24 @@
     "4": 0,
     "5": 6
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "18500004422",
+   "name": "Kołdra 220x200 ZIMOWA antyalergiczna 100% BAWEŁNA super jakość TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18500004422",
+   "sku": "LN101Z",
+   "avg": 4.29,
+   "reviews": 7,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 5
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "18253571561",
@@ -8672,6 +8570,57 @@
    "salesBand": "1-9"
   },
   {
+   "offerId": "17668996138",
+   "name": "Kapcie klapki pantofle męskie miękkie przepuszczające powietrze 40-43 TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17668996138",
+   "sku": "LN126",
+   "avg": 4.92,
+   "reviews": 39,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 3,
+    "5": 36
+   },
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "17619126647",
+   "name": "Bambosze kapcie pantofle męskie twarda podeszwa wsuwane hotel certyfikowane",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17619126647",
+   "sku": "LN126",
+   "avg": 4.92,
+   "reviews": 39,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 3,
+    "5": 36
+   },
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "17533061215",
+   "name": "KLAPKI KAPCIE HOTELOWE PREMIUM MĘSKIE KLAPKI 29 CM TWARDA PODESZWA",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/17533061215",
+   "sku": "ZEST-LN126-10",
+   "avg": 4.92,
+   "reviews": 39,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 3,
+    "5": 36
+   },
+   "salesBand": "10-49"
+  },
+  {
    "offerId": "19148289151",
    "name": "Poszewka na poduszkę 50x70 100% bawełna ADAMASZEK piękne paski hotelowe",
    "shop": "toratex_pl",
@@ -8704,6 +8653,57 @@
     "5": 39
    },
    "salesBand": "10-49"
+  },
+  {
+   "offerId": "17668946883",
+   "name": "Kapcie pantofle damskie domowe twarda podeszwa odporna na ścieranie 35-38",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17668946883",
+   "sku": "LN125",
+   "avg": 4.95,
+   "reviews": 42,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 40
+   },
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "17626543549",
+   "name": "Kapcie pantofle damskie 35-38 twarda podeszwa odporne na ścieranie miękkie",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17626543549",
+   "sku": "LN125",
+   "avg": 4.95,
+   "reviews": 42,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 40
+   },
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "17508413425",
+   "name": "KAPCIE papcie BAMBOSZE klapki PREMIUM TWARDA podeszwa 35-38",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/17508413425",
+   "sku": "LN125",
+   "avg": 4.95,
+   "reviews": 42,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 40
+   },
+   "salesBand": "1-9"
   },
   {
    "offerId": "18364435450",
@@ -8825,176 +8825,6 @@
    "salesBand": "100+"
   },
   {
-   "offerId": "17668946883",
-   "name": "Kapcie pantofle damskie domowe twarda podeszwa odporna na ścieranie 35-38",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17668946883",
-   "sku": "LN125",
-   "avg": 4.93,
-   "reviews": 72,
-   "dist": {
-    "1": 0,
-    "2": 1,
-    "3": 0,
-    "4": 2,
-    "5": 69
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "17626543549",
-   "name": "Kapcie pantofle damskie 35-38 twarda podeszwa odporne na ścieranie miękkie",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17626543549",
-   "sku": "LN125",
-   "avg": 4.93,
-   "reviews": 72,
-   "dist": {
-    "1": 0,
-    "2": 1,
-    "3": 0,
-    "4": 2,
-    "5": 69
-   },
-   "salesBand": "10-49"
-  },
-  {
-   "offerId": "17532987937",
-   "name": "KAPCIE HOTELOWE PREMIUM DAMSKIE KLAPKI 26 CM TWARDA PODESZWA",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17532987937",
-   "sku": "ZEST-LN125-10",
-   "avg": 4.93,
-   "reviews": 72,
-   "dist": {
-    "1": 0,
-    "2": 1,
-    "3": 0,
-    "4": 2,
-    "5": 69
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "17508413425",
-   "name": "KAPCIE papcie BAMBOSZE klapki PREMIUM TWARDA podeszwa 35-38",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17508413425",
-   "sku": "LN125",
-   "avg": 4.93,
-   "reviews": 72,
-   "dist": {
-    "1": 0,
-    "2": 1,
-    "3": 0,
-    "4": 2,
-    "5": 69
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "17235708456",
-   "name": "KAPCIE HOTELOWE PREMIUM DAMSKIE KLAPKI 26 CM TWARDA PODESZWA",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17235708456",
-   "sku": "LN125",
-   "avg": 4.93,
-   "reviews": 72,
-   "dist": {
-    "1": 0,
-    "2": 1,
-    "3": 0,
-    "4": 2,
-    "5": 69
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "17668996138",
-   "name": "Kapcie klapki pantofle męskie miękkie przepuszczające powietrze 40-43 TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17668996138",
-   "sku": "LN126",
-   "avg": 4.91,
-   "reviews": 75,
-   "dist": {
-    "1": 0,
-    "2": 1,
-    "3": 0,
-    "4": 4,
-    "5": 70
-   },
-   "salesBand": "10-49"
-  },
-  {
-   "offerId": "17619126647",
-   "name": "Bambosze kapcie pantofle męskie twarda podeszwa wsuwane hotel certyfikowane",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17619126647",
-   "sku": "LN126",
-   "avg": 4.91,
-   "reviews": 75,
-   "dist": {
-    "1": 0,
-    "2": 1,
-    "3": 0,
-    "4": 4,
-    "5": 70
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "17533061215",
-   "name": "KLAPKI KAPCIE HOTELOWE PREMIUM MĘSKIE KLAPKI 29 CM TWARDA PODESZWA",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17533061215",
-   "sku": "ZEST-LN126-10",
-   "avg": 4.91,
-   "reviews": 75,
-   "dist": {
-    "1": 0,
-    "2": 1,
-    "3": 0,
-    "4": 4,
-    "5": 70
-   },
-   "salesBand": "10-49"
-  },
-  {
-   "offerId": "17393327828",
-   "name": "KLAPKI KAPCIE HOTELOWE PREMIUM MĘSKIE KLAPKI 29 CM TWARDA PODESZWA",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17393327828",
-   "sku": "LN126",
-   "avg": 4.91,
-   "reviews": 75,
-   "dist": {
-    "1": 0,
-    "2": 1,
-    "3": 0,
-    "4": 4,
-    "5": 70
-   },
-   "salesBand": "10-49"
-  },
-  {
-   "offerId": "17235708662",
-   "name": "KLAPKI KAPCIE HOTELOWE PREMIUM MĘSKIE KLAPKI 29 CM TWARDA PODESZWA",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17235708662",
-   "sku": "LN126",
-   "avg": 4.91,
-   "reviews": 75,
-   "dist": {
-    "1": 0,
-    "2": 1,
-    "3": 0,
-    "4": 4,
-    "5": 70
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "18602651799",
    "name": "Kosz na śmieci Popielnica zewnętrzna STAL NIERDZEWNA Wiaderko 2w1 30L",
    "shop": "toratex_pl",
@@ -9078,6 +8908,57 @@
     "5": 96
    },
    "salesBand": "50-99"
+  },
+  {
+   "offerId": "19206754853",
+   "name": "Głośnik przenośny JBL GO 3 turkusowy 4,2 W BLUETOOTH wodoodporny",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19206754853",
+   "sku": "",
+   "avg": 4.93,
+   "reviews": 12366,
+   "dist": {
+    "1": 96,
+    "2": 28,
+    "3": 66,
+    "4": 310,
+    "5": 11866
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19206723786",
+   "name": "Głośnik przenośny JBL GO 3 niebieski 4,2 W BLUETOOTH wodoodporny",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19206723786",
+   "sku": "",
+   "avg": 4.93,
+   "reviews": 12366,
+   "dist": {
+    "1": 96,
+    "2": 28,
+    "3": 66,
+    "4": 310,
+    "5": 11866
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19206641441",
+   "name": "Głośnik przenośny JBL GO 3 wielokolorowy 4,2 W BLUETOOTH wodoodporny",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19206641441",
+   "sku": "",
+   "avg": 4.93,
+   "reviews": 12366,
+   "dist": {
+    "1": 96,
+    "2": 28,
+    "3": 66,
+    "4": 310,
+    "5": 11866
+   },
+   "salesBand": "1-9"
   }
  ]
 }
