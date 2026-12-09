@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:03:39Z",
+ "updated": "2026-12-09T01:32:34Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -781,7 +781,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18916376346",
@@ -815,7 +815,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18915765016",
@@ -2634,7 +2634,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17736747224",
@@ -5374,23 +5374,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18803864962",
-   "name": "Kołdra 200x200 CAŁOROCZNA antyalergiczna hotelowa do domu TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18803864962",
-   "sku": "LN025B",
-   "avg": 5.0,
-   "reviews": 2,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 2
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "18788951911",
    "name": "Prześcieradło z gumką 160x200x25 gładkie 100% bawełna HOTELOWE trwałe TORA",
    "shop": "toratex_pl",
@@ -5881,7 +5864,7 @@
     "4": 0,
     "5": 2
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18057347746",
@@ -5899,6 +5882,23 @@
     "5": 2
    },
    "salesBand": "0"
+  },
+  {
+   "offerId": "18803864962",
+   "name": "Kołdra 200x200 CAŁOROCZNA antyalergiczna hotelowa do domu TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18803864962",
+   "sku": "LN025B",
+   "avg": 4.67,
+   "reviews": 3,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 2
+   },
+   "salesBand": "1-9"
   },
   {
    "offerId": "18364501983",
@@ -8916,13 +8916,13 @@
    "url": "https://allegro.pl/oferta/17668996138",
    "sku": "LN126",
    "avg": 4.91,
-   "reviews": 74,
+   "reviews": 75,
    "dist": {
     "1": 0,
     "2": 1,
     "3": 0,
     "4": 4,
-    "5": 69
+    "5": 70
    },
    "salesBand": "10-49"
   },
@@ -8933,13 +8933,13 @@
    "url": "https://allegro.pl/oferta/17619126647",
    "sku": "LN126",
    "avg": 4.91,
-   "reviews": 74,
+   "reviews": 75,
    "dist": {
     "1": 0,
     "2": 1,
     "3": 0,
     "4": 4,
-    "5": 69
+    "5": 70
    },
    "salesBand": "1-9"
   },
@@ -8950,13 +8950,13 @@
    "url": "https://allegro.pl/oferta/17533061215",
    "sku": "ZEST-LN126-10",
    "avg": 4.91,
-   "reviews": 74,
+   "reviews": 75,
    "dist": {
     "1": 0,
     "2": 1,
     "3": 0,
     "4": 4,
-    "5": 69
+    "5": 70
    },
    "salesBand": "10-49"
   },
@@ -8967,13 +8967,13 @@
    "url": "https://allegro.pl/oferta/17393327828",
    "sku": "LN126",
    "avg": 4.91,
-   "reviews": 74,
+   "reviews": 75,
    "dist": {
     "1": 0,
     "2": 1,
     "3": 0,
     "4": 4,
-    "5": 69
+    "5": 70
    },
    "salesBand": "10-49"
   },
@@ -8984,30 +8984,13 @@
    "url": "https://allegro.pl/oferta/17235708662",
    "sku": "LN126",
    "avg": 4.91,
-   "reviews": 74,
+   "reviews": 75,
    "dist": {
     "1": 0,
     "2": 1,
     "3": 0,
     "4": 4,
-    "5": 69
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "18999698439",
-   "name": "POPIELNICA ZEWNĘTRZNA STOJĄCA KOSZ ŚMIETNIK METALOWY OGRODOWY 30L 2W1",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18999698439",
-   "sku": "LN001KP",
-   "avg": 4.96,
-   "reviews": 82,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 3,
-    "5": 79
+    "5": 70
    },
    "salesBand": "0"
   },
@@ -9080,53 +9063,19 @@
    "salesBand": "10-49"
   },
   {
-   "offerId": "17899261156",
-   "name": "KOSZO-POPIELNICA 30L KOSZ NA ŚMIECI POPIELNICA POPIELNICZKA Z WIADERKIEM",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17899261156",
-   "sku": "LN001KP",
-   "avg": 4.96,
-   "reviews": 82,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 3,
-    "5": 79
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "17899257378",
-   "name": "POPIELNICA METALOWY ŚMIETNIK KOSZ OGRODOWY STAL NIERDZEWNA POPIELNICZKA 30L",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17899257378",
-   "sku": "LN001KP",
-   "avg": 4.96,
-   "reviews": 82,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 3,
-    "5": 79
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "19126473132",
    "name": "Oryginalna szybka ładowarka Samsung Super Fast Charging 45W USB-C czarna",
    "shop": "TORATEX",
    "url": "https://allegro.pl/oferta/19126473132",
    "sku": "",
    "avg": 4.9,
-   "reviews": 98,
+   "reviews": 100,
    "dist": {
     "1": 2,
     "2": 0,
     "3": 0,
     "4": 2,
-    "5": 94
+    "5": 96
    },
    "salesBand": "50-99"
   }
