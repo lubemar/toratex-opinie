@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:16:21Z",
+ "updated": "2026-12-11T00:54:33Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -526,7 +526,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19202322227",
@@ -628,7 +628,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19201899881",
@@ -2107,7 +2107,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "18158356363",
@@ -2226,7 +2226,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "18135218984",
@@ -2685,7 +2685,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "17666182540",
@@ -6306,7 +6306,7 @@
     "4": 0,
     "5": 4
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18743965988",
@@ -6357,7 +6357,7 @@
     "4": 0,
     "5": 4
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18075645076",
@@ -7210,23 +7210,6 @@
    "salesBand": "10-49"
   },
   {
-   "offerId": "17955486486",
-   "name": "Materac 160x200 H4 H5 DWUSTRONNY Sprężynowo kieszeniowy Antyalergiczny 30cm",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17955486486",
-   "sku": "MV4",
-   "avg": 5.0,
-   "reviews": 8,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 8
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "17665514390",
    "name": "Szlafrok DAMSKI MĘSKI Bawełna 100% Długi Miękki Wiązany Kieszenie rozmiar L",
    "shop": "toratex_pl",
@@ -7346,11 +7329,11 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "17626682772",
-   "name": "Kapcie damskie ZESTAW 10 szt. SPA 35–38 TRWAŁE pantofle z twardą podeszwą",
+   "offerId": "17955486486",
+   "name": "Materac 160x200 H4 H5 DWUSTRONNY Sprężynowo kieszeniowy Antyalergiczny 30cm",
    "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17626682772",
-   "sku": "ZEST-LN125-10",
+   "url": "https://allegro.pl/oferta/17955486486",
+   "sku": "MV4",
    "avg": 5.0,
    "reviews": 9,
    "dist": {
@@ -7411,6 +7394,23 @@
     "4": 0,
     "5": 10
    },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "17626682772",
+   "name": "Kapcie damskie ZESTAW 10 szt. SPA 35–38 TRWAŁE pantofle z twardą podeszwą",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17626682772",
+   "sku": "ZEST-LN125-10",
+   "avg": 5.0,
+   "reviews": 10,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 10
+   },
    "salesBand": "1-9"
   },
   {
@@ -7427,23 +7427,6 @@
     "3": 0,
     "4": 0,
     "5": 10
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "17626812160",
-   "name": "Kapcie pantofle męskie twarda podeszwa oddychające wytrzymałe hotelowe x10",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17626812160",
-   "sku": "ZEST-LN126-10",
-   "avg": 4.82,
-   "reviews": 11,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 2,
-    "5": 9
    },
    "salesBand": "1-9"
   },
@@ -7516,6 +7499,23 @@
    "salesBand": "0"
   },
   {
+   "offerId": "17626812160",
+   "name": "Kapcie pantofle męskie twarda podeszwa oddychające wytrzymałe hotelowe x10",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17626812160",
+   "sku": "ZEST-LN126-10",
+   "avg": 4.83,
+   "reviews": 12,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 10
+   },
+   "salesBand": "1-9"
+  },
+  {
    "offerId": "17755357163",
    "name": "Kołdra 140x200 LETNIA oddychająca ANTYALERGICZNA hotelowa jakość TORA",
    "shop": "toratex_pl",
@@ -7584,23 +7584,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18253512780",
-   "name": "Poduszka 40x40 Bawełna 100% Pikowana SoftCloud 500g Antyalergiczna",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18253512780",
-   "sku": "LN095",
-   "avg": 4.85,
-   "reviews": 13,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 1,
-    "4": 0,
-    "5": 12
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "19003255628",
    "name": "Szlafrok MĘSKI DAMSKI 100% BAWEŁNA Hotelowy SPA wafel unisex TORA rozmiar L",
    "shop": "toratex_pl",
@@ -7652,40 +7635,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "17649347245",
-   "name": "Jasiek 40x40 poduszka mała miękka GRUBA wygodna ODDYCHAJĄCA naturalna 500g",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17649347245",
-   "sku": "LN095",
-   "avg": 4.85,
-   "reviews": 13,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 1,
-    "4": 0,
-    "5": 12
-   },
-   "salesBand": "10-49"
-  },
-  {
-   "offerId": "17215773602",
-   "name": "PODUSZKA 40x40 ANTYALERGICZNA BAWEŁNA PIKOWANA PRESTIGE HOTELOWA",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17215773602",
-   "sku": "LN095",
-   "avg": 4.85,
-   "reviews": 13,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 1,
-    "4": 0,
-    "5": 12
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "18618247638",
    "name": "Poduszka Hotelowa 70x80 900g 100% Mikrofibra Antyalergiczna Komfortowa",
    "shop": "tora_official",
@@ -7718,6 +7667,57 @@
     "5": 12
    },
    "salesBand": "10-49"
+  },
+  {
+   "offerId": "18253512780",
+   "name": "Poduszka 40x40 Bawełna 100% Pikowana SoftCloud 500g Antyalergiczna",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/18253512780",
+   "sku": "LN095",
+   "avg": 4.86,
+   "reviews": 14,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 13
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "17649347245",
+   "name": "Jasiek 40x40 poduszka mała miękka GRUBA wygodna ODDYCHAJĄCA naturalna 500g",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17649347245",
+   "sku": "LN095",
+   "avg": 4.86,
+   "reviews": 14,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 13
+   },
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "17215773602",
+   "name": "PODUSZKA 40x40 ANTYALERGICZNA BAWEŁNA PIKOWANA PRESTIGE HOTELOWA",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/17215773602",
+   "sku": "LN095",
+   "avg": 4.86,
+   "reviews": 14,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 13
+   },
+   "salesBand": "0"
   },
   {
    "offerId": "17817853435",
@@ -7870,7 +7870,7 @@
     "4": 1,
     "5": 15
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "19148284830",
@@ -8040,7 +8040,7 @@
     "4": 0,
     "5": 20
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "17736860426",
@@ -8281,23 +8281,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "19148285134",
-   "name": "Ręcznik 70x140 cm do ciała 100% bawełna 700GSM gruby MIĘKKI premium SPA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19148285134",
-   "sku": "LN037L",
-   "avg": 4.81,
-   "reviews": 26,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 1,
-    "4": 3,
-    "5": 22
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "18789000876",
    "name": "Poduszka 70x80 100% bawełna 1600g HOTELOWA wysoka biała TORA",
    "shop": "toratex_pl",
@@ -8332,6 +8315,23 @@
    "salesBand": "1-9"
   },
   {
+   "offerId": "19148285134",
+   "name": "Ręcznik 70x140 cm do ciała 100% bawełna 700GSM gruby MIĘKKI premium SPA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19148285134",
+   "sku": "LN037L",
+   "avg": 4.81,
+   "reviews": 27,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 3,
+    "5": 23
+   },
+   "salesBand": "10-49"
+  },
+  {
    "offerId": "19148290022",
    "name": "Poduszka 50x70 hotelowa gładka ANTYALERGICZNA średnie podparcie 1000g",
    "shop": "toratex_pl",
@@ -8346,7 +8346,7 @@
     "4": 1,
     "5": 26
    },
-   "salesBand": "10-49"
+   "salesBand": "50-99"
   },
   {
    "offerId": "19148281910",
@@ -8601,7 +8601,7 @@
     "4": 3,
     "5": 36
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "17533061215",
@@ -8805,7 +8805,7 @@
     "4": 2,
     "5": 48
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17602949491",
@@ -8893,21 +8893,38 @@
    "salesBand": "10-49"
   },
   {
-   "offerId": "19126473132",
-   "name": "Oryginalna szybka ładowarka Samsung Super Fast Charging 45W USB-C czarna",
+   "offerId": "19210170286",
+   "name": "Głośnik przenośny JBL GO 3 pomarańczowy 4,2 W wodoodporny BLUETOOTH hit",
    "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19126473132",
+   "url": "https://allegro.pl/oferta/19210170286",
    "sku": "",
-   "avg": 4.9,
-   "reviews": 100,
+   "avg": 4.93,
+   "reviews": 12366,
    "dist": {
-    "1": 2,
-    "2": 0,
-    "3": 0,
-    "4": 2,
-    "5": 96
+    "1": 96,
+    "2": 28,
+    "3": 66,
+    "4": 310,
+    "5": 11866
    },
-   "salesBand": "50-99"
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19210093041",
+   "name": "Głośnik przenośny JBL GO 3 MORO 4,2 W wodoodporny BLUETOOTH hit",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19210093041",
+   "sku": "",
+   "avg": 4.93,
+   "reviews": 12366,
+   "dist": {
+    "1": 96,
+    "2": 28,
+    "3": 66,
+    "4": 310,
+    "5": 11866
+   },
+   "salesBand": "0"
   },
   {
    "offerId": "19206754853",
@@ -8941,7 +8958,7 @@
     "4": 310,
     "5": 11866
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "19206641441",
@@ -8958,7 +8975,7 @@
     "4": 310,
     "5": 11866
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   }
  ]
 }
