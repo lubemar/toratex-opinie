@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:42:23Z",
+ "updated": "2026-12-12T19:07:36Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -6479,23 +6479,6 @@
    "salesBand": "10-49"
   },
   {
-   "offerId": "17668190356",
-   "name": "Szlafrok DAMSKI Hotelowy SPA miękki puszysty długi z kieszeniami rozmiar M",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17668190356",
-   "sku": "LN127",
-   "avg": 5.0,
-   "reviews": 4,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 4
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "17619514619",
    "name": "Ręcznik 50x100 do rąk 100% bawełna mega chłonny miękki trwały 300 prań",
    "shop": "toratex_pl",
@@ -6578,7 +6561,7 @@
     "4": 1,
     "5": 4
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18618276010",
@@ -6766,6 +6749,23 @@
     "5": 5
    },
    "salesBand": "0"
+  },
+  {
+   "offerId": "17668190356",
+   "name": "Szlafrok DAMSKI Hotelowy SPA miękki puszysty długi z kieszeniami rozmiar M",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17668190356",
+   "sku": "LN127",
+   "avg": 5.0,
+   "reviews": 5,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 5
+   },
+   "salesBand": "1-9"
   },
   {
    "offerId": "16333838885",
@@ -7632,7 +7632,7 @@
     "4": 2,
     "5": 11
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "18488951909",
