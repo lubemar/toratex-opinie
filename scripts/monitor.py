@@ -59,6 +59,17 @@ TIER2_MAX_WAIT_H = 26
 REVIEWS_ACTOR = "memo23/allegro-scraper"
 TOKENS = {}  # access tokeny Allegro z bieżącego przebiegu (tylko w pamięci)
 
+# --- progi ostrożnościowe Tier 2 (po incydencie JBL 09.12.2026: 1 przebieg = 4,60 USD) ---
+# Opinie na Allegro są wspólne dla PRODUKTU katalogowego. Gdy wystawimy produkt ogólnodostępny
+# (np. głośnik JBL), aktor pobiera i nalicza opinie wszystkich sprzedawców.
+MAX_PRODUCT_RATINGS = 200   # oferta z większą liczbą ocen = produkt "obcy", nie pobieramy opinii
+FOREIGN_MIN_ROWS = 10       # min. liczba pobranych opinii, by oceniać udział obcych sprzedawców
+FOREIGN_SHARE = 0.5         # > 50% opinii z obcych kont -> produkt trafia na listę blokad
+COST_PER_REVIEW = 0.003     # USD za 1 pobraną opinię (plan darmowy Apify)
+RUN_BUDGET_USD = 0.50       # budżet zwykłego dziennego przebiegu (nadwyżka czeka w kolejce)
+BACKFILL_BUDGET_USD = 3.00  # budżet ręcznego backfillu
+MIN_CREDIT_USD = 0.05       # poniżej tylu USD na koncie Apify token uznajemy za wyczerpany
+
 
 # ---------------------------------------------------------------- narzędzia
 
@@ -424,12 +435,16 @@ def apify_usage(token):
         return None
 
 
-def run_actor(actor, token, payload, timeout_s=1500, actor_timeout=600):
+def run_actor(actor, token, payload, timeout_s=1500, actor_timeout=600, max_charge=None):
     """Odpala aktora Apify i zwraca itemy z datasetu.
-    actor_timeout = limit czasu pojedynczego runu po stronie Apify (sekundy)."""
+    actor_timeout = limit czasu pojedynczego runu po stronie Apify (sekundy).
+    max_charge = twardy limit kosztu runu w USD (Apify sam zatrzyma run po jego osiagnieciu)."""
+    params = {"token": token, "timeout": actor_timeout}
+    if max_charge:
+        params["maxTotalChargeUsd"] = f"{max_charge:.2f}"
     r = requests.post(
         f"https://api.apify.com/v2/acts/{actor}/runs",
-        params={"token": token, "timeout": actor_timeout}, json=payload, timeout=60,
+        params=params, json=payload, timeout=60,
     )
     if r.status_code == 402:
         raise ApifyCreditError(f"Brak kredytu Apify (HTTP 402): {r.text[:200]}")
@@ -464,13 +479,17 @@ def run_actor(actor, token, payload, timeout_s=1500, actor_timeout=600):
 
 CHUNK_SIZE = 25  # ofert na jeden run aktora — Allegro blokuje masowe wejscia, wiec male paczki
 
-def apify_scrape(urls, alerts):
+def apify_scrape(urls, alerts, budget=RUN_BUDGET_USD):
     """Scrapuje opinie partiami (CHUNK_SIZE produktow/run). Tolerancja czesciowych bledow:
     jedna paczka padnie -> reszta leci dalej, zebrane opinie sie zapisuja.
     Fallback na drugi token przy braku kredytu. Zwraca (items, lista_url_z_nieudanych_paczek).
 
     Zawsze komplet opinii produktu (maxReviewsPerProduct=0): aktor zwraca opinie
     w kolejnosci Allegro, nie od najnowszych — limit gubilby nowe opinie.
+
+    budget = limit kosztu calego wywolania (USD). Kazdy run dostaje twardy limit
+    maxTotalChargeUsd; po wyczerpaniu budzetu dalsze paczki zostaja w kolejce.
+    Brak kredytu na wszystkich tokenach -> ApifyCreditError (to nie awaria).
     """
     # Uwaga: stara zmienna APIFY_ACTOR_ID celowo ignorowana (wskazywala na zepsutego
     # aktora e-commerce/allegro-reviews-scraper, ktory od 28.10.2026 zwraca 0 wynikow).
@@ -491,20 +510,46 @@ def apify_scrape(urls, alerts):
     chunks = [urls[i:i + CHUNK_SIZE] for i in range(0, len(urls), CHUNK_SIZE)]
     all_items, failed, failed_urls = [], 0, []
     credit_dead = set()  # tokeny bez kredytu — nie probujemy ich ponownie
+    remaining = {}       # token -> pozostaly kredyt USD (None = nieznany)
+    for ti, tok in enumerate(tokens, start=1):
+        u = apify_usage(tok)
+        remaining[ti] = (u[1] - u[0]) if u else None
+        if remaining[ti] is not None and remaining[ti] < MIN_CREDIT_USD:
+            log(f"Token Apify #{ti}: kredyt wyczerpany (zostalo ${remaining[ti]:.2f}) — pomijam")
+            credit_dead.add(ti)
+    if len(credit_dead) == len(tokens):
+        raise ApifyCreditError("kredyt wyczerpany na wszystkich tokenach Apify")
+    budget_left = float(budget)
+    last = None
 
     for ci, chunk in enumerate(chunks, start=1):
+        if budget_left < 0.03:
+            log(f"Budzet przebiegu (${budget:.2f}) wyczerpany — paczki {ci}..{len(chunks)} zostaja w kolejce")
+            for rest in chunks[ci - 1:]:
+                failed += 1
+                failed_urls.extend(rest)
+            break
         payload = dict(base)
         payload[urls_key] = ([{"url": u} for u in chunk] if urls_format == "objects"
                              else list(chunk))
-        ok, last = False, None
+        ok = False
         for ti, tok in enumerate(tokens, start=1):
             if ti in credit_dead:
                 continue
+            cap = budget_left
+            if remaining.get(ti) is not None:
+                cap = min(cap, remaining[ti] - 0.01)
+            cap = max(round(cap, 2), 0.03)
             try:
-                items = run_actor(actor, tok, payload)
+                items = run_actor(actor, tok, payload, max_charge=cap)
                 all_items.extend(items)
+                spent = len(items) * COST_PER_REVIEW + 0.01
+                budget_left -= spent
+                if remaining.get(ti) is not None:
+                    remaining[ti] -= spent
                 log(f"Apify paczka {ci}/{len(chunks)} OK (token #{ti}): "
-                    f"{len(items)} itemow [{len(chunk)} ofert]")
+                    f"{len(items)} itemow [{len(chunk)} ofert], limit runu ${cap:.2f}, "
+                    f"szac. koszt ${spent:.2f}")
                 ok = True
                 break
             except ApifyCreditError as e:
@@ -526,6 +571,8 @@ def apify_scrape(urls, alerts):
                 failed_urls.extend(rest)
             break
 
+    if not all_items and failed and len(credit_dead) == len(tokens):
+        raise ApifyCreditError(f"kredyt wyczerpany na wszystkich tokenach Apify ({last})")
     if not all_items and failed:
         raise RuntimeError(f"Apify: wszystkie {failed} paczek nieudane (ostatni blad: {last})")
     if failed:
@@ -959,8 +1006,8 @@ def main():
     elif forced:
         to_scrape_ids = list(forced.keys())
         reason = "FORCE"
-    elif pending and ((local.hour >= TIER2_HOUR and meta.get("tier2Date") != today_pl)
-                      or oldest_h >= TIER2_MAX_WAIT_H):
+    elif pending and meta.get("tier2Date") != today_pl and (
+            local.hour >= TIER2_HOUR or oldest_h >= TIER2_MAX_WAIT_H):
         to_scrape_ids = list(pending.keys())
         reason = (f"wieczorny scrape kolejki" if local.hour >= TIER2_HOUR
                   else f"kolejka czeka {oldest_h:.0f} h")
@@ -970,8 +1017,37 @@ def main():
         if pending:
             log(f"Tier 2: {len(pending)} ofert w kolejce — scrape po {TIER2_HOUR}:00 (czas PL)")
 
-    # --- grupowanie po produkcie: jedna oferta na produkt (opinie sa wspolne dla produktu)
+    # --- progi ostroznosciowe: produkty "obce" (ogolnodostepne) nie ida do Apify
     pcache = load_json(DATA / "products.json", {})
+    config = load_json(DATA / "config.json", {})
+    allow = set(str(x) for x in config.get("alwaysScrapeOfferIds", []))
+    max_ratings = int(config.get("maxProductRatings", MAX_PRODUCT_RATINGS))
+    blocked_offers = meta.setdefault("blockedOffers", {})
+    blocked_products = meta.setdefault("blockedProducts", {})
+    newly_blocked = []
+
+    def _block(oid, reason):
+        c = current.get(oid, {})
+        if oid not in blocked_offers:
+            blocked_offers[oid] = {"reason": reason, "since": iso(), "name": c.get("name", ""),
+                                   "shop": c.get("shop", ""), "ratings": c.get("total", 0)}
+            newly_blocked.append(oid)
+        pending.pop(oid, None)
+
+    for oid in list(pending.keys()) + list(to_scrape_ids):
+        if oid in allow:
+            continue
+        c = current.get(oid, {})
+        if c.get("total", 0) > max_ratings:
+            _block(oid, f"ponad {max_ratings} ocen ({c.get('total')}) — produkt ogolnodostepny")
+        elif oid in blocked_offers or pcache.get(oid) in blocked_products:
+            _block(oid, "produkt na liscie blokad")
+    skipped = [o for o in to_scrape_ids if o in blocked_offers and o not in allow]
+    if skipped:
+        log(f"PROG: pominieto {len(skipped)} ofert produktow ogolnodostepnych/zablokowanych: {skipped[:10]}")
+    to_scrape_ids = [o for o in to_scrape_ids if o not in set(skipped)]
+
+    # --- grupowanie po produkcie: jedna oferta na produkt (opinie sa wspolne dla produktu)
     groups = {}
     for oid in to_scrape_ids:
         pid = pcache.get(oid)
@@ -984,18 +1060,57 @@ def main():
         groups.setdefault(pid or f"offer:{oid}", []).append(oid)
     rep_of = {}             # oferta reprezentujaca produkt -> wszystkie oferty produktu
     for key, oids in groups.items():
+        if key in blocked_products:
+            for o in oids:
+                _block(o, "produkt na liscie blokad")
+            continue
         rep = next((o for o in oids if o in current), oids[0])
         rep_of[rep] = oids
 
+    # --- budzet przebiegu: najpierw najmniejsze produkty, nadwyzka czeka w kolejce do jutra
+    budget = BACKFILL_BUDGET_USD if backfill else float(config.get("runBudgetUsd", RUN_BUDGET_USD))
+    def _est(rep):   # szacowany koszt: liczba ocen produktu x cena opinii (z zapasem — nie kazda ocena ma tresc)
+        return max(current.get(o, {}).get("total", 0) for o in rep_of[rep]) * COST_PER_REVIEW + 0.005
+    deferred, est_total = 0, 0.0
+    if rep_of:
+        picked = {}
+        for rep in sorted(rep_of, key=_est):
+            if picked and est_total + _est(rep) > budget:
+                deferred += 1
+                continue
+            picked[rep] = rep_of[rep]
+            est_total += _est(rep)
+        if deferred:
+            log(f"PROG: budzet ${budget:.2f} — {deferred} produktow odlozonych na kolejny dzien "
+                f"(szac. koszt wybranych ${est_total:.2f})")
+        rep_of = picked
+
     new_reviews, newly_negative = [], []
-    scrape_failed = empty_failure = False
+    scrape_failed = empty_failure = credit_out = False
     rows = 0
     if rep_of:
-        log(f"Tier 2 ({reason}): {len(to_scrape_ids)} ofert -> {len(rep_of)} produktow")
+        log(f"Tier 2 ({reason}): {len(to_scrape_ids)} ofert -> {len(rep_of)} produktow, "
+            f"szac. koszt ${est_total:.2f}, budzet ${budget:.2f}")
         urls = [current.get(o, {}).get("url") or f"https://allegro.pl/oferta/{o}" for o in rep_of]
         try:
-            items, failed_urls = apify_scrape(urls, alerts)
+            items, failed_urls = apify_scrape(urls, alerts, budget=max(budget, est_total) * 1.2)
             rows = len(items)
+            # prog 3: produkt, ktorego opinie pochodza glownie z obcych kont -> blokada na przyszlosc
+            per_q = {}
+            for it in items:
+                q = extract_offer_id(it)
+                seller = str(it.get("sellerLogin") or "").lower()
+                a = per_q.setdefault(q, [0, 0, it.get("productId")])
+                a[0] += 1
+                if seller and seller not in LOGIN_TO_SHOP:
+                    a[1] += 1
+            for q, (n, foreign_n, pid) in per_q.items():
+                if q not in allow and n >= FOREIGN_MIN_ROWS and foreign_n / n > FOREIGN_SHARE:
+                    if pid:
+                        blocked_products[str(pid)] = {"since": iso(), "foreignShare": round(foreign_n / n, 2)}
+                    for o in rep_of.get(q, [q]):
+                        _block(o, f"{foreign_n}/{n} pobranych opinii pochodzi od obcych sprzedawcow")
+                    log(f"PROG: produkt oferty {q} zablokowany — {foreign_n}/{n} opinii z obcych kont")
             for it in items:   # aktor podaje productId — uzupelniamy cache
                 q, pid = extract_offer_id(it), it.get("productId")
                 if q and pid:
@@ -1015,6 +1130,21 @@ def main():
                 + (f"; {len(failed_ids)} produktow zostaje w kolejce (nieudane paczki)" if failed_ids else ""))
             empty_failure = check_empty_results(meta, len(rep_of) - len(failed_ids), rows) \
                 if len(rep_of) > len(failed_ids) else False
+        except ApifyCreditError as e:
+            credit_out = True
+            log(f"Tier 2 wstrzymany: {e}. Kolejka ({len(pending)} ofert) czeka — to nie awaria.")
+            last_mail = meta.get("creditMailAt")
+            if not last_mail or (now() - dt.datetime.fromisoformat(
+                    last_mail.replace("Z", "+00:00"))).days >= 25:
+                send_email(
+                    "[INFO] Kredyt Apify wyczerpany — pobieranie opinii wstrzymane",
+                    f"<p>Darmowy kredyt Apify na ten okres rozliczeniowy się skończył. "
+                    f"Wykrywanie zmian ocen (Tier 1) i kokpit działają normalnie; treści nowych opinii "
+                    f"({len(pending)} ofert w kolejce) zostaną pobrane automatycznie, gdy kredyt się odnowi "
+                    f"lub gdy dodasz drugi token.</p><p>Ten mail przychodzi raz na okres rozliczeniowy.</p>",
+                    todo=("Nic pilnego. Opcjonalnie: dodaj sekret <code>APIFY_TOKEN_2</code> "
+                          "(token z drugiego konta Apify) — system przełączy się sam przy następnym przebiegu."))
+                meta["creditMailAt"] = iso()
         except Exception as e:
             scrape_failed = True
             log(f"BŁĄD Tier 2: {e}")
@@ -1027,6 +1157,20 @@ def main():
                       "Jeśli błąd powtarza się przez kilka dni: sprawdź kredyt na apify.com "
                       "(Usage) oraz czy aktor <code>memo23/allegro-scraper</code> "
                       "nadal działa (Runs → ostatni run → Log)."))
+
+    if newly_blocked:
+        lis = "".join(
+            f"<li><b>{blocked_offers[o].get('name') or o}</b> ({blocked_offers[o].get('shop')}, "
+            f"oferta {o}, ocen: {blocked_offers[o].get('ratings')}) — {blocked_offers[o].get('reason')}</li>"
+            for o in newly_blocked)
+        send_email(
+            f"[INFO] Pominięto pobieranie opinii dla {len(newly_blocked)} ofert (próg ostrożnościowy)",
+            f"<p>Te oferty wyglądają na produkty ogólnodostępne (opinie wielu sprzedawców). "
+            f"Pobieranie ich opinii kosztowałoby dużo i nie dotyczy naszych produktów, więc system "
+            f"je pomija. Oceny (gwiazdki) nadal są śledzone w widoku Produkty.</p><ul>{lis}</ul>",
+            todo=("Zwykle nic. Jeśli któraś oferta to jednak NASZ produkt i chcesz jej opinie: "
+                  "dopisz jej numer do <code>data/config.json</code> → <code>alwaysScrapeOfferIds</code> "
+                  "(albo napisz w wątku OPINIE dashboard)."))
 
     # --- zapis stanu: zawsze (zmiany czekaja w kolejce, wiec nic nie ginie)
     slim_state = {oid: {"avg": c.get("avg", 0), "total": c.get("total", 0),
@@ -1054,7 +1198,8 @@ def main():
     entry = {"date": now().strftime("%Y-%m-%d"), "offersChecked": len(current),
              "deltas": len(deltas), "newReviews": len(new_reviews), "negativeNew": neg_new,
              "scrapeFailed": scrape_failed or empty_failure,
-             "products": len(rep_of), "rows": rows, "pending": len(pending)}
+             "products": len(rep_of), "rows": rows, "pending": len(pending),
+             "skipped": len(skipped), "deferred": deferred, "creditOut": credit_out}
     history.append(entry)
     (DATA / "history.jsonl").parent.mkdir(parents=True, exist_ok=True)
     (DATA / "history.jsonl").write_text(
@@ -1088,6 +1233,7 @@ def main():
         "offersChecked": len(current), "lastDeltas": len(deltas),
         "lastNewReviews": len(new_reviews), "apifyUsage": meta.get("apifyUsage", []),
         "pendingOffers": len(pending), "lastTier2": meta.get("tier2Date"),
+        "tier2Paused": credit_out, "blockedOffers": len(meta.get("blockedOffers", {})),
     })
 
     if scrape_failed or empty_failure:
