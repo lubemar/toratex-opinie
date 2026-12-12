@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:19:51Z",
+ "updated": "2026-12-12T14:42:23Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -696,7 +696,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19088691670",
@@ -1240,7 +1240,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "18547508499",
@@ -3773,7 +3773,7 @@
     "4": 0,
     "5": 1
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18946565230",
@@ -7547,7 +7547,7 @@
     "4": 1,
     "5": 11
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18615114100",
@@ -8349,23 +8349,6 @@
    "salesBand": "10-49"
   },
   {
-   "offerId": "19148290022",
-   "name": "Poduszka 50x70 hotelowa gładka ANTYALERGICZNA średnie podparcie 1000g",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19148290022",
-   "sku": "LN017",
-   "avg": 4.96,
-   "reviews": 27,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 1,
-    "5": 26
-   },
-   "salesBand": "50-99"
-  },
-  {
    "offerId": "19148281910",
    "name": "Poduszka hotelowa 50x70 CERTYFIKOWANA antyalergiczna BAWEŁNA 1300g TORA",
    "shop": "toratex_pl",
@@ -8398,6 +8381,23 @@
     "5": 27
    },
    "salesBand": "100+"
+  },
+  {
+   "offerId": "19148290022",
+   "name": "Poduszka 50x70 hotelowa gładka ANTYALERGICZNA średnie podparcie 1000g",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19148290022",
+   "sku": "LN017",
+   "avg": 4.96,
+   "reviews": 28,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 27
+   },
+   "salesBand": "50-99"
   },
   {
    "offerId": "18256894763",
@@ -9009,7 +9009,7 @@
     "4": 310,
     "5": 11867
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19206754853",

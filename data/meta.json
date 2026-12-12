@@ -1,17 +1,17 @@
 {
- "lastRun": "2026-12-11T20:17:33Z",
+ "lastRun": "2026-12-12T14:39:41Z",
  "auth": {
   "tora_official": {
-   "lastRotation": "2026-12-11T20:17:35Z",
-   "lastRefreshOk": "2026-12-11T20:17:35Z"
+   "lastRotation": "2026-12-12T14:39:43Z",
+   "lastRefreshOk": "2026-12-12T14:39:43Z"
   },
   "toratex_pl": {
-   "lastRotation": "2026-12-11T20:17:55Z",
-   "lastRefreshOk": "2026-12-11T20:17:55Z"
+   "lastRotation": "2026-12-12T14:40:02Z",
+   "lastRefreshOk": "2026-12-12T14:40:02Z"
   },
   "TORATEX": {
-   "lastRotation": "2026-12-11T20:19:22Z",
-   "lastRefreshOk": "2026-12-11T20:19:22Z"
+   "lastRotation": "2026-12-12T14:41:26Z",
+   "lastRefreshOk": "2026-12-12T14:41:26Z"
   }
  },
  "apifyUsage": [
@@ -20,15 +20,87 @@
    "usedUsd": 5.0,
    "limitUsd": 5.0,
    "pct": 100.0
+  },
+  {
+   "token": 2,
+   "usedUsd": 0.04,
+   "limitUsd": 5.0,
+   "pct": 0.8
   }
  ],
- "lastSuccess": "2026-12-11T00:54:33Z",
+ "lastSuccess": "2026-12-12T14:42:23Z",
  "offersChecked": 532,
- "lastDeltas": 12,
- "lastNewReviews": 0,
+ "lastDeltas": 1,
+ "lastNewReviews": 3,
  "digestSent": "2026-12-07",
- "tier2Date": "2026-12-09",
+ "tier2Date": "2026-12-12",
  "emptyStreak": 0,
- "pendingOffers": 19,
- "apifyWarn_1": "2026-12"
+ "pendingOffers": 1,
+ "apifyWarn_1": "2026-12",
+ "blockedOffers": {
+  "19210170286": {
+   "reason": "ponad 200 ocen (12367) — produkt ogolnodostepny",
+   "since": "2026-12-12T14:41:49Z",
+   "name": "Głośnik przenośny JBL GO 3 pomarańczowy 4,2 W wodoodporny BLUETOOTH hit",
+   "shop": "TORATEX",
+   "ratings": 12367
+  },
+  "19210093041": {
+   "reason": "ponad 200 ocen (12367) — produkt ogolnodostepny",
+   "since": "2026-12-12T14:41:49Z",
+   "name": "Głośnik przenośny JBL GO 3 MORO 4,2 W wodoodporny BLUETOOTH hit",
+   "shop": "TORATEX",
+   "ratings": 12367
+  },
+  "19213643668": {
+   "reason": "ponad 200 ocen (12367) — produkt ogolnodostepny",
+   "since": "2026-12-12T14:41:49Z",
+   "name": "Głośnik przenośny JBL GO 3 pudrowy róż 4,2 W wodoodporny BLUETOOTH hit",
+   "shop": "TORATEX",
+   "ratings": 12367
+  },
+  "19213585620": {
+   "reason": "ponad 200 ocen (12367) — produkt ogolnodostepny",
+   "since": "2026-12-12T14:41:49Z",
+   "name": "Głośnik przenośny JBL GO 3 czarny 4,2 W wodoodporny BLUETOOTH hit",
+   "shop": "TORATEX",
+   "ratings": 12367
+  },
+  "19213461745": {
+   "reason": "ponad 200 ocen (1893) — produkt ogolnodostepny",
+   "since": "2026-12-12T14:41:49Z",
+   "name": "Głośnik przenośny JBL Clip 4 pomarańczowy Bluetooth wodoodporny TOP",
+   "shop": "TORATEX",
+   "ratings": 1893
+  },
+  "19213118862": {
+   "reason": "ponad 200 ocen (278) — produkt ogolnodostepny",
+   "since": "2026-12-12T14:41:49Z",
+   "name": "Samsung ładowarka sieciowa ADAPTER 15W PD usb-C Z KABLEM",
+   "shop": "TORATEX",
+   "ratings": 278
+  },
+  "19206754853": {
+   "reason": "ponad 200 ocen (12367) — produkt ogolnodostepny",
+   "since": "2026-12-12T14:41:49Z",
+   "name": "Głośnik przenośny JBL GO 3 turkusowy 4,2 W BLUETOOTH wodoodporny",
+   "shop": "TORATEX",
+   "ratings": 12367
+  },
+  "19206723786": {
+   "reason": "ponad 200 ocen (12367) — produkt ogolnodostepny",
+   "since": "2026-12-12T14:41:49Z",
+   "name": "Głośnik przenośny JBL GO 3 niebieski 4,2 W BLUETOOTH wodoodporny",
+   "shop": "TORATEX",
+   "ratings": 12367
+  },
+  "19113070814": {
+   "reason": "ponad 200 ocen (532) — produkt ogolnodostepny",
+   "since": "2026-12-12T14:41:49Z",
+   "name": "Ładowarka sieciowa Samsung 45W USB typ C czarna",
+   "shop": "TORATEX",
+   "ratings": 532
+  }
+ },
+ "blockedProducts": {}
 }
