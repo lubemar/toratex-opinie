@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:07:36Z",
+ "updated": "2026-12-13T18:43:19Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -169,7 +169,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19203034678",
@@ -560,7 +560,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19202002558",
@@ -645,7 +645,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19201880415",
@@ -3382,7 +3382,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19088743006",
@@ -4138,23 +4138,6 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/18225371983",
    "sku": "MSP5",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "18207387648",
-   "name": "Komplet pościeli 260x240 + 2 poszewki 50x70 100% bawełna hotelowa zakładka",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18207387648",
-   "sku": "LN243",
    "avg": 5.0,
    "reviews": 1,
    "dist": {
@@ -5558,7 +5541,7 @@
     "4": 0,
     "5": 2
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18006650301",
@@ -6170,7 +6153,7 @@
     "4": 0,
     "5": 3
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "17314982520",
@@ -7088,7 +7071,7 @@
     "4": 0,
     "5": 7
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "18527475001",
@@ -7193,23 +7176,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "19068909539",
-   "name": "Poduszka 70x80 antyalergiczna HOTELOWA 100% mikrofibra 1600g do domu TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19068909539",
-   "sku": "LN100 CLASSIC",
-   "avg": 5.0,
-   "reviews": 8,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 8
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "18466466102",
    "name": "Poszewka 40x40 Jasiek – Oddychająca, Antypotowa, Komfortowy Sen",
    "shop": "toratex_pl",
@@ -7293,6 +7259,23 @@
     "5": 9
    },
    "salesBand": "0"
+  },
+  {
+   "offerId": "19068909539",
+   "name": "Poduszka 70x80 antyalergiczna HOTELOWA 100% mikrofibra 1600g do domu TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19068909539",
+   "sku": "LN100 CLASSIC",
+   "avg": 5.0,
+   "reviews": 9,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 9
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "19003863746",
@@ -7445,7 +7428,7 @@
     "4": 0,
     "5": 10
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "19062115552",
@@ -8366,23 +8349,6 @@
    "salesBand": "10-49"
   },
   {
-   "offerId": "18466527307",
-   "name": "Poszewka 50x70 – 100% Bawełna Certyfikowana, Antyalergiczna BALANCE",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18466527307",
-   "sku": "LN104B",
-   "avg": 4.93,
-   "reviews": 28,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 1,
-    "4": 0,
-    "5": 27
-   },
-   "salesBand": "100+"
-  },
-  {
    "offerId": "19148290022",
    "name": "Poduszka 50x70 hotelowa gładka ANTYALERGICZNA średnie podparcie 1000g",
    "shop": "toratex_pl",
@@ -8398,6 +8364,23 @@
     "5": 27
    },
    "salesBand": "50-99"
+  },
+  {
+   "offerId": "18466527307",
+   "name": "Poszewka 50x70 – 100% Bawełna Certyfikowana, Antyalergiczna BALANCE",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18466527307",
+   "sku": "LN104B",
+   "avg": 4.93,
+   "reviews": 29,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 28
+   },
+   "salesBand": "100+"
   },
   {
    "offerId": "18256894763",
@@ -8933,13 +8916,13 @@
    "url": "https://allegro.pl/oferta/19213461745",
    "sku": "",
    "avg": 4.93,
-   "reviews": 1893,
+   "reviews": 1894,
    "dist": {
     "1": 14,
     "2": 2,
     "3": 11,
     "4": 48,
-    "5": 1818
+    "5": 1819
    },
    "salesBand": "0"
   },
@@ -8958,7 +8941,7 @@
     "4": 310,
     "5": 11867
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19213585620",
@@ -8975,7 +8958,7 @@
     "4": 310,
     "5": 11867
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "19210170286",
@@ -9026,7 +9009,7 @@
     "4": 310,
     "5": 11867
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "19206723786",
