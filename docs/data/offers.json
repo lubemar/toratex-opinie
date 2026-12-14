@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:43:19Z",
+ "updated": "2026-12-14T20:16:00Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -41,23 +41,6 @@
    "shop": "tora_official",
    "url": "https://allegro.pl/oferta/19203072026",
    "sku": "LN009Z",
-   "avg": 0,
-   "reviews": 0,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 0
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "19203070312",
-   "name": "Poszewka na poduszkę 50x70 ANTYALERGICZNA 100% bawełna na zamek TORA",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/19203070312",
-   "sku": "LN104Z",
    "avg": 0,
    "reviews": 0,
    "dist": {
@@ -595,23 +578,6 @@
     "5": 0
    },
    "salesBand": "0"
-  },
-  {
-   "offerId": "19201966148",
-   "name": "Poszewka na poduszkę 50x70 ANTYALERGICZNA 100% bawełna na zamek TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19201966148",
-   "sku": "LN104Z",
-   "avg": 0,
-   "reviews": 0,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 0
-   },
-   "salesBand": "1-9"
   },
   {
    "offerId": "19201932225",
@@ -3555,6 +3521,23 @@
    "salesBand": "1-9"
   },
   {
+   "offerId": "19203070312",
+   "name": "Poszewka na poduszkę 50x70 ANTYALERGICZNA 100% bawełna na zamek TORA",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/19203070312",
+   "sku": "LN104Z",
+   "avg": 5.0,
+   "reviews": 1,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "18529995021",
    "name": "Materac ROYAL 200x200 H5 Premium 30cm +TOPPER kieszeniowy jednostronny TORA",
    "shop": "tora_official",
@@ -3713,6 +3696,23 @@
    "shop": "tora_official",
    "url": "https://allegro.pl/oferta/18354887902",
    "sku": "MT2",
+   "avg": 5.0,
+   "reviews": 1,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+   },
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "19201966148",
+   "name": "Poszewka na poduszkę 50x70 ANTYALERGICZNA 100% bawełna na zamek TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19201966148",
+   "sku": "LN104Z",
    "avg": 5.0,
    "reviews": 1,
    "dist": {
@@ -4524,23 +4524,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "17773739832",
-   "name": "Poszwa na kołdrę 160x200 oddychająca hotelowa bawełna antyalergiczna zamek",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17773739832",
-   "sku": "LN160",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "17773637109",
    "name": "Poszwa na kołdrę 200x200 pościel bawełniana biała hotelowa 300TC zamek",
    "shop": "toratex_pl",
@@ -4966,45 +4949,11 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "19183917739",
-   "name": "Materac 140x200 Twardy H5 kieszeniowy sprężynowy Antyalergiczny TORA 30 cm",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19183917739",
-   "sku": "MR3",
-   "avg": 4.0,
-   "reviews": 2,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 1,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "18034813314",
    "name": "Materac 140x200 SPRĘŻYNOWO KIESZENIOWY twardy 7 stref ANTYALERGICZNY 25cm",
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/18034813314",
    "sku": "MTP3",
-   "avg": 4.0,
-   "reviews": 2,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 1,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "17960874210",
-   "name": "Materac 140x200 Twardy H5 kieszeniowy sprężynowy Antyalergiczny TORA 30 cm",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17960874210",
-   "sku": "MR3",
    "avg": 4.0,
    "reviews": 2,
    "dist": {
@@ -5541,7 +5490,7 @@
     "4": 0,
     "5": 2
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "18006650301",
@@ -5593,6 +5542,23 @@
     "5": 2
    },
    "salesBand": "0"
+  },
+  {
+   "offerId": "17773739832",
+   "name": "Poszwa na kołdrę 160x200 oddychająca hotelowa bawełna antyalergiczna zamek",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17773739832",
+   "sku": "LN160",
+   "avg": 5.0,
+   "reviews": 2,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+   },
+   "salesBand": "1-9"
   },
   {
    "offerId": "17706281284",
@@ -5677,7 +5643,7 @@
     "4": 0,
     "5": 2
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "16416008504",
@@ -5782,6 +5748,40 @@
    "salesBand": "0"
   },
   {
+   "offerId": "19183917739",
+   "name": "Materac 140x200 Twardy H5 kieszeniowy sprężynowy Antyalergiczny TORA 30 cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19183917739",
+   "sku": "MR3",
+   "avg": 4.33,
+   "reviews": 3,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 2
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "17960874210",
+   "name": "Materac 140x200 Twardy H5 kieszeniowy sprężynowy Antyalergiczny TORA 30 cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17960874210",
+   "sku": "MR3",
+   "avg": 4.33,
+   "reviews": 3,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 2
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "18803864962",
    "name": "Kołdra 200x200 CAŁOROCZNA antyalergiczna hotelowa do domu TORA",
    "shop": "toratex_pl",
@@ -5796,7 +5796,7 @@
     "4": 1,
     "5": 2
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "18364501983",
@@ -5966,7 +5966,7 @@
     "4": 0,
     "5": 3
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "18034685396",
@@ -6207,23 +6207,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18527316505",
-   "name": "Ręcznik TORA 50x100 100% Bawełna GRUBY do rąk SPA premium 700GSM",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18527316505",
-   "sku": "LN035L",
-   "avg": 5.0,
-   "reviews": 4,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 4
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "19183923882",
    "name": "Materac 120x200 średnio twardy KIESZENIOWY z TOPEREM Kaszmir wysoki 25cm",
    "shop": "toratex_pl",
@@ -6306,7 +6289,7 @@
     "4": 0,
     "5": 4
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "18743965988",
@@ -6341,23 +6324,6 @@
     "5": 4
    },
    "salesBand": "1-9"
-  },
-  {
-   "offerId": "18485739957",
-   "name": "Ręcznik 50x100 cm do rąk ciała 100% bawełna 700GSM gruby MIĘKKI premium SPA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18485739957",
-   "sku": "LN035P",
-   "avg": 5.0,
-   "reviews": 4,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 4
-   },
-   "salesBand": "10-49"
   },
   {
    "offerId": "18075645076",
@@ -6564,6 +6530,23 @@
    "salesBand": "0"
   },
   {
+   "offerId": "18527316505",
+   "name": "Ręcznik TORA 50x100 100% Bawełna GRUBY do rąk SPA premium 700GSM",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/18527316505",
+   "sku": "LN035L",
+   "avg": 5.0,
+   "reviews": 5,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 5
+   },
+   "salesBand": "1-9"
+  },
+  {
    "offerId": "18357698062",
    "name": "Materac 160x200 Kieszeniowy Sprężynowy Średnio Twardy Antyalergiczny",
    "shop": "tora_official",
@@ -6613,6 +6596,23 @@
     "5": 5
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "18485739957",
+   "name": "Ręcznik 50x100 cm do rąk ciała 100% bawełna 700GSM gruby MIĘKKI premium SPA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18485739957",
+   "sku": "LN035P",
+   "avg": 5.0,
+   "reviews": 5,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 5
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "18075547708",
@@ -6714,7 +6714,7 @@
     "4": 0,
     "5": 5
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17698345947",
@@ -7023,23 +7023,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "19140322558",
-   "name": "Prześcieradło z gumką 180x200x25 gładkie 100% bawełna HOTELOWE trwałe TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19140322558",
-   "sku": "LN004",
-   "avg": 5.0,
-   "reviews": 7,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 7
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "18459736436",
    "name": "Ręczniki 30x30 cm 100% BAWEŁNA do rąk twarzy 600GSM ZESTAW x10 premium SPA",
    "shop": "toratex_pl",
@@ -7172,6 +7155,23 @@
     "3": 0,
     "4": 1,
     "5": 7
+   },
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "19140322558",
+   "name": "Prześcieradło z gumką 180x200x25 gładkie 100% bawełna HOTELOWE trwałe TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19140322558",
+   "sku": "LN004",
+   "avg": 5.0,
+   "reviews": 8,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 8
    },
    "salesBand": "1-9"
   },
@@ -8142,7 +8142,7 @@
     "4": 0,
     "5": 21
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18952633104",
@@ -8315,23 +8315,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "19148285134",
-   "name": "Ręcznik 70x140 cm do ciała 100% bawełna 700GSM gruby MIĘKKI premium SPA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19148285134",
-   "sku": "LN037L",
-   "avg": 4.81,
-   "reviews": 27,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 1,
-    "4": 3,
-    "5": 23
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "19148281910",
    "name": "Poduszka hotelowa 50x70 CERTYFIKOWANA antyalergiczna BAWEŁNA 1300g TORA",
    "shop": "toratex_pl",
@@ -8345,6 +8328,23 @@
     "3": 0,
     "4": 1,
     "5": 26
+   },
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "19148285134",
+   "name": "Ręcznik 70x140 cm do ciała 100% bawełna 700GSM gruby MIĘKKI premium SPA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19148285134",
+   "sku": "LN037L",
+   "avg": 4.82,
+   "reviews": 28,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 3,
+    "5": 24
    },
    "salesBand": "10-49"
   },
@@ -8516,7 +8516,7 @@
     "4": 2,
     "5": 34
    },
-   "salesBand": "50-99"
+   "salesBand": "100+"
   },
   {
    "offerId": "18256405995",
@@ -8524,14 +8524,14 @@
    "shop": "tora_official",
    "url": "https://allegro.pl/oferta/18256405995",
    "sku": "LN093",
-   "avg": 4.78,
-   "reviews": 37,
+   "avg": 4.79,
+   "reviews": 38,
    "dist": {
     "1": 1,
     "2": 0,
     "3": 1,
     "4": 2,
-    "5": 33
+    "5": 34
    },
    "salesBand": "0"
   },
@@ -8541,14 +8541,14 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/17649306642",
    "sku": "LN093",
-   "avg": 4.78,
-   "reviews": 37,
+   "avg": 4.79,
+   "reviews": 38,
    "dist": {
     "1": 1,
     "2": 0,
     "3": 1,
     "4": 2,
-    "5": 33
+    "5": 34
    },
    "salesBand": "50-99"
   },
@@ -8558,14 +8558,14 @@
    "shop": "TORATEX",
    "url": "https://allegro.pl/oferta/17215776241",
    "sku": "LN093",
-   "avg": 4.78,
-   "reviews": 37,
+   "avg": 4.79,
+   "reviews": 38,
    "dist": {
     "1": 1,
     "2": 0,
     "3": 1,
     "4": 2,
-    "5": 33
+    "5": 34
    },
    "salesBand": "1-9"
   },
@@ -8881,16 +8881,16 @@
    "shop": "TORATEX",
    "url": "https://allegro.pl/oferta/19213118862",
    "sku": "",
-   "avg": 4.63,
-   "reviews": 278,
+   "avg": 4.64,
+   "reviews": 280,
    "dist": {
     "1": 20,
     "2": 1,
     "3": 6,
     "4": 7,
-    "5": 244
+    "5": 246
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19113070814",
@@ -8924,7 +8924,7 @@
     "4": 48,
     "5": 1819
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19213643668",
@@ -8942,23 +8942,6 @@
     "5": 11867
    },
    "salesBand": "1-9"
-  },
-  {
-   "offerId": "19213585620",
-   "name": "Głośnik przenośny JBL GO 3 czarny 4,2 W wodoodporny BLUETOOTH hit",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19213585620",
-   "sku": "",
-   "avg": 4.93,
-   "reviews": 12367,
-   "dist": {
-    "1": 96,
-    "2": 28,
-    "3": 66,
-    "4": 310,
-    "5": 11867
-   },
-   "salesBand": "10-49"
   },
   {
    "offerId": "19210170286",
@@ -8982,40 +8965,6 @@
    "name": "Głośnik przenośny JBL GO 3 MORO 4,2 W wodoodporny BLUETOOTH hit",
    "shop": "TORATEX",
    "url": "https://allegro.pl/oferta/19210093041",
-   "sku": "",
-   "avg": 4.93,
-   "reviews": 12367,
-   "dist": {
-    "1": 96,
-    "2": 28,
-    "3": 66,
-    "4": 310,
-    "5": 11867
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "19206754853",
-   "name": "Głośnik przenośny JBL GO 3 turkusowy 4,2 W BLUETOOTH wodoodporny",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19206754853",
-   "sku": "",
-   "avg": 4.93,
-   "reviews": 12367,
-   "dist": {
-    "1": 96,
-    "2": 28,
-    "3": 66,
-    "4": 310,
-    "5": 11867
-   },
-   "salesBand": "10-49"
-  },
-  {
-   "offerId": "19206723786",
-   "name": "Głośnik przenośny JBL GO 3 niebieski 4,2 W BLUETOOTH wodoodporny",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19206723786",
    "sku": "",
    "avg": 4.93,
    "reviews": 12367,
