@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:16:00Z",
+ "updated": "2026-12-15T23:59:10Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -577,7 +577,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19201932225",
@@ -2328,7 +2328,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18091256661",
@@ -3484,7 +3484,7 @@
     "4": 1,
     "5": 0
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "18034341354",
@@ -4181,7 +4181,7 @@
     "4": 0,
     "5": 1
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18121151901",
@@ -5119,23 +5119,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "19148287961",
-   "name": "Materac 160x200 H3 H4 Dwustronny Sprężynowo kieszeniowy Antyalergiczny 30cm",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19148287961",
-   "sku": "MD4",
-   "avg": 5.0,
-   "reviews": 2,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 2
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "19148284388",
    "name": "Prześcieradło z gumką 200x200x30 białe 100% BAWEŁNA hotelowe trwałe TORA",
    "shop": "toratex_pl",
@@ -5527,23 +5510,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "17930818614",
-   "name": "Materac 160x200 H3 H4 Dwustronny Sprężynowo kieszeniowy Antyalergiczny 30cm",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17930818614",
-   "sku": "MD4",
-   "avg": 5.0,
-   "reviews": 2,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 2
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "17773739832",
    "name": "Poszwa na kołdrę 160x200 oddychająca hotelowa bawełna antyalergiczna zamek",
    "shop": "toratex_pl",
@@ -5867,6 +5833,23 @@
    "salesBand": "0"
   },
   {
+   "offerId": "19148287961",
+   "name": "Materac 160x200 H3 H4 Dwustronny Sprężynowo kieszeniowy Antyalergiczny 30cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19148287961",
+   "sku": "MD4",
+   "avg": 5.0,
+   "reviews": 3,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 3
+   },
+   "salesBand": "1-9"
+  },
+  {
    "offerId": "19140289504",
    "name": "Poszwa na kołdrę 260x240 hotelowa 100% BAWEŁNA zamek TORA",
    "shop": "toratex_pl",
@@ -6052,6 +6035,23 @@
     "5": 3
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "17930818614",
+   "name": "Materac 160x200 H3 H4 Dwustronny Sprężynowo kieszeniowy Antyalergiczny 30cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17930818614",
+   "sku": "MD4",
+   "avg": 5.0,
+   "reviews": 3,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 3
+   },
+   "salesBand": "0"
   },
   {
    "offerId": "17811861924",
@@ -6799,7 +6799,7 @@
     "4": 0,
     "5": 5
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "18466561803",
@@ -6918,7 +6918,7 @@
     "4": 0,
     "5": 6
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "17755988156",
@@ -6969,7 +6969,7 @@
     "4": 1,
     "5": 5
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18253571561",
@@ -7261,23 +7261,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "19068909539",
-   "name": "Poduszka 70x80 antyalergiczna HOTELOWA 100% mikrofibra 1600g do domu TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19068909539",
-   "sku": "LN100 CLASSIC",
-   "avg": 5.0,
-   "reviews": 9,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 9
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "19003863746",
    "name": "Poszewka na poduszkę 40x40 HOTELOWA jasiek bawełna/mikrofibra TORA",
    "shop": "toratex_pl",
@@ -7378,6 +7361,23 @@
     "5": 9
    },
    "salesBand": "0"
+  },
+  {
+   "offerId": "19068909539",
+   "name": "Poduszka 70x80 antyalergiczna HOTELOWA 100% mikrofibra 1600g do domu TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19068909539",
+   "sku": "LN100 CLASSIC",
+   "avg": 5.0,
+   "reviews": 10,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 10
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "18952596143",
@@ -7904,7 +7904,7 @@
     "4": 0,
     "5": 16
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "17774211097",
@@ -8315,23 +8315,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "19148281910",
-   "name": "Poduszka hotelowa 50x70 CERTYFIKOWANA antyalergiczna BAWEŁNA 1300g TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19148281910",
-   "sku": "LN096",
-   "avg": 4.96,
-   "reviews": 27,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 1,
-    "5": 26
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "19148285134",
    "name": "Ręcznik 70x140 cm do ciała 100% bawełna 700GSM gruby MIĘKKI premium SPA",
    "shop": "toratex_pl",
@@ -8381,6 +8364,23 @@
     "5": 28
    },
    "salesBand": "100+"
+  },
+  {
+   "offerId": "19148281910",
+   "name": "Poduszka hotelowa 50x70 CERTYFIKOWANA antyalergiczna BAWEŁNA 1300g TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19148281910",
+   "sku": "LN096",
+   "avg": 4.97,
+   "reviews": 29,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 28
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "18256894763",
@@ -8457,13 +8457,13 @@
    "url": "https://allegro.pl/oferta/18260334434",
    "sku": "LN018",
    "avg": 4.86,
-   "reviews": 35,
+   "reviews": 36,
    "dist": {
     "1": 1,
     "2": 0,
     "3": 0,
     "4": 1,
-    "5": 33
+    "5": 34
    },
    "salesBand": "0"
   },
@@ -8474,13 +8474,13 @@
    "url": "https://allegro.pl/oferta/17702908317",
    "sku": "LN018",
    "avg": 4.86,
-   "reviews": 35,
+   "reviews": 36,
    "dist": {
     "1": 1,
     "2": 0,
     "3": 0,
     "4": 1,
-    "5": 33
+    "5": 34
    },
    "salesBand": "100+"
   },
@@ -8491,13 +8491,13 @@
    "url": "https://allegro.pl/oferta/16003362238",
    "sku": "LN018 CLASSIC",
    "avg": 4.86,
-   "reviews": 35,
+   "reviews": 36,
    "dist": {
     "1": 1,
     "2": 0,
     "3": 0,
     "4": 1,
-    "5": 33
+    "5": 34
    },
    "salesBand": "1-9"
   },
@@ -8882,13 +8882,13 @@
    "url": "https://allegro.pl/oferta/19213118862",
    "sku": "",
    "avg": 4.64,
-   "reviews": 280,
+   "reviews": 281,
    "dist": {
     "1": 20,
     "2": 1,
     "3": 6,
     "4": 7,
-    "5": 246
+    "5": 247
    },
    "salesBand": "1-9"
   },
@@ -8899,32 +8899,15 @@
    "url": "https://allegro.pl/oferta/19113070814",
    "sku": "",
    "avg": 4.71,
-   "reviews": 532,
+   "reviews": 533,
    "dist": {
     "1": 27,
     "2": 5,
     "3": 9,
     "4": 14,
-    "5": 477
+    "5": 478
    },
    "salesBand": "10-49"
-  },
-  {
-   "offerId": "19213461745",
-   "name": "Głośnik przenośny JBL Clip 4 pomarańczowy Bluetooth wodoodporny TOP",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19213461745",
-   "sku": "",
-   "avg": 4.93,
-   "reviews": 1894,
-   "dist": {
-    "1": 14,
-    "2": 2,
-    "3": 11,
-    "4": 48,
-    "5": 1819
-   },
-   "salesBand": "1-9"
   },
   {
    "offerId": "19213643668",
@@ -8958,7 +8941,7 @@
     "4": 310,
     "5": 11867
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19210093041",
