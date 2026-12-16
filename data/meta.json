@@ -1,17 +1,17 @@
 {
- "lastRun": "2026-12-16T14:58:15Z",
+ "lastRun": "2026-12-16T22:29:43Z",
  "auth": {
   "tora_official": {
-   "lastRotation": "2026-12-16T14:58:18Z",
-   "lastRefreshOk": "2026-12-16T14:58:18Z"
+   "lastRotation": "2026-12-16T22:29:44Z",
+   "lastRefreshOk": "2026-12-16T22:29:44Z"
   },
   "toratex_pl": {
-   "lastRotation": "2026-12-16T14:58:37Z",
-   "lastRefreshOk": "2026-12-16T14:58:37Z"
+   "lastRotation": "2026-12-16T22:30:02Z",
+   "lastRefreshOk": "2026-12-16T22:30:02Z"
   },
   "TORATEX": {
-   "lastRotation": "2026-12-16T15:00:00Z",
-   "lastRefreshOk": "2026-12-16T15:00:00Z"
+   "lastRotation": "2026-12-16T22:31:18Z",
+   "lastRefreshOk": "2026-12-16T22:31:18Z"
   }
  },
  "apifyUsage": [
@@ -23,19 +23,19 @@
   },
   {
    "token": 2,
-   "usedUsd": 0.31,
+   "usedUsd": 0.44,
    "limitUsd": 5.0,
-   "pct": 6.2
+   "pct": 8.9
   }
  ],
- "lastSuccess": "2026-12-16T15:00:23Z",
- "offersChecked": 526,
- "lastDeltas": 4,
- "lastNewReviews": 0,
+ "lastSuccess": "2026-12-16T22:33:51Z",
+ "offersChecked": 524,
+ "lastDeltas": 0,
+ "lastNewReviews": 2,
  "digestSent": "2026-12-14",
- "tier2Date": "2026-12-14",
+ "tier2Date": "2026-12-16",
  "emptyStreak": 0,
- "pendingOffers": 10,
+ "pendingOffers": 0,
  "apifyWarn_1": "2026-12",
  "blockedOffers": {
   "19210170286": {

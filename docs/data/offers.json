@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:00:23Z",
+ "updated": "2026-12-16T22:33:51Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -577,7 +577,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19201980912",
@@ -1512,7 +1512,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "18505423253",
@@ -1631,7 +1631,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18445304695",
@@ -2498,7 +2498,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17989127004",
@@ -7394,7 +7394,7 @@
     "4": 0,
     "5": 10
    },
-   "salesBand": "10-49"
+   "salesBand": "50-99"
   },
   {
    "offerId": "18952596143",
@@ -8196,23 +8196,6 @@
    "salesBand": "50-99"
   },
   {
-   "offerId": "19228249862",
-   "name": "Dyson suszarka do włosów Supersonic Nural HIT 5 AKCESORIÓW bordowa HD16",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19228249862",
-   "sku": "",
-   "avg": 5.0,
-   "reviews": 22,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 22
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "18524523918",
    "name": "Pokrowiec OCHRANIACZ na materac 90x200x30 WODOODPORNY pikowany TORA",
    "shop": "toratex_pl",
@@ -8431,7 +8414,7 @@
     "4": 1,
     "5": 28
    },
-   "salesBand": "10-49"
+   "salesBand": "50-99"
   },
   {
    "offerId": "18256894763",
@@ -8908,23 +8891,6 @@
     "5": 478
    },
    "salesBand": "10-49"
-  },
-  {
-   "offerId": "19213643668",
-   "name": "Głośnik przenośny JBL GO 3 pudrowy róż 4,2 W wodoodporny BLUETOOTH hit",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19213643668",
-   "sku": "",
-   "avg": 4.93,
-   "reviews": 12367,
-   "dist": {
-    "1": 96,
-    "2": 28,
-    "3": 66,
-    "4": 310,
-    "5": 11867
-   },
-   "salesBand": "1-9"
   },
   {
    "offerId": "19210093041",
