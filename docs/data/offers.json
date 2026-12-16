@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:59:10Z",
+ "updated": "2026-12-16T15:00:23Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -444,6 +444,23 @@
    "salesBand": "0"
   },
   {
+   "offerId": "19227323060",
+   "name": "Prześcieradło z gumką 90x200x25 gładkie bawełna/mikrofibra HOTELOWE TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19227323060",
+   "sku": "LN005",
+   "avg": 0,
+   "reviews": 0,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "19202515756",
    "name": "Poszewka na poduszkę 70x80 ADAMASZEK paski 100% BAWEŁNA na zamek TORA",
    "shop": "toratex_pl",
@@ -526,7 +543,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19202136799",
@@ -2277,7 +2294,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18094351815",
@@ -2362,7 +2379,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18034868883",
@@ -3263,7 +3280,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "16361632902",
@@ -3366,23 +3383,6 @@
     "5": 0
    },
    "salesBand": "1-9"
-  },
-  {
-   "offerId": "18075716510",
-   "name": "Prześcieradło z gumką 90x200x25 gładkie 100% bawełna HOTELOWE trwałe TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18075716510",
-   "sku": "LN005",
-   "avg": 3.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 1,
-    "4": 0,
-    "5": 0
-   },
-   "salesBand": "0"
   },
   {
    "offerId": "17773474208",
@@ -3790,7 +3790,7 @@
     "4": 0,
     "5": 1
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "18946562153",
@@ -4236,7 +4236,7 @@
   },
   {
    "offerId": "18075748254",
-   "name": "Prześcieradło z gumką 140x200x25 gładkie 100% bawełna HOTELOWE trwałe TORA",
+   "name": "Prześcieradło z gumką 140x200x25 gładkie bawełna/mikrofibra HOTELOWE TORA",
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/18075748254",
    "sku": "LN006",
@@ -4597,6 +4597,23 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/17736747034",
    "sku": "LN137",
+   "avg": 5.0,
+   "reviews": 1,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19228053204",
+   "name": "Dyson ZESTAW akcesoriów do stylizacji modelowania SZCZOTKI spinki PREZENT",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19228053204",
+   "sku": "",
    "avg": 5.0,
    "reviews": 1,
    "dist": {
@@ -5915,7 +5932,7 @@
     "4": 0,
     "5": 3
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "18488840499",
@@ -6969,7 +6986,7 @@
     "4": 1,
     "5": 5
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "18253571561",
@@ -7975,6 +7992,23 @@
    "salesBand": "10-49"
   },
   {
+   "offerId": "19228157902",
+   "name": "Dyson suszarka do włosów Supersonic Nural HIT 5 AKCESORIÓW śliwkowa HD16",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19228157902",
+   "sku": "",
+   "avg": 5.0,
+   "reviews": 19,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 19
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "18188079725",
    "name": "Ręcznik kąpielowy 50x100 100% Bawełna Gruby Miękki SPA Hotelowy",
    "shop": "tora_official",
@@ -8162,6 +8196,23 @@
    "salesBand": "50-99"
   },
   {
+   "offerId": "19228249862",
+   "name": "Dyson suszarka do włosów Supersonic Nural HIT 5 AKCESORIÓW bordowa HD16",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19228249862",
+   "sku": "",
+   "avg": 5.0,
+   "reviews": 22,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 22
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "18524523918",
    "name": "Pokrowiec OCHRANIACZ na materac 90x200x30 WODOODPORNY pikowany TORA",
    "shop": "toratex_pl",
@@ -8329,7 +8380,7 @@
     "4": 3,
     "5": 24
    },
-   "salesBand": "10-49"
+   "salesBand": "50-99"
   },
   {
    "offerId": "19148290022",
@@ -8363,7 +8414,7 @@
     "4": 0,
     "5": 28
    },
-   "salesBand": "100+"
+   "salesBand": "50-99"
   },
   {
    "offerId": "19148281910",
@@ -8723,57 +8774,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "18932156647",
-   "name": "Ręcznik 30x30 cm do rąk twarzy 100% bawełna chłonny GRUBY miękki SPA 50szt",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18932156647",
-   "sku": "ZEST-X50LN033",
-   "avg": 4.96,
-   "reviews": 50,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 2,
-    "5": 48
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "18932152363",
-   "name": "Ręcznik 30x30 cm do rąk twarzy 100% bawełna chłonny GRUBY miękki SPA 40szt",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18932152363",
-   "sku": "ZEST-X40LN033",
-   "avg": 4.96,
-   "reviews": 50,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 2,
-    "5": 48
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "18932141660",
-   "name": "Ręcznik 30x30 cm do rąk twarzy 100% bawełna chłonny GRUBY miękki SPA 30szt",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18932141660",
-   "sku": "ZEST-X30LN033",
-   "avg": 4.96,
-   "reviews": 50,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 2,
-    "5": 48
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "18929393968",
    "name": "Ręcznik 30x30 cm do rąk twarzy 100% bawełna chłonny GRUBY miękki SPA 20szt",
    "shop": "toratex_pl",
@@ -8881,14 +8881,14 @@
    "shop": "TORATEX",
    "url": "https://allegro.pl/oferta/19213118862",
    "sku": "",
-   "avg": 4.64,
-   "reviews": 281,
+   "avg": 4.63,
+   "reviews": 285,
    "dist": {
-    "1": 20,
+    "1": 21,
     "2": 1,
     "3": 6,
     "4": 7,
-    "5": 247
+    "5": 250
    },
    "salesBand": "1-9"
   },
@@ -8914,23 +8914,6 @@
    "name": "Głośnik przenośny JBL GO 3 pudrowy róż 4,2 W wodoodporny BLUETOOTH hit",
    "shop": "TORATEX",
    "url": "https://allegro.pl/oferta/19213643668",
-   "sku": "",
-   "avg": 4.93,
-   "reviews": 12367,
-   "dist": {
-    "1": 96,
-    "2": 28,
-    "3": 66,
-    "4": 310,
-    "5": 11867
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "19210170286",
-   "name": "Głośnik przenośny JBL GO 3 pomarańczowy 4,2 W wodoodporny BLUETOOTH hit",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19210170286",
    "sku": "",
    "avg": 4.93,
    "reviews": 12367,
