@@ -1,7 +1,6 @@
 {"date": "2026-08-20", "offersChecked": 543, "deltas": 0, "newReviews": 0, "negativeNew": 0, "scrapeFailed": false}
 {"date": "2026-08-20", "offersChecked": 543, "deltas": 0, "newReviews": 0, "negativeNew": 0, "scrapeFailed": false}
 {"date": "2026-08-20", "offersChecked": 543, "deltas": 0, "newReviews": 0, "negativeNew": 0, "scrapeFailed": false}
-{"date": "2026-08-20", "offersChecked": 543, "deltas": 0, "newReviews": 0, "negativeNew": 0, "scrapeFailed": false}
 {"date": "2026-08-20", "offersChecked": 543, "deltas": 1, "newReviews": 2, "negativeNew": 1, "scrapeFailed": false}
 {"date": "2026-08-20", "offersChecked": 543, "deltas": 0, "newReviews": 0, "negativeNew": 0, "scrapeFailed": false}
 {"date": "2026-08-21", "offersChecked": 543, "deltas": 4, "newReviews": 8, "negativeNew": 0, "scrapeFailed": false}
@@ -398,3 +397,4 @@
 {"date": "2026-12-16", "offersChecked": 526, "deltas": 4, "newReviews": 0, "negativeNew": 0, "scrapeFailed": false, "products": 0, "rows": 0, "pending": 10, "skipped": 0, "deferred": 0, "creditOut": false}
 {"date": "2026-12-16", "offersChecked": 524, "deltas": 0, "newReviews": 2, "negativeNew": 0, "scrapeFailed": false, "products": 7, "rows": 45, "pending": 0, "skipped": 0, "deferred": 0, "creditOut": false}
 {"date": "2026-12-17", "offersChecked": 523, "deltas": 3, "newReviews": 0, "negativeNew": 0, "scrapeFailed": false, "products": 0, "rows": 0, "pending": 3, "skipped": 0, "deferred": 0, "creditOut": false}
+{"date": "2026-12-17", "offersChecked": 527, "deltas": 8, "newReviews": 3, "negativeNew": 0, "scrapeFailed": false, "products": 6, "rows": 33, "pending": 1, "skipped": 3, "deferred": 1, "creditOut": false}

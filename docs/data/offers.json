@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:43:59Z",
+ "updated": "2026-12-17T17:02:41Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -254,7 +254,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18358219089",
@@ -1359,7 +1359,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18523772770",
@@ -2702,7 +2702,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19181342384",
@@ -5524,7 +5524,7 @@
     "4": 0,
     "5": 2
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17773739832",
@@ -7023,40 +7023,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18527563402",
-   "name": "Ręcznik TORA 30x30 100% Bawełna GRANAT zestaw 10x do twarzy rąk SPA 600GSM",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18527563402",
-   "sku": "LN033L-zestaw",
-   "avg": 5.0,
-   "reviews": 7,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 7
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "18459736436",
-   "name": "Ręczniki 30x30 cm 100% BAWEŁNA do rąk twarzy 600GSM ZESTAW x10 premium SPA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18459736436",
-   "sku": "LN033L-zestaw",
-   "avg": 5.0,
-   "reviews": 7,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 7
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "17666054578",
    "name": "Szlafrok DAMSKI MĘSKI Bawełna 100% Długi Miękki Wiązany Kieszenie rozmiar M",
    "shop": "toratex_pl",
@@ -7176,6 +7142,23 @@
    "salesBand": "1-9"
   },
   {
+   "offerId": "18527563402",
+   "name": "Ręcznik TORA 30x30 100% Bawełna GRANAT zestaw 10x do twarzy rąk SPA 600GSM",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/18527563402",
+   "sku": "LN033L-zestaw",
+   "avg": 5.0,
+   "reviews": 8,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 8
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "19140322558",
    "name": "Prześcieradło z gumką 180x200x25 gładkie 100% bawełna HOTELOWE trwałe TORA",
    "shop": "toratex_pl",
@@ -7198,6 +7181,23 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/18466466102",
    "sku": "LN009B",
+   "avg": 5.0,
+   "reviews": 8,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 8
+   },
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "18459736436",
+   "name": "Ręczniki 30x30 cm 100% BAWEŁNA do rąk twarzy 600GSM ZESTAW x10 premium SPA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18459736436",
+   "sku": "LN033L-zestaw",
    "avg": 5.0,
    "reviews": 8,
    "dist": {
@@ -7924,6 +7924,23 @@
    "salesBand": "10-49"
   },
   {
+   "offerId": "19231102245",
+   "name": "Prostownica do włosów DYSON Airstrait HT01 SUSZARKO PROSTOWNICA 2W1 fiolet",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19231102245",
+   "sku": "",
+   "avg": 5.0,
+   "reviews": 16,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 16
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "17774211097",
    "name": "Ręcznik do kąpieli Ręczniki GRUBE BAWEŁNA 600GSM 3 ROZMIARY 8 SZT",
    "shop": "toratex_pl",
@@ -7990,23 +8007,6 @@
     "5": 18
    },
    "salesBand": "10-49"
-  },
-  {
-   "offerId": "19228157902",
-   "name": "Dyson suszarka do włosów Supersonic Nural HIT 5 AKCESORIÓW śliwkowa HD16",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19228157902",
-   "sku": "",
-   "avg": 5.0,
-   "reviews": 19,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 19
-   },
-   "salesBand": "1-9"
   },
   {
    "offerId": "18188079725",
@@ -8422,13 +8422,13 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/19148281910",
    "sku": "LN096",
-   "avg": 4.97,
-   "reviews": 29,
+   "avg": 4.93,
+   "reviews": 30,
    "dist": {
     "1": 0,
     "2": 0,
     "3": 0,
-    "4": 1,
+    "4": 2,
     "5": 28
    },
    "salesBand": "50-99"
@@ -8876,6 +8876,23 @@
    "salesBand": "10-49"
   },
   {
+   "offerId": "19230917631",
+   "name": "Dyson prostownica do włosów Airstrait 1600W nikiel/miedź HIT PREZENT",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19230917631",
+   "sku": "",
+   "avg": 4.97,
+   "reviews": 195,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 193
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "19213118862",
    "name": "Samsung ładowarka sieciowa ADAPTER 15W PD usb-C Z KABLEM",
    "shop": "TORATEX",
@@ -8891,6 +8908,57 @@
     "5": 250
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "19213585620",
+   "name": "Głośnik przenośny JBL GO 3 czarny 4,2 W wodoodporny BLUETOOTH hit",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19213585620",
+   "sku": "",
+   "avg": 4.93,
+   "reviews": 12368,
+   "dist": {
+    "1": 96,
+    "2": 28,
+    "3": 66,
+    "4": 310,
+    "5": 11868
+   },
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "19210170286",
+   "name": "Głośnik przenośny JBL GO 3 pomarańczowy 4,2 W wodoodporny BLUETOOTH hit",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19210170286",
+   "sku": "",
+   "avg": 4.93,
+   "reviews": 12368,
+   "dist": {
+    "1": 96,
+    "2": 28,
+    "3": 66,
+    "4": 310,
+    "5": 11868
+   },
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "19206723786",
+   "name": "Głośnik przenośny JBL GO 3 niebieski 4,2 W BLUETOOTH wodoodporny",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19206723786",
+   "sku": "",
+   "avg": 4.93,
+   "reviews": 12368,
+   "dist": {
+    "1": 96,
+    "2": 28,
+    "3": 66,
+    "4": 310,
+    "5": 11868
+   },
+   "salesBand": "10-49"
   }
  ]
 }

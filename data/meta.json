@@ -1,17 +1,17 @@
 {
- "lastRun": "2026-12-17T10:41:41Z",
+ "lastRun": "2026-12-17T16:59:58Z",
  "auth": {
   "tora_official": {
-   "lastRotation": "2026-12-17T10:41:42Z",
-   "lastRefreshOk": "2026-12-17T10:41:42Z"
+   "lastRotation": "2026-12-17T17:00:00Z",
+   "lastRefreshOk": "2026-12-17T17:00:00Z"
   },
   "toratex_pl": {
-   "lastRotation": "2026-12-17T10:42:03Z",
-   "lastRefreshOk": "2026-12-17T10:42:03Z"
+   "lastRotation": "2026-12-17T17:00:17Z",
+   "lastRefreshOk": "2026-12-17T17:00:17Z"
   },
   "TORATEX": {
-   "lastRotation": "2026-12-17T10:43:33Z",
-   "lastRefreshOk": "2026-12-17T10:43:33Z"
+   "lastRotation": "2026-12-17T17:01:28Z",
+   "lastRefreshOk": "2026-12-17T17:01:28Z"
   }
  },
  "apifyUsage": [
@@ -23,19 +23,19 @@
   },
   {
    "token": 2,
-   "usedUsd": 0.45,
+   "usedUsd": 0.5,
    "limitUsd": 5.0,
-   "pct": 9.0
+   "pct": 9.9
   }
  ],
- "lastSuccess": "2026-12-17T10:43:59Z",
- "offersChecked": 523,
- "lastDeltas": 3,
- "lastNewReviews": 0,
+ "lastSuccess": "2026-12-17T17:02:41Z",
+ "offersChecked": 527,
+ "lastDeltas": 8,
+ "lastNewReviews": 3,
  "digestSent": "2026-12-14",
- "tier2Date": "2026-12-16",
+ "tier2Date": "2026-12-17",
  "emptyStreak": 0,
- "pendingOffers": 3,
+ "pendingOffers": 1,
  "apifyWarn_1": "2026-12",
  "blockedOffers": {
   "19210170286": {
@@ -107,12 +107,23 @@
    "name": "Głośnik przenośny JBL Clip 4 turkusowy Bluetooth wodoodporny TOP",
    "shop": "TORATEX",
    "ratings": 72
+  },
+  "19230783031": {
+   "reason": "9/12 pobranych opinii pochodzi od obcych sprzedawcow",
+   "since": "2026-12-17T17:02:40Z",
+   "name": "Dyson suszarka do włosów Supersonic GRANAT 5 AKCESORIÓW + szczotka PREZENT",
+   "shop": "TORATEX",
+   "ratings": 71
   }
  },
  "blockedProducts": {
   "050e8ffc-dff9-43ea-8d24-194adfa8e9d1": {
    "since": "2026-12-13T18:43:17Z",
    "foreignShare": 0.8
+  },
+  "7df63d09-462d-4d46-9825-8454559bf1db": {
+   "since": "2026-12-17T17:02:40Z",
+   "foreignShare": 0.75
   }
  }
 }
