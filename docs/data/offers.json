@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:02:41Z",
+ "updated": "2026-12-17T21:01:32Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -2685,7 +2685,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19213410835",
@@ -4011,7 +4011,7 @@
     "4": 0,
     "5": 1
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18499912149",
@@ -5932,7 +5932,7 @@
     "4": 0,
     "5": 3
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18488840499",
@@ -8009,6 +8009,23 @@
    "salesBand": "10-49"
   },
   {
+   "offerId": "19228157902",
+   "name": "Dyson suszarka do włosów Supersonic Nural HIT 5 AKCESORIÓW śliwkowa HD16",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19228157902",
+   "sku": "",
+   "avg": 5.0,
+   "reviews": 19,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 19
+   },
+   "salesBand": "1-9"
+  },
+  {
    "offerId": "18188079725",
    "name": "Ręcznik kąpielowy 50x100 100% Bawełna Gruby Miękki SPA Hotelowy",
    "shop": "tora_official",
@@ -8091,7 +8108,7 @@
     "4": 0,
     "5": 21
    },
-   "salesBand": "50-99"
+   "salesBand": "10-49"
   },
   {
    "offerId": "18187585355",
@@ -8397,7 +8414,7 @@
     "4": 1,
     "5": 27
    },
-   "salesBand": "50-99"
+   "salesBand": "100+"
   },
   {
    "offerId": "18466527307",
@@ -8720,7 +8737,7 @@
     "4": 2,
     "5": 40
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "17626543549",
@@ -8890,7 +8907,7 @@
     "4": 1,
     "5": 193
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19213118862",
