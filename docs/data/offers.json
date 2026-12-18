@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:01:32Z",
+ "updated": "2026-12-18T10:13:15Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -2073,7 +2073,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18158364381",
@@ -7649,7 +7649,7 @@
     "4": 2,
     "5": 11
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "18618247638",
@@ -7870,7 +7870,7 @@
     "4": 1,
     "5": 15
    },
-   "salesBand": "10-49"
+   "salesBand": "50-99"
   },
   {
    "offerId": "17220034861",
@@ -8211,23 +8211,6 @@
     "5": 21
    },
    "salesBand": "50-99"
-  },
-  {
-   "offerId": "19228249862",
-   "name": "Dyson suszarka do włosów Supersonic Nural HIT 5 AKCESORIÓW bordowa HD16",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19228249862",
-   "sku": "",
-   "avg": 5.0,
-   "reviews": 22,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 22
-   },
-   "salesBand": "1-9"
   },
   {
    "offerId": "18524523918",
@@ -8825,23 +8808,6 @@
    "salesBand": "100+"
   },
   {
-   "offerId": "19230783031",
-   "name": "Dyson suszarka do włosów Supersonic GRANAT 5 AKCESORIÓW + szczotka PREZENT",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19230783031",
-   "sku": "hd01",
-   "avg": 4.75,
-   "reviews": 71,
-   "dist": {
-    "1": 3,
-    "2": 0,
-    "3": 2,
-    "4": 2,
-    "5": 64
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "19213543296",
    "name": "Głośnik przenośny JBL Clip 4 turkusowy Bluetooth wodoodporny TOP",
    "shop": "TORATEX",
@@ -8891,23 +8857,6 @@
     "5": 79
    },
    "salesBand": "10-49"
-  },
-  {
-   "offerId": "19230917631",
-   "name": "Dyson prostownica do włosów Airstrait 1600W nikiel/miedź HIT PREZENT",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19230917631",
-   "sku": "",
-   "avg": 4.97,
-   "reviews": 195,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 0,
-    "4": 1,
-    "5": 193
-   },
-   "salesBand": "1-9"
   },
   {
    "offerId": "19213118862",
