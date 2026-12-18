@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:13:15Z",
+ "updated": "2026-12-18T16:35:30Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -2566,7 +2566,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17871702301",
@@ -8808,23 +8808,6 @@
    "salesBand": "100+"
   },
   {
-   "offerId": "19213543296",
-   "name": "Głośnik przenośny JBL Clip 4 turkusowy Bluetooth wodoodporny TOP",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19213543296",
-   "sku": "",
-   "avg": 4.93,
-   "reviews": 72,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 2,
-    "4": 1,
-    "5": 69
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "18602647349",
    "name": "Popielniczka śmietnik kosz ogrodowy stal nierdzewna z WIADERKIEM 2w1 30L",
    "shop": "toratex_pl",
@@ -8907,7 +8890,7 @@
     "4": 310,
     "5": 11868
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "19206723786",
@@ -8924,7 +8907,7 @@
     "4": 310,
     "5": 11868
    },
-   "salesBand": "10-49"
+   "salesBand": "50-99"
   }
  ]
 }

@@ -1,17 +1,17 @@
 {
- "lastRun": "2026-12-18T10:11:27Z",
+ "lastRun": "2026-12-18T16:33:20Z",
  "auth": {
   "tora_official": {
-   "lastRotation": "2026-12-18T10:11:28Z",
-   "lastRefreshOk": "2026-12-18T10:11:28Z"
+   "lastRotation": "2026-12-18T16:33:21Z",
+   "lastRefreshOk": "2026-12-18T16:33:21Z"
   },
   "toratex_pl": {
-   "lastRotation": "2026-12-18T10:11:44Z",
-   "lastRefreshOk": "2026-12-18T10:11:44Z"
+   "lastRotation": "2026-12-18T16:33:37Z",
+   "lastRefreshOk": "2026-12-18T16:33:37Z"
   },
   "TORATEX": {
-   "lastRotation": "2026-12-18T10:12:55Z",
-   "lastRefreshOk": "2026-12-18T10:12:55Z"
+   "lastRotation": "2026-12-18T16:34:48Z",
+   "lastRefreshOk": "2026-12-18T16:34:48Z"
   }
  },
  "apifyUsage": [
@@ -28,14 +28,14 @@
    "pct": 11.1
   }
  ],
- "lastSuccess": "2026-12-18T10:13:15Z",
- "offersChecked": 525,
+ "lastSuccess": "2026-12-18T16:35:30Z",
+ "offersChecked": 524,
  "lastDeltas": 0,
  "lastNewReviews": 0,
  "digestSent": "2026-12-14",
- "tier2Date": "2026-12-17",
+ "tier2Date": "2026-12-18",
  "emptyStreak": 0,
- "pendingOffers": 2,
+ "pendingOffers": 0,
  "apifyWarn_1": "2026-12",
  "blockedOffers": {
   "19210170286": {
@@ -114,6 +114,13 @@
    "name": "Dyson suszarka do włosów Supersonic GRANAT 5 AKCESORIÓW + szczotka PREZENT",
    "shop": "TORATEX",
    "ratings": 71
+  },
+  "19230917631": {
+   "reason": "55/55 pobranych opinii pochodzi od obcych sprzedawcow",
+   "since": "2026-12-18T16:35:29Z",
+   "name": "",
+   "shop": "",
+   "ratings": 0
   }
  },
  "blockedProducts": {
@@ -124,6 +131,10 @@
   "7df63d09-462d-4d46-9825-8454559bf1db": {
    "since": "2026-12-17T17:02:40Z",
    "foreignShare": 0.75
+  },
+  "cd33d77c-ae5f-432a-9c60-1287cc54c649": {
+   "since": "2026-12-18T16:35:29Z",
+   "foreignShare": 1.0
   }
  }
 }
