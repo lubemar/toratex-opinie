@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:47:06Z",
+ "updated": "2026-12-19T15:17:53Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -4589,7 +4589,7 @@
     "4": 0,
     "5": 1
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19228053204",
@@ -5558,7 +5558,7 @@
     "4": 0,
     "5": 2
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17700930382",
@@ -6612,7 +6612,7 @@
     "4": 0,
     "5": 5
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "18485739957",
@@ -7870,7 +7870,7 @@
     "4": 1,
     "5": 15
    },
-   "salesBand": "50-99"
+   "salesBand": "10-49"
   },
   {
    "offerId": "17220034861",
@@ -8005,23 +8005,6 @@
     "3": 0,
     "4": 0,
     "5": 18
-   },
-   "salesBand": "10-49"
-  },
-  {
-   "offerId": "19228157902",
-   "name": "Dyson suszarka do włosów Supersonic Nural HIT 5 AKCESORIÓW śliwkowa HD16",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19228157902",
-   "sku": "",
-   "avg": 5.0,
-   "reviews": 19,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 19
    },
    "salesBand": "10-49"
   },
@@ -8211,6 +8194,23 @@
     "5": 21
    },
    "salesBand": "50-99"
+  },
+  {
+   "offerId": "19228249862",
+   "name": "Dyson suszarka do włosów Supersonic Nural HIT 5 AKCESORIÓW bordowa HD16",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19228249862",
+   "sku": "",
+   "avg": 5.0,
+   "reviews": 22,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 22
+   },
+   "salesBand": "1-9"
   },
   {
    "offerId": "18524523918",
@@ -8584,7 +8584,7 @@
     "4": 2,
     "5": 34
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17649306642",
@@ -8808,6 +8808,23 @@
    "salesBand": "100+"
   },
   {
+   "offerId": "19230783031",
+   "name": "Dyson suszarka do włosów Supersonic GRANAT 5 AKCESORIÓW + szczotka PREZENT",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19230783031",
+   "sku": "hd01",
+   "avg": 4.75,
+   "reviews": 71,
+   "dist": {
+    "1": 3,
+    "2": 0,
+    "3": 2,
+    "4": 2,
+    "5": 64
+   },
+   "salesBand": "1-9"
+  },
+  {
    "offerId": "18602647349",
    "name": "Popielniczka śmietnik kosz ogrodowy stal nierdzewna z WIADERKIEM 2w1 30L",
    "shop": "toratex_pl",
@@ -8840,6 +8857,23 @@
     "5": 79
    },
    "salesBand": "10-49"
+  },
+  {
+   "offerId": "19230917631",
+   "name": "Dyson prostownica do włosów Airstrait 1600W nikiel/miedź HIT PREZENT",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19230917631",
+   "sku": "",
+   "avg": 4.97,
+   "reviews": 195,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 193
+   },
+   "salesBand": "1-9"
   },
   {
    "offerId": "19213118862",
