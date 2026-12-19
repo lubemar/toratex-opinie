@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:56:04Z",
+ "updated": "2026-12-19T09:47:06Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -135,7 +135,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19203040824",
@@ -5850,23 +5850,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "19148287961",
-   "name": "Materac 160x200 H3 H4 Dwustronny Sprężynowo kieszeniowy Antyalergiczny 30cm",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19148287961",
-   "sku": "MD4",
-   "avg": 5.0,
-   "reviews": 3,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 3
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "19140289504",
    "name": "Poszwa na kołdrę 260x240 hotelowa 100% BAWEŁNA zamek TORA",
    "shop": "toratex_pl",
@@ -6054,23 +6037,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "17930818614",
-   "name": "Materac 160x200 H3 H4 Dwustronny Sprężynowo kieszeniowy Antyalergiczny 30cm",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17930818614",
-   "sku": "MD4",
-   "avg": 5.0,
-   "reviews": 3,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 3
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "17811861924",
    "name": "Pościel 140x200 50x70 x2 KOMPLET POŚCIELI zestaw adamaszek BAWEŁNA koperta",
    "shop": "toratex_pl",
@@ -6205,6 +6171,40 @@
     "5": 3
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "19148287961",
+   "name": "Materac 160x200 H3 H4 Dwustronny Sprężynowo kieszeniowy Antyalergiczny 30cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19148287961",
+   "sku": "MD4",
+   "avg": 4.5,
+   "reviews": 4,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 3
+   },
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "17930818614",
+   "name": "Materac 160x200 H3 H4 Dwustronny Sprężynowo kieszeniowy Antyalergiczny 30cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17930818614",
+   "sku": "MD4",
+   "avg": 4.5,
+   "reviews": 4,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 3
+   },
+   "salesBand": "0"
   },
   {
    "offerId": "17923269029",
@@ -8023,7 +8023,7 @@
     "4": 0,
     "5": 19
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "18188079725",
@@ -8857,23 +8857,6 @@
     "5": 250
    },
    "salesBand": "1-9"
-  },
-  {
-   "offerId": "19213585620",
-   "name": "Głośnik przenośny JBL GO 3 czarny 4,2 W wodoodporny BLUETOOTH hit",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19213585620",
-   "sku": "",
-   "avg": 4.93,
-   "reviews": 12370,
-   "dist": {
-    "1": 96,
-    "2": 28,
-    "3": 66,
-    "4": 310,
-    "5": 11870
-   },
-   "salesBand": "10-49"
   },
   {
    "offerId": "19210170286",
