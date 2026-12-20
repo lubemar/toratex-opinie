@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:28:36Z",
+ "updated": "2026-12-20T09:51:24Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -5133,7 +5133,7 @@
     "4": 0,
     "5": 2
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19002983599",
@@ -8576,13 +8576,13 @@
    "url": "https://allegro.pl/oferta/18256405995",
    "sku": "LN093",
    "avg": 4.79,
-   "reviews": 38,
+   "reviews": 39,
    "dist": {
     "1": 1,
     "2": 0,
     "3": 1,
     "4": 2,
-    "5": 34
+    "5": 35
    },
    "salesBand": "1-9"
   },
@@ -8593,13 +8593,13 @@
    "url": "https://allegro.pl/oferta/17649306642",
    "sku": "LN093",
    "avg": 4.79,
-   "reviews": 38,
+   "reviews": 39,
    "dist": {
     "1": 1,
     "2": 0,
     "3": 1,
     "4": 2,
-    "5": 34
+    "5": 35
    },
    "salesBand": "50-99"
   },
@@ -8610,66 +8610,15 @@
    "url": "https://allegro.pl/oferta/17215776241",
    "sku": "LN093",
    "avg": 4.79,
-   "reviews": 38,
+   "reviews": 39,
    "dist": {
     "1": 1,
     "2": 0,
     "3": 1,
     "4": 2,
-    "5": 34
+    "5": 35
    },
    "salesBand": "1-9"
-  },
-  {
-   "offerId": "17668996138",
-   "name": "Kapcie klapki pantofle męskie miękkie przepuszczające powietrze 40-43 TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17668996138",
-   "sku": "LN126",
-   "avg": 4.92,
-   "reviews": 39,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 3,
-    "5": 36
-   },
-   "salesBand": "10-49"
-  },
-  {
-   "offerId": "17619126647",
-   "name": "Bambosze kapcie pantofle męskie twarda podeszwa wsuwane hotel certyfikowane",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17619126647",
-   "sku": "LN126",
-   "avg": 4.92,
-   "reviews": 39,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 3,
-    "5": 36
-   },
-   "salesBand": "10-49"
-  },
-  {
-   "offerId": "17533061215",
-   "name": "KLAPKI KAPCIE HOTELOWE PREMIUM MĘSKIE KLAPKI 29 CM TWARDA PODESZWA",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17533061215",
-   "sku": "ZEST-LN126-10",
-   "avg": 4.92,
-   "reviews": 39,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 3,
-    "5": 36
-   },
-   "salesBand": "10-49"
   },
   {
    "offerId": "19148289151",
@@ -8702,6 +8651,57 @@
     "3": 0,
     "4": 0,
     "5": 39
+   },
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "17668996138",
+   "name": "Kapcie klapki pantofle męskie miękkie przepuszczające powietrze 40-43 TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17668996138",
+   "sku": "LN126",
+   "avg": 4.93,
+   "reviews": 40,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 3,
+    "5": 37
+   },
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "17619126647",
+   "name": "Bambosze kapcie pantofle męskie twarda podeszwa wsuwane hotel certyfikowane",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17619126647",
+   "sku": "LN126",
+   "avg": 4.93,
+   "reviews": 40,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 3,
+    "5": 37
+   },
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "17533061215",
+   "name": "KLAPKI KAPCIE HOTELOWE PREMIUM MĘSKIE KLAPKI 29 CM TWARDA PODESZWA",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/17533061215",
+   "sku": "ZEST-LN126-10",
+   "avg": 4.93,
+   "reviews": 40,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 3,
+    "5": 37
    },
    "salesBand": "10-49"
   },
@@ -8908,23 +8908,6 @@
     "5": 11870
    },
    "salesBand": "10-49"
-  },
-  {
-   "offerId": "19206723786",
-   "name": "Głośnik przenośny JBL GO 3 niebieski 4,2 W BLUETOOTH wodoodporny",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19206723786",
-   "sku": "",
-   "avg": 4.93,
-   "reviews": 12370,
-   "dist": {
-    "1": 96,
-    "2": 28,
-    "3": 66,
-    "4": 310,
-    "5": 11870
-   },
-   "salesBand": "50-99"
   }
  ]
 }
