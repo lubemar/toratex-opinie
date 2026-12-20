@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:51:24Z",
+ "updated": "2026-12-20T15:31:14Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -1563,7 +1563,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "18489136387",
@@ -5388,7 +5388,7 @@
     "4": 0,
     "5": 2
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18034887773",
@@ -5915,7 +5915,7 @@
     "4": 0,
     "5": 3
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "18488840499",
@@ -7516,6 +7516,23 @@
    "salesBand": "0"
   },
   {
+   "offerId": "19239678077",
+   "name": "Dyson suszarka do włosów Supersonic GRANAT 5 AKCESORIÓW + szczotka PREZENT",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19239678077",
+   "sku": "",
+   "avg": 5.0,
+   "reviews": 11,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 11
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "17626812160",
    "name": "Kapcie pantofle męskie twarda podeszwa oddychające wytrzymałe hotelowe x10",
    "shop": "toratex_pl",
@@ -7751,7 +7768,7 @@
     "4": 1,
     "5": 13
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19148288505",
@@ -7941,6 +7958,23 @@
    "salesBand": "0"
   },
   {
+   "offerId": "19239596193",
+   "name": "Dyson prostownica do włosów Airstrait 1600W HIT PREZENT Red Velvet/Gold",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19239596193",
+   "sku": "",
+   "avg": 4.56,
+   "reviews": 18,
+   "dist": {
+    "1": 2,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 16
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "17774211097",
    "name": "Ręcznik do kąpieli Ręczniki GRUBE BAWEŁNA 600GSM 3 ROZMIARY 8 SZT",
    "shop": "toratex_pl",
@@ -8005,6 +8039,23 @@
     "3": 0,
     "4": 0,
     "5": 18
+   },
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "19228157902",
+   "name": "Dyson suszarka do włosów Supersonic Nural HIT 5 AKCESORIÓW śliwkowa HD16",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19228157902",
+   "sku": "",
+   "avg": 5.0,
+   "reviews": 19,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 19
    },
    "salesBand": "10-49"
   },
@@ -8159,7 +8210,7 @@
     "4": 0,
     "5": 21
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "17346712602",
@@ -8261,7 +8312,7 @@
     "4": 0,
     "5": 23
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "18521670335",
@@ -8502,55 +8553,21 @@
    "salesBand": "10-49"
   },
   {
-   "offerId": "18260334434",
-   "name": "Poduszka do Spania 70x80 Hotelowa 1200g Miękka Sprężysta Komfortowa",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18260334434",
-   "sku": "LN018",
-   "avg": 4.86,
-   "reviews": 37,
+   "offerId": "19239659471",
+   "name": "Lokówko-suszarka Dyson 1300 W ceramiczna z jonizacją H5 fiolet/różowe złoto",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19239659471",
+   "sku": "",
+   "avg": 4.63,
+   "reviews": 35,
    "dist": {
-    "1": 1,
+    "1": 3,
     "2": 0,
     "3": 0,
     "4": 1,
-    "5": 35
+    "5": 31
    },
    "salesBand": "0"
-  },
-  {
-   "offerId": "17702908317",
-   "name": "Poduszka 70x80 antyalergiczna hotelowa komfortowa średnie podparcie 1200g",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17702908317",
-   "sku": "LN018",
-   "avg": 4.86,
-   "reviews": 37,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 0,
-    "4": 1,
-    "5": 35
-   },
-   "salesBand": "100+"
-  },
-  {
-   "offerId": "16003362238",
-   "name": "PODUSZKA 70X80CM ANTYALERGICZNA HOTELOWA GRUBA CLASSIC",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/16003362238",
-   "sku": "LN018 CLASSIC",
-   "avg": 4.86,
-   "reviews": 37,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 0,
-    "4": 1,
-    "5": 35
-   },
-   "salesBand": "1-9"
   },
   {
    "offerId": "17607027219",
@@ -8568,6 +8585,57 @@
     "5": 35
    },
    "salesBand": "100+"
+  },
+  {
+   "offerId": "18260334434",
+   "name": "Poduszka do Spania 70x80 Hotelowa 1200g Miękka Sprężysta Komfortowa",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/18260334434",
+   "sku": "LN018",
+   "avg": 4.87,
+   "reviews": 38,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 36
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "17702908317",
+   "name": "Poduszka 70x80 antyalergiczna hotelowa komfortowa średnie podparcie 1200g",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17702908317",
+   "sku": "LN018",
+   "avg": 4.87,
+   "reviews": 38,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 36
+   },
+   "salesBand": "100+"
+  },
+  {
+   "offerId": "16003362238",
+   "name": "PODUSZKA 70X80CM ANTYALERGICZNA HOTELOWA GRUBA CLASSIC",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/16003362238",
+   "sku": "LN018 CLASSIC",
+   "avg": 4.87,
+   "reviews": 38,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 36
+   },
+   "salesBand": "1-9"
   },
   {
    "offerId": "18256405995",
@@ -8808,6 +8876,40 @@
    "salesBand": "100+"
   },
   {
+   "offerId": "19239636716",
+   "name": "Prostownica Dyson Airstrait HT01 AERODYNAMICZNA Granat/Miedź + mata",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19239636716",
+   "sku": "",
+   "avg": 4.77,
+   "reviews": 56,
+   "dist": {
+    "1": 2,
+    "2": 1,
+    "3": 0,
+    "4": 2,
+    "5": 51
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "19239615947",
+   "name": "Prostownica do włosów DYSON Airstrait HT01 AERODYNAMICZNA 2W1 różowe złoto",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19239615947",
+   "sku": "",
+   "avg": 4.9,
+   "reviews": 60,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 57
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "19230783031",
    "name": "Dyson suszarka do włosów Supersonic GRANAT 5 AKCESORIÓW + szczotka PREZENT",
    "shop": "TORATEX",
@@ -8899,13 +9001,13 @@
    "url": "https://allegro.pl/oferta/19210170286",
    "sku": "",
    "avg": 4.93,
-   "reviews": 12370,
+   "reviews": 12371,
    "dist": {
     "1": 96,
     "2": 28,
     "3": 66,
     "4": 310,
-    "5": 11870
+    "5": 11871
    },
    "salesBand": "10-49"
   }
