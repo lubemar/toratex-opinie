@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:31:14Z",
+ "updated": "2026-12-20T19:45:53Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -5303,7 +5303,7 @@
     "4": 0,
     "5": 2
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "18488925598",
@@ -7190,7 +7190,7 @@
     "4": 0,
     "5": 8
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "18358113183",
@@ -7632,7 +7632,7 @@
     "4": 2,
     "5": 11
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "18489030107",
@@ -7777,30 +7777,13 @@
    "url": "https://allegro.pl/oferta/19148288505",
    "sku": "MR4",
    "avg": 5.0,
-   "reviews": 14,
+   "reviews": 15,
    "dist": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 0,
-    "5": 14
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "17871717400",
-   "name": "Materac 160x200cm Twardy H5 sprężynowy kieszeniowy ANTYALERGICZNY TORA 30cm",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17871717400",
-   "sku": "MR4",
-   "avg": 5.0,
-   "reviews": 14,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 14
+    "5": 15
    },
    "salesBand": "1-9"
   },
@@ -7820,6 +7803,23 @@
     "5": 15
    },
    "salesBand": "10-49"
+  },
+  {
+   "offerId": "17871717400",
+   "name": "Materac 160x200cm Twardy H5 sprężynowy kieszeniowy ANTYALERGICZNY TORA 30cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17871717400",
+   "sku": "MR4",
+   "avg": 5.0,
+   "reviews": 15,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 15
+   },
+   "salesBand": "1-9"
   },
   {
    "offerId": "17700905931",
@@ -7972,7 +7972,7 @@
     "4": 0,
     "5": 16
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17774211097",
@@ -8434,23 +8434,6 @@
    "salesBand": "50-99"
   },
   {
-   "offerId": "19148290022",
-   "name": "Poduszka 50x70 hotelowa gładka ANTYALERGICZNA średnie podparcie 1000g",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19148290022",
-   "sku": "LN017",
-   "avg": 4.96,
-   "reviews": 28,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 1,
-    "5": 27
-   },
-   "salesBand": "100+"
-  },
-  {
    "offerId": "18466527307",
    "name": "Poszewka 50x70 – 100% Bawełna Certyfikowana, Antyalergiczna BALANCE",
    "shop": "toratex_pl",
@@ -8466,6 +8449,23 @@
     "5": 28
    },
    "salesBand": "50-99"
+  },
+  {
+   "offerId": "19148290022",
+   "name": "Poduszka 50x70 hotelowa gładka ANTYALERGICZNA średnie podparcie 1000g",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19148290022",
+   "sku": "LN017",
+   "avg": 4.97,
+   "reviews": 29,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 28
+   },
+   "salesBand": "100+"
   },
   {
    "offerId": "19148281910",
