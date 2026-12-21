@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:24:35Z",
+ "updated": "2026-12-21T13:57:59Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -645,7 +645,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "19088691670",
@@ -6139,40 +6139,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "19148287961",
-   "name": "Materac 160x200 H3 H4 Dwustronny Sprężynowo kieszeniowy Antyalergiczny 30cm",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19148287961",
-   "sku": "MD4",
-   "avg": 4.5,
-   "reviews": 4,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 1,
-    "4": 0,
-    "5": 3
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "17930818614",
-   "name": "Materac 160x200 H3 H4 Dwustronny Sprężynowo kieszeniowy Antyalergiczny 30cm",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17930818614",
-   "sku": "MD4",
-   "avg": 4.5,
-   "reviews": 4,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 1,
-    "4": 0,
-    "5": 3
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "17923269029",
    "name": "Materac 90x200 H3 H4 Dwustronny Sprężynowo kieszeniowy Antyalergiczny 30 cm",
    "shop": "toratex_pl",
@@ -6222,6 +6188,23 @@
     "5": 4
    },
    "salesBand": "0"
+  },
+  {
+   "offerId": "19148287961",
+   "name": "Materac 160x200 H3 H4 Dwustronny Sprężynowo kieszeniowy Antyalergiczny 30cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19148287961",
+   "sku": "MD4",
+   "avg": 5.0,
+   "reviews": 4,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 4
+   },
+   "salesBand": "1-9"
   },
   {
    "offerId": "19148286010",
@@ -6392,6 +6375,23 @@
     "5": 4
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "17930818614",
+   "name": "Materac 160x200 H3 H4 Dwustronny Sprężynowo kieszeniowy Antyalergiczny 30cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17930818614",
+   "sku": "MD4",
+   "avg": 5.0,
+   "reviews": 4,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 4
+   },
+   "salesBand": "0"
   },
   {
    "offerId": "17668236910",
@@ -8791,57 +8791,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18364435450",
-   "name": "Ręcznik do twarzy 30x30 100% Bawełna Gruby Miękki SPA Hotelowy",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18364435450",
-   "sku": "LN033",
-   "avg": 4.96,
-   "reviews": 50,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 2,
-    "5": 48
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "17668277180",
-   "name": "Ręcznik 30x30 cm do rąk twarzy 100% bawełna chłonny GRUBY miękki SPA biały",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17668277180",
-   "sku": "LN033",
-   "avg": 4.96,
-   "reviews": 50,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 2,
-    "5": 48
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "17602949491",
-   "name": "Ręcznik 30x30 cm do rąk twarzy 100% bawełna chłonny GRUBY miękki SPA biały",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17602949491",
-   "sku": "LN033",
-   "avg": 4.96,
-   "reviews": 50,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 2,
-    "5": 48
-   },
-   "salesBand": "100+"
-  },
-  {
    "offerId": "19239636716",
    "name": "Prostownica Dyson Airstrait HT01 AERODYNAMICZNA Granat/Miedź + mata",
    "shop": "TORATEX",
@@ -8941,7 +8890,7 @@
     "4": 1,
     "5": 193
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "19213118862",
@@ -8967,13 +8916,13 @@
    "url": "https://allegro.pl/oferta/19210170286",
    "sku": "",
    "avg": 4.93,
-   "reviews": 12371,
+   "reviews": 12372,
    "dist": {
     "1": 96,
     "2": 28,
     "3": 66,
     "4": 310,
-    "5": 11871
+    "5": 11872
    },
    "salesBand": "10-49"
   }
