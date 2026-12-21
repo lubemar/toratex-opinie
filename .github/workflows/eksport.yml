@@ -1,0 +1,60 @@
+name: Eksport opinii (co 2 tygodnie)
+
+# Codziennie rano skrypt sprawdza, czy od ostatniej wysylki minelo 14 dni.
+# Wysylka wychodzi w poniedzialek; gdyby GitHub pominal poniedzialkowy przebieg,
+# skrypt nadrobi w kolejny dzien. GitHub nie ma harmonogramu "co 2 tygodnie".
+on:
+  schedule:
+    - cron: '30 5 * * *'   # 06:30 CET / 07:30 CEST
+  workflow_dispatch:
+    inputs:
+      wymus:
+        description: 'Wyslij eksport TERAZ (niezaleznie od kalendarza)'
+        type: boolean
+        default: false
+      tylko_dw:
+        description: 'TEST: wyslij tylko na adres DW, bez zmiany daty ostatniej wysylki'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# ta sama grupa co monitor.yml - dwa workflowy nie zapisuja do repo jednoczesnie
+concurrency:
+  group: monitor
+  cancel-in-progress: false
+
+jobs:
+  eksport:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Zaleznosci
+        run: pip install openpyxl
+
+      - name: Eksport nowych opinii + mail
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          EXPORT_TO: ${{ secrets.EXPORT_TO }}
+          EXPORT_CC: ${{ secrets.EXPORT_CC }}
+          DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
+          EXPORT_FORCE: ${{ inputs.wymus }}
+          EXPORT_ONLY_CC: ${{ inputs.tylko_dw }}
+        run: python scripts/eksport_opinii.py
+
+      - name: Commit stanu eksportu
+        run: |
+          git config user.name "opinie-bot"
+          git config user.email "opinie-bot@users.noreply.github.com"
+          git add data/export_state.json
+          git diff --cached --quiet && exit 0
+          git commit -m "eksport opinii $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git pull --rebase
+          git push
