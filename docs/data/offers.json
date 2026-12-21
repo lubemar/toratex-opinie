@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:45:53Z",
+ "updated": "2026-12-21T11:24:35Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -153,23 +153,6 @@
     "5": 0
    },
    "salesBand": "1-9"
-  },
-  {
-   "offerId": "19203034678",
-   "name": "Poszewka na poduszkę 50x70 100% bawełna ADAMASZEK paski na zamek TORA",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/19203034678",
-   "sku": "LN195Z",
-   "avg": 0,
-   "reviews": 0,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 0
-   },
-   "salesBand": "0"
   },
   {
    "offerId": "19203029842",
@@ -356,7 +339,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "18358155345",
@@ -466,23 +449,6 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/19202515756",
    "sku": "LN196Z",
-   "avg": 0,
-   "reviews": 0,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 0
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "19202491067",
-   "name": "Poszewka na poduszkę 50x70 100% bawełna ADAMASZEK paski na zamek TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19202491067",
-   "sku": "LN195Z",
    "avg": 0,
    "reviews": 0,
    "dist": {
@@ -2056,7 +2022,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18158380195",
@@ -3538,6 +3504,23 @@
    "salesBand": "0"
   },
   {
+   "offerId": "19203034678",
+   "name": "Poszewka na poduszkę 50x70 100% bawełna ADAMASZEK paski na zamek TORA",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/19203034678",
+   "sku": "LN195Z",
+   "avg": 5.0,
+   "reviews": 1,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "18529995021",
    "name": "Materac ROYAL 200x200 H5 Premium 30cm +TOPPER kieszeniowy jednostronny TORA",
    "shop": "tora_official",
@@ -3696,6 +3679,23 @@
    "shop": "tora_official",
    "url": "https://allegro.pl/oferta/18354887902",
    "sku": "MT2",
+   "avg": 5.0,
+   "reviews": 1,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+   },
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "19202491067",
+   "name": "Poszewka na poduszkę 50x70 100% bawełna ADAMASZEK paski na zamek TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19202491067",
+   "sku": "LN195Z",
    "avg": 5.0,
    "reviews": 1,
    "dist": {
@@ -4002,23 +4002,6 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/18499978579",
    "sku": "LN025Z",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "18499912149",
-   "name": "Kołdra 140x200 ZIMOWA antyalergiczna 100% BAWEŁNA super jakość TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18499912149",
-   "sku": "LN026Z",
    "avg": 5.0,
    "reviews": 1,
    "dist": {
@@ -4454,23 +4437,6 @@
     "5": 1
    },
    "salesBand": "0"
-  },
-  {
-   "offerId": "17930878341",
-   "name": "Materac 200x200 H3 H4 Dwustronny Sprężynowo kieszeniowy Antyalergiczny 30cm",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17930878341",
-   "sku": "MD6",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "1-9"
   },
   {
    "offerId": "17925400605",
@@ -5204,23 +5170,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18815917342",
-   "name": "Poszewka na poduszkę 40x40 100% bawełna ADAMASZEK jasiek paski 2 cm TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18815917342",
-   "sku": "LN009A",
-   "avg": 5.0,
-   "reviews": 2,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 2
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "18803958066",
    "name": "Kołdra 200x220 CAŁOROCZNA antyalergiczna hotelowa do domu TORA",
    "shop": "toratex_pl",
@@ -5899,6 +5848,23 @@
     "5": 3
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "18815917342",
+   "name": "Poszewka na poduszkę 40x40 100% bawełna ADAMASZEK jasiek paski 2 cm TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18815917342",
+   "sku": "LN009A",
+   "avg": 5.0,
+   "reviews": 3,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 3
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "18499961986",
@@ -7530,7 +7496,7 @@
     "4": 0,
     "5": 11
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17626812160",
@@ -7582,23 +7548,6 @@
     "5": 12
    },
    "salesBand": "1-9"
-  },
-  {
-   "offerId": "18488887868",
-   "name": "Prześcieradło gumka 4 rogi 160x200x25 hotelowe 100% bawełna wytrzymałe TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18488887868",
-   "sku": "LN003B",
-   "avg": 5.0,
-   "reviews": 12,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 12
-   },
-   "salesBand": "10-49"
   },
   {
    "offerId": "17993397850",
@@ -7665,6 +7614,23 @@
     "3": 0,
     "4": 2,
     "5": 11
+   },
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "18488887868",
+   "name": "Prześcieradło gumka 4 rogi 160x200x25 hotelowe 100% bawełna wytrzymałe TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18488887868",
+   "sku": "LN003B",
+   "avg": 5.0,
+   "reviews": 13,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 13
    },
    "salesBand": "10-49"
   },
@@ -7955,7 +7921,7 @@
     "4": 0,
     "5": 16
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19239596193",
@@ -8261,7 +8227,7 @@
     "4": 0,
     "5": 22
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "18524523918",
@@ -8907,7 +8873,7 @@
     "4": 2,
     "5": 57
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19230783031",
@@ -8924,7 +8890,7 @@
     "4": 2,
     "5": 64
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "18602647349",
