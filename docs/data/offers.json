@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:57:29Z",
+ "updated": "2026-12-22T17:48:29Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -7533,57 +7533,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "19003255628",
-   "name": "Szlafrok MĘSKI DAMSKI 100% BAWEŁNA Hotelowy SPA wafel unisex TORA rozmiar L",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19003255628",
-   "sku": "LN238L",
-   "avg": 4.85,
-   "reviews": 13,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 2,
-    "5": 11
-   },
-   "salesBand": "10-49"
-  },
-  {
-   "offerId": "18489030107",
-   "name": "Szlafrok MĘSKI DAMSKI 100% BAWEŁNA Hotelowy SPA wafel unisex TORA rozmiar M",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18489030107",
-   "sku": "LN238M",
-   "avg": 4.85,
-   "reviews": 13,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 2,
-    "5": 11
-   },
-   "salesBand": "10-49"
-  },
-  {
-   "offerId": "18488951909",
-   "name": "Szlafrok MĘSKI DAMSKI 100% BAWEŁNA Hotelowy SPA wafel unisex TORA rozmiar S",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18488951909",
-   "sku": "LN238S",
-   "avg": 4.85,
-   "reviews": 13,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 2,
-    "5": 11
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "18488887868",
    "name": "Prześcieradło gumka 4 rogi 160x200x25 hotelowe 100% bawełna wytrzymałe TORA",
    "shop": "toratex_pl",
@@ -7701,6 +7650,57 @@
     "5": 13
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "19003255628",
+   "name": "Szlafrok MĘSKI DAMSKI 100% BAWEŁNA Hotelowy SPA wafel unisex TORA rozmiar L",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19003255628",
+   "sku": "LN238L",
+   "avg": 4.87,
+   "reviews": 15,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 13
+   },
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "18489030107",
+   "name": "Szlafrok MĘSKI DAMSKI 100% BAWEŁNA Hotelowy SPA wafel unisex TORA rozmiar M",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18489030107",
+   "sku": "LN238M",
+   "avg": 4.87,
+   "reviews": 15,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 13
+   },
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "18488951909",
+   "name": "Szlafrok MĘSKI DAMSKI 100% BAWEŁNA Hotelowy SPA wafel unisex TORA rozmiar S",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18488951909",
+   "sku": "LN238S",
+   "avg": 4.87,
+   "reviews": 15,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 13
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "19148288505",
@@ -8774,6 +8774,23 @@
    "salesBand": "1-9"
   },
   {
+   "offerId": "19239615947",
+   "name": "Prostownica do włosów DYSON Airstrait HT01 AERODYNAMICZNA 2W1 różowe złoto",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19239615947",
+   "sku": "",
+   "avg": 4.9,
+   "reviews": 61,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 58
+   },
+   "salesBand": "10-49"
+  },
+  {
    "offerId": "19230783031",
    "name": "Dyson suszarka do włosów Supersonic GRANAT 5 AKCESORIÓW + szczotka PREZENT",
    "shop": "TORATEX",
@@ -8821,6 +8838,23 @@
     "3": 0,
     "4": 3,
     "5": 79
+   },
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "19230917631",
+   "name": "Dyson prostownica do włosów Airstrait 1600W nikiel/miedź HIT PREZENT",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19230917631",
+   "sku": "",
+   "avg": 4.97,
+   "reviews": 195,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 193
    },
    "salesBand": "10-49"
   },
