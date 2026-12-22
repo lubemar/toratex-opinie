@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:37:48Z",
+ "updated": "2026-12-22T10:57:29Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -4504,7 +4504,7 @@
     "4": 0,
     "5": 1
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "17737134291",
@@ -5000,23 +5000,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "18358142176",
-   "name": "Materac 200x200 Kieszeniowy Sprężynowy 7 Stref Średnio Twardy z Topperem",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18358142176",
-   "sku": "MSP6",
-   "avg": 5.0,
-   "reviews": 2,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 2
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "18357774837",
    "name": "Materac 90x200 Kieszeniowy Sprężynowy 7 Stref Średnio Twardy z Topperem",
    "shop": "tora_official",
@@ -5425,23 +5408,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "18031586195",
-   "name": "Materac 200x200 średnio twardy SPRĘŻYNOWO KIESZENIOWY 7 strefowy Z TOPPEREM",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18031586195",
-   "sku": "MSP6",
-   "avg": 5.0,
-   "reviews": 2,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 2
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "18006650301",
    "name": "POŚCIEL BAWEŁNIANA 160x200 KOMPLET + 2 poszewki 50X70 JAKOŚĆ HOTELOWA zamek",
    "shop": "toratex_pl",
@@ -5847,7 +5813,7 @@
     "4": 0,
     "5": 3
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "18815917342",
@@ -7377,7 +7343,7 @@
     "4": 0,
     "5": 10
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17626682772",
@@ -7768,7 +7734,7 @@
     "4": 0,
     "5": 15
    },
-   "salesBand": "10-49"
+   "salesBand": "50-99"
   },
   {
    "offerId": "17871717400",
@@ -8457,13 +8423,13 @@
    "url": "https://allegro.pl/oferta/18256894763",
    "sku": "LN094",
    "avg": 4.81,
-   "reviews": 31,
+   "reviews": 32,
    "dist": {
     "1": 0,
     "2": 1,
     "3": 1,
     "4": 1,
-    "5": 28
+    "5": 29
    },
    "salesBand": "1-9"
   },
@@ -8474,13 +8440,13 @@
    "url": "https://allegro.pl/oferta/17649575093",
    "sku": "LN094",
    "avg": 4.81,
-   "reviews": 31,
+   "reviews": 32,
    "dist": {
     "1": 0,
     "2": 1,
     "3": 1,
     "4": 1,
-    "5": 28
+    "5": 29
    },
    "salesBand": "10-49"
   },
@@ -8491,13 +8457,13 @@
    "url": "https://allegro.pl/oferta/17215773823",
    "sku": "LN094",
    "avg": 4.81,
-   "reviews": 31,
+   "reviews": 32,
    "dist": {
     "1": 0,
     "2": 1,
     "3": 1,
     "4": 1,
-    "5": 28
+    "5": 29
    },
    "salesBand": "1-9"
   },
@@ -8808,23 +8774,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "19239615947",
-   "name": "Prostownica do włosów DYSON Airstrait HT01 AERODYNAMICZNA 2W1 różowe złoto",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19239615947",
-   "sku": "",
-   "avg": 4.9,
-   "reviews": 60,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 0,
-    "4": 2,
-    "5": 57
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "19230783031",
    "name": "Dyson suszarka do włosów Supersonic GRANAT 5 AKCESORIÓW + szczotka PREZENT",
    "shop": "TORATEX",
@@ -8876,36 +8825,19 @@
    "salesBand": "10-49"
   },
   {
-   "offerId": "19230917631",
-   "name": "Dyson prostownica do włosów Airstrait 1600W nikiel/miedź HIT PREZENT",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19230917631",
-   "sku": "",
-   "avg": 4.97,
-   "reviews": 195,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 0,
-    "4": 1,
-    "5": 193
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "19213118862",
    "name": "Samsung ładowarka sieciowa ADAPTER 15W PD usb-C Z KABLEM",
    "shop": "TORATEX",
    "url": "https://allegro.pl/oferta/19213118862",
    "sku": "",
-   "avg": 4.62,
-   "reviews": 286,
+   "avg": 4.63,
+   "reviews": 288,
    "dist": {
     "1": 21,
     "2": 1,
     "3": 7,
     "4": 7,
-    "5": 250
+    "5": 252
    },
    "salesBand": "1-9"
   },
