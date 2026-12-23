@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:39:59Z",
+ "updated": "2026-12-23T11:04:41Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -2957,7 +2957,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "16416061871",
@@ -3458,23 +3458,6 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/18034341354",
    "sku": "MCP1",
-   "avg": 4.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 1,
-    "5": 0
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "17943185385",
-   "name": "Materac 180x200 sprężynowo kieszeniowy DWUSTRONNY H3 i H4 z topperem TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17943185385",
-   "sku": "MP5",
    "avg": 4.0,
    "reviews": 1,
    "dist": {
@@ -4019,23 +4002,6 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/18489192672",
    "sku": "LN217",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "18489115804",
-   "name": "Prześcieradło z gumką 90x200x30 białe 100% BAWEŁNA hotelowe trwałe TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18489115804",
-   "sku": "LN211",
    "avg": 5.0,
    "reviews": 1,
    "dist": {
@@ -4966,6 +4932,23 @@
    "salesBand": "1-9"
   },
   {
+   "offerId": "17943185385",
+   "name": "Materac 180x200 sprężynowo kieszeniowy DWUSTRONNY H3 i H4 z topperem TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17943185385",
+   "sku": "MP5",
+   "avg": 4.5,
+   "reviews": 2,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 1
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "18521546582",
    "name": "Materac 80x200 Sprężynowy Kieszeniowy Twardy 25cm 7 Stref Zdrowy Sen",
    "shop": "tora_official",
@@ -5236,6 +5219,23 @@
     "5": 2
    },
    "salesBand": "10-49"
+  },
+  {
+   "offerId": "18489115804",
+   "name": "Prześcieradło z gumką 90x200x30 białe 100% BAWEŁNA hotelowe trwałe TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18489115804",
+   "sku": "LN211",
+   "avg": 5.0,
+   "reviews": 2,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+   },
+   "salesBand": "1-9"
   },
   {
    "offerId": "18488925598",
@@ -6918,7 +6918,7 @@
     "4": 1,
     "5": 5
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17666054578",
@@ -7258,7 +7258,7 @@
     "4": 1,
     "5": 8
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "18358113183",
@@ -8244,7 +8244,24 @@
     "4": 0,
     "5": 23
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "18521689941",
+   "name": "Pokrowiec OCHRANIACZ na materac 180x200x30 WODOODPORNY pikowany TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18521689941",
+   "sku": "LN239XL",
+   "avg": 5.0,
+   "reviews": 23,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 23
+   },
+   "salesBand": "0"
   },
   {
    "offerId": "18521670335",
@@ -8499,7 +8516,7 @@
     "4": 1,
     "5": 31
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "17607027219",
@@ -8774,23 +8791,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "19239615947",
-   "name": "Prostownica do włosów DYSON Airstrait HT01 AERODYNAMICZNA 2W1 różowe złoto",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19239615947",
-   "sku": "",
-   "avg": 4.9,
-   "reviews": 61,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 0,
-    "4": 2,
-    "5": 58
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "19230783031",
    "name": "Dyson suszarka do włosów Supersonic GRANAT 5 AKCESORIÓW + szczotka PREZENT",
    "shop": "TORATEX",
@@ -8865,13 +8865,13 @@
    "url": "https://allegro.pl/oferta/19213118862",
    "sku": "",
    "avg": 4.63,
-   "reviews": 288,
+   "reviews": 289,
    "dist": {
     "1": 21,
     "2": 1,
     "3": 7,
     "4": 7,
-    "5": 252
+    "5": 253
    },
    "salesBand": "1-9"
   },
