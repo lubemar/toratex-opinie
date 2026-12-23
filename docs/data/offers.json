@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:04:41Z",
+ "updated": "2026-12-23T18:29:05Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -3742,6 +3742,23 @@
    "salesBand": "0"
   },
   {
+   "offerId": "19080334775",
+   "name": "Kołdra 260x240 Letnia 100% bawełna ANTYALERGICZNA delikatna",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19080334775",
+   "sku": "LN179",
+   "avg": 5.0,
+   "reviews": 1,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "18952606211",
    "name": "Poszewka 70x80 na poduszkę HOTELOWA bawełna/mikrofibra TORA",
    "shop": "toratex_pl",
@@ -5204,6 +5221,23 @@
    "salesBand": "1-9"
   },
   {
+   "offerId": "18502461517",
+   "name": "Kołdra 260x240 ZIMOWA antyalergiczna 100% BAWEŁNA super jakość TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18502461517",
+   "sku": "LN179Z",
+   "avg": 5.0,
+   "reviews": 2,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "18489156027",
    "name": "Prześcieradło z gumką 160x200x30 białe 100% BAWEŁNA hotelowe trwałe TORA",
    "shop": "toratex_pl",
@@ -5218,7 +5252,7 @@
     "4": 0,
     "5": 2
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18489115804",
@@ -6697,7 +6731,7 @@
     "4": 0,
     "5": 5
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "16333838885",
@@ -8196,6 +8230,23 @@
    "salesBand": "10-49"
   },
   {
+   "offerId": "19247779476",
+   "name": "Pokrowiec OCHRANIACZ na materac 160x200x30 WODOODPORNY pikowany TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19247779476",
+   "sku": "LN239L",
+   "avg": 5.0,
+   "reviews": 23,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 23
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "18524523918",
    "name": "Pokrowiec OCHRANIACZ na materac 90x200x30 WODOODPORNY pikowany TORA",
    "shop": "toratex_pl",
@@ -8400,23 +8451,6 @@
    "salesBand": "50-99"
   },
   {
-   "offerId": "19148290022",
-   "name": "Poduszka 50x70 hotelowa gładka ANTYALERGICZNA średnie podparcie 1000g",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19148290022",
-   "sku": "LN017",
-   "avg": 4.97,
-   "reviews": 29,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 1,
-    "5": 28
-   },
-   "salesBand": "100+"
-  },
-  {
    "offerId": "19148281910",
    "name": "Poduszka hotelowa 50x70 CERTYFIKOWANA antyalergiczna BAWEŁNA 1300g TORA",
    "shop": "toratex_pl",
@@ -8432,6 +8466,23 @@
     "5": 28
    },
    "salesBand": "50-99"
+  },
+  {
+   "offerId": "19148290022",
+   "name": "Poduszka 50x70 hotelowa gładka ANTYALERGICZNA średnie podparcie 1000g",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19148290022",
+   "sku": "LN017",
+   "avg": 4.97,
+   "reviews": 30,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 29
+   },
+   "salesBand": "100+"
   },
   {
    "offerId": "18256894763",
@@ -8519,36 +8570,19 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "17607027219",
-   "name": "Ręcznik 30x30 cm biały do rąk twarzy ciała 100% bawełna chłonny miękki SPA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17607027219",
-   "sku": "LN032",
-   "avg": 4.95,
-   "reviews": 37,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 2,
-    "5": 35
-   },
-   "salesBand": "100+"
-  },
-  {
    "offerId": "18260334434",
    "name": "Poduszka do Spania 70x80 Hotelowa 1200g Miękka Sprężysta Komfortowa",
    "shop": "tora_official",
    "url": "https://allegro.pl/oferta/18260334434",
    "sku": "LN018",
    "avg": 4.87,
-   "reviews": 38,
+   "reviews": 39,
    "dist": {
     "1": 1,
     "2": 0,
     "3": 0,
     "4": 1,
-    "5": 36
+    "5": 37
    },
    "salesBand": "0"
   },
@@ -8559,13 +8593,13 @@
    "url": "https://allegro.pl/oferta/17702908317",
    "sku": "LN018",
    "avg": 4.87,
-   "reviews": 38,
+   "reviews": 39,
    "dist": {
     "1": 1,
     "2": 0,
     "3": 0,
     "4": 1,
-    "5": 36
+    "5": 37
    },
    "salesBand": "100+"
   },
@@ -8576,66 +8610,32 @@
    "url": "https://allegro.pl/oferta/16003362238",
    "sku": "LN018 CLASSIC",
    "avg": 4.87,
-   "reviews": 38,
+   "reviews": 39,
    "dist": {
     "1": 1,
     "2": 0,
     "3": 0,
     "4": 1,
-    "5": 36
+    "5": 37
    },
    "salesBand": "1-9"
   },
   {
-   "offerId": "18256405995",
-   "name": "Poduszka Hotelowa 50x70 1000g 100% Bawełna Antyalergiczna",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18256405995",
-   "sku": "LN093",
-   "avg": 4.79,
-   "reviews": 39,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 1,
-    "4": 2,
-    "5": 35
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "17649306642",
-   "name": "Poduszka 50x70 antyalergiczna hotelowa na zamek KOMFORT SNU BAWEŁNA 1000g",
+   "offerId": "17607027219",
+   "name": "Ręcznik 30x30 cm biały do rąk twarzy ciała 100% bawełna chłonny miękki SPA",
    "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17649306642",
-   "sku": "LN093",
-   "avg": 4.79,
+   "url": "https://allegro.pl/oferta/17607027219",
+   "sku": "LN032",
+   "avg": 4.95,
    "reviews": 39,
    "dist": {
-    "1": 1,
+    "1": 0,
     "2": 0,
-    "3": 1,
+    "3": 0,
     "4": 2,
-    "5": 35
+    "5": 37
    },
-   "salesBand": "50-99"
-  },
-  {
-   "offerId": "17215776241",
-   "name": "PODUSZKA 50x70 BAWEŁNA ANTYALERGICZNA PIKOWANA PREMIUM HOTELOWA ZAMEK",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17215776241",
-   "sku": "LN093",
-   "avg": 4.79,
-   "reviews": 39,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 1,
-    "4": 2,
-    "5": 35
-   },
-   "salesBand": "1-9"
+   "salesBand": "100+"
   },
   {
    "offerId": "19148289151",
@@ -8670,6 +8670,57 @@
     "5": 39
    },
    "salesBand": "10-49"
+  },
+  {
+   "offerId": "18256405995",
+   "name": "Poduszka Hotelowa 50x70 1000g 100% Bawełna Antyalergiczna",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/18256405995",
+   "sku": "LN093",
+   "avg": 4.8,
+   "reviews": 40,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "5": 36
+   },
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "17649306642",
+   "name": "Poduszka 50x70 antyalergiczna hotelowa na zamek KOMFORT SNU BAWEŁNA 1000g",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17649306642",
+   "sku": "LN093",
+   "avg": 4.8,
+   "reviews": 40,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "5": 36
+   },
+   "salesBand": "50-99"
+  },
+  {
+   "offerId": "17215776241",
+   "name": "PODUSZKA 50x70 BAWEŁNA ANTYALERGICZNA PIKOWANA PREMIUM HOTELOWA ZAMEK",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/17215776241",
+   "sku": "LN093",
+   "avg": 4.8,
+   "reviews": 40,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "5": 36
+   },
+   "salesBand": "1-9"
   },
   {
    "offerId": "17668996138",
@@ -8873,7 +8924,7 @@
     "4": 7,
     "5": 253
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "19210170286",
@@ -8882,13 +8933,13 @@
    "url": "https://allegro.pl/oferta/19210170286",
    "sku": "",
    "avg": 4.93,
-   "reviews": 12372,
+   "reviews": 12373,
    "dist": {
     "1": 96,
     "2": 28,
     "3": 66,
     "4": 310,
-    "5": 11872
+    "5": 11873
    },
    "salesBand": "10-49"
   }
