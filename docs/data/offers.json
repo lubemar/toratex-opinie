@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:29:05Z",
+ "updated": "2026-12-24T11:05:52Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -4541,23 +4541,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "19228053204",
-   "name": "Dyson ZESTAW akcesoriów do stylizacji modelowania SZCZOTKI spinki PREZENT",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19228053204",
-   "sku": "",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "18738956159",
    "name": "Materac 180x200 BARDZO TWARDY H5 Sprężynowy kieszeniowy Topper WYSOKI 32 cm",
    "shop": "TORATEX",
@@ -5525,6 +5508,23 @@
     "5": 2
    },
    "salesBand": "0"
+  },
+  {
+   "offerId": "19228053204",
+   "name": "Dyson ZESTAW akcesoriów do stylizacji modelowania SZCZOTKI spinki PREZENT",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19228053204",
+   "sku": "",
+   "avg": 5.0,
+   "reviews": 2,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+   },
+   "salesBand": "1-9"
   },
   {
    "offerId": "17332482744",
@@ -6952,7 +6952,7 @@
     "4": 1,
     "5": 5
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "17666054578",
@@ -7734,7 +7734,7 @@
     "4": 2,
     "5": 13
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
   },
   {
    "offerId": "19148288505",
@@ -8210,7 +8210,7 @@
     "4": 1,
     "5": 21
    },
-   "salesBand": "50-99"
+   "salesBand": "10-49"
   },
   {
    "offerId": "19228249862",
