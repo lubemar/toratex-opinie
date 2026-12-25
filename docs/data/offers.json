@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:16:48Z",
+ "updated": "2026-12-25T18:07:45Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -7142,23 +7142,6 @@
    "salesBand": "10-49"
   },
   {
-   "offerId": "17665514390",
-   "name": "Szlafrok DAMSKI MĘSKI Bawełna 100% Długi Miękki Wiązany Kieszenie rozmiar L",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17665514390",
-   "sku": "LN132",
-   "avg": 5.0,
-   "reviews": 8,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 8
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "18527563402",
    "name": "Ręcznik TORA 30x30 100% Bawełna GRANAT zestaw 10x do twarzy rąk SPA 600GSM",
    "shop": "tora_official",
@@ -7276,6 +7259,23 @@
     "5": 9
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "17665514390",
+   "name": "Szlafrok DAMSKI MĘSKI Bawełna 100% Długi Miękki Wiązany Kieszenie rozmiar L",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17665514390",
+   "sku": "LN132",
+   "avg": 5.0,
+   "reviews": 9,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 9
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "17616123601",
