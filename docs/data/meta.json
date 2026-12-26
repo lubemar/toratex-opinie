@@ -1,8 +1,8 @@
 {
- "lastSuccess": "2026-12-25T18:07:45Z",
- "lastRun": "2026-12-25T18:05:33Z",
+ "lastSuccess": "2026-12-26T10:46:19Z",
+ "lastRun": "2026-12-26T10:44:08Z",
  "offersChecked": 526,
- "lastDeltas": 1,
+ "lastDeltas": 8,
  "lastNewReviews": 0,
  "apifyUsage": [
   {
@@ -13,12 +13,12 @@
   },
   {
    "token": 2,
-   "usedUsd": 1.57,
+   "usedUsd": 1.59,
    "limitUsd": 5.0,
-   "pct": 31.4
+   "pct": 31.7
   }
  ],
- "pendingOffers": 0,
+ "pendingOffers": 6,
  "lastTier2": "2026-12-25",
  "tier2Paused": false,
  "blockedOffers": 15

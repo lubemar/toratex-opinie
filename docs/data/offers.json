@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:07:45Z",
+ "updated": "2026-12-26T10:46:19Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -4385,7 +4385,7 @@
     "4": 0,
     "5": 1
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "17993406851",
@@ -5170,23 +5170,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18521727361",
-   "name": "Kołdra 140x200 CAŁOROCZNA 100% mikrofibra ANTYALERGICZNA hotelowa TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18521727361",
-   "sku": "LN026B",
-   "avg": 5.0,
-   "reviews": 2,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 2
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "18521487700",
    "name": "Materac 80x200 SPRĘŻYNOWO KIESZENIOWY twardy 7 stref ANTYALERGICZNY 25cm",
    "shop": "toratex_pl",
@@ -5867,6 +5850,23 @@
    "salesBand": "10-49"
   },
   {
+   "offerId": "18521727361",
+   "name": "Kołdra 140x200 CAŁOROCZNA 100% mikrofibra ANTYALERGICZNA hotelowa TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18521727361",
+   "sku": "LN026B",
+   "avg": 5.0,
+   "reviews": 3,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 3
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "18499961986",
    "name": "Kołdra 180x200 ZIMOWA antyalergiczna 100% BAWEŁNA super jakość TORA",
    "shop": "toratex_pl",
@@ -5881,7 +5881,7 @@
     "4": 0,
     "5": 3
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18488840499",
@@ -7584,40 +7584,6 @@
    "salesBand": "10-49"
   },
   {
-   "offerId": "18618247638",
-   "name": "Poduszka Hotelowa 70x80 900g 100% Mikrofibra Antyalergiczna Komfortowa",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18618247638",
-   "sku": "LN021",
-   "avg": 4.71,
-   "reviews": 14,
-   "dist": {
-    "1": 0,
-    "2": 1,
-    "3": 0,
-    "4": 1,
-    "5": 12
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "18587623655",
-   "name": "Poduszka hotelowa 70x80 CERTYFIKOWANA mikrofibra sprężysta 900g TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18587623655",
-   "sku": "LN021",
-   "avg": 4.71,
-   "reviews": 14,
-   "dist": {
-    "1": 0,
-    "2": 1,
-    "3": 0,
-    "4": 1,
-    "5": 12
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "18253512780",
    "name": "Poduszka 40x40 Bawełna 100% Pikowana SoftCloud 500g Antyalergiczna",
    "shop": "tora_official",
@@ -7684,6 +7650,40 @@
     "5": 13
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "18618247638",
+   "name": "Poduszka Hotelowa 70x80 900g 100% Mikrofibra Antyalergiczna Komfortowa",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/18618247638",
+   "sku": "LN021",
+   "avg": 4.73,
+   "reviews": 15,
+   "dist": {
+    "1": 0,
+    "2": 1,
+    "3": 0,
+    "4": 1,
+    "5": 13
+   },
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "18587623655",
+   "name": "Poduszka hotelowa 70x80 CERTYFIKOWANA mikrofibra sprężysta 900g TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18587623655",
+   "sku": "LN021",
+   "avg": 4.73,
+   "reviews": 15,
+   "dist": {
+    "1": 0,
+    "2": 1,
+    "3": 0,
+    "4": 1,
+    "5": 13
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "19003255628",
@@ -8570,57 +8570,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18260334434",
-   "name": "Poduszka do Spania 70x80 Hotelowa 1200g Miękka Sprężysta Komfortowa",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18260334434",
-   "sku": "LN018",
-   "avg": 4.87,
-   "reviews": 39,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 0,
-    "4": 1,
-    "5": 37
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "17702908317",
-   "name": "Poduszka 70x80 antyalergiczna hotelowa komfortowa średnie podparcie 1200g",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17702908317",
-   "sku": "LN018",
-   "avg": 4.87,
-   "reviews": 39,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 0,
-    "4": 1,
-    "5": 37
-   },
-   "salesBand": "100+"
-  },
-  {
-   "offerId": "16003362238",
-   "name": "PODUSZKA 70X80CM ANTYALERGICZNA HOTELOWA GRUBA CLASSIC",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/16003362238",
-   "sku": "LN018 CLASSIC",
-   "avg": 4.87,
-   "reviews": 39,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 0,
-    "4": 1,
-    "5": 37
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "17607027219",
    "name": "Ręcznik 30x30 cm biały do rąk twarzy ciała 100% bawełna chłonny miękki SPA",
    "shop": "toratex_pl",
@@ -8669,7 +8618,7 @@
     "4": 0,
     "5": 39
    },
-   "salesBand": "10-49"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18256405995",
@@ -8719,6 +8668,57 @@
     "3": 1,
     "4": 2,
     "5": 36
+   },
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "18260334434",
+   "name": "Poduszka do Spania 70x80 Hotelowa 1200g Miękka Sprężysta Komfortowa",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/18260334434",
+   "sku": "LN018",
+   "avg": 4.88,
+   "reviews": 40,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 38
+   },
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "17702908317",
+   "name": "Poduszka 70x80 antyalergiczna hotelowa komfortowa średnie podparcie 1200g",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17702908317",
+   "sku": "LN018",
+   "avg": 4.88,
+   "reviews": 40,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 38
+   },
+   "salesBand": "100+"
+  },
+  {
+   "offerId": "16003362238",
+   "name": "PODUSZKA 70X80CM ANTYALERGICZNA HOTELOWA GRUBA CLASSIC",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/16003362238",
+   "sku": "LN018 CLASSIC",
+   "avg": 4.88,
+   "reviews": 40,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 38
    },
    "salesBand": "1-9"
   },
@@ -8916,13 +8916,13 @@
    "url": "https://allegro.pl/oferta/19213118862",
    "sku": "",
    "avg": 4.63,
-   "reviews": 289,
+   "reviews": 290,
    "dist": {
     "1": 21,
     "2": 1,
     "3": 7,
     "4": 7,
-    "5": 253
+    "5": 254
    },
    "salesBand": "10-49"
   },
@@ -8933,13 +8933,13 @@
    "url": "https://allegro.pl/oferta/19210170286",
    "sku": "",
    "avg": 4.93,
-   "reviews": 12374,
+   "reviews": 12376,
    "dist": {
     "1": 96,
     "2": 28,
     "3": 66,
     "4": 310,
-    "5": 11874
+    "5": 11876
    },
    "salesBand": "10-49"
   }
