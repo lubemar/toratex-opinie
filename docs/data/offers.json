@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:46:19Z",
+ "updated": "2026-12-26T16:45:50Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -4320,23 +4320,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "18013717234",
-   "name": "POŚCIEL BAWEŁNIANA 180x200 KOMPLET + 2 poszewki 50X70 JAKOŚĆ HOTELOWA zamek",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18013717234",
-   "sku": "LN042",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "18006796139",
    "name": "POŚCIEL BAWEŁNIANA 180x200 KOMPLET + 2 poszewki 70x80 zestaw HOTELOWY zamek",
    "shop": "toratex_pl",
@@ -4728,23 +4711,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "16371558395",
-   "name": "POŚCIEL 180X200 KOMPLET + 2 POSZEWKI 50X70 BAWEŁNIANA HOTELOWA BIAŁA SIMPLE",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/16371558395",
-   "sku": "LN066 SIMPLE",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "16369717755",
    "name": "POŚCIEL 160X200 KOMPLET + 2 POSZEWKI 50X70 BAWEŁNIANA HOTELOWA SUPREME",
    "shop": "TORATEX",
@@ -4767,23 +4733,6 @@
    "shop": "TORATEX",
    "url": "https://allegro.pl/oferta/16369553219",
    "sku": "LN048",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "16369462635",
-   "name": "POŚCIEL 180X200 KOMPLET + 2 POSZEWKI 70X80 BAWEŁNIANA HOTELOWA BIAŁA SIMPLE",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/16369462635",
-   "sku": "LN062 SIMPLE",
    "avg": 5.0,
    "reviews": 1,
    "dist": {
@@ -4828,23 +4777,6 @@
     "5": 1
    },
    "salesBand": "0"
-  },
-  {
-   "offerId": "16360431242",
-   "name": "POŚCIEL BAWEŁNIANA 180X200 KOMPLET + 2 poszewki 50x70 hotelowa SUPREME",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/16360431242",
-   "sku": "LN042",
-   "avg": 5.0,
-   "reviews": 1,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 1
-   },
-   "salesBand": "1-9"
   },
   {
    "offerId": "16334016794",
@@ -5408,6 +5340,23 @@
    "salesBand": "0"
   },
   {
+   "offerId": "18013717234",
+   "name": "POŚCIEL BAWEŁNIANA 180x200 KOMPLET + 2 poszewki 50X70 JAKOŚĆ HOTELOWA zamek",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18013717234",
+   "sku": "LN042",
+   "avg": 5.0,
+   "reviews": 2,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "18006650301",
    "name": "POŚCIEL BAWEŁNIANA 160x200 KOMPLET + 2 poszewki 50X70 JAKOŚĆ HOTELOWA zamek",
    "shop": "toratex_pl",
@@ -5578,6 +5527,40 @@
    "salesBand": "0"
   },
   {
+   "offerId": "16371558395",
+   "name": "POŚCIEL 180X200 KOMPLET + 2 POSZEWKI 50X70 BAWEŁNIANA HOTELOWA BIAŁA SIMPLE",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/16371558395",
+   "sku": "LN066 SIMPLE",
+   "avg": 5.0,
+   "reviews": 2,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+   },
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "16369462635",
+   "name": "POŚCIEL 180X200 KOMPLET + 2 POSZEWKI 70X80 BAWEŁNIANA HOTELOWA BIAŁA SIMPLE",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/16369462635",
+   "sku": "LN062 SIMPLE",
+   "avg": 5.0,
+   "reviews": 2,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "16360757474",
    "name": "POŚCIEL BAWEŁNIANA 160x200 zamek KOMPLET + 2 poszewki 70x80 hotelowa TORA",
    "shop": "TORATEX",
@@ -5593,6 +5576,23 @@
     "5": 2
    },
    "salesBand": "0"
+  },
+  {
+   "offerId": "16360431242",
+   "name": "POŚCIEL BAWEŁNIANA 180X200 KOMPLET + 2 poszewki 50x70 hotelowa SUPREME",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/16360431242",
+   "sku": "LN042",
+   "avg": 5.0,
+   "reviews": 2,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+   },
+   "salesBand": "1-9"
   },
   {
    "offerId": "16360352523",
@@ -7142,23 +7142,6 @@
    "salesBand": "10-49"
   },
   {
-   "offerId": "18527563402",
-   "name": "Ręcznik TORA 30x30 100% Bawełna GRANAT zestaw 10x do twarzy rąk SPA 600GSM",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18527563402",
-   "sku": "LN033L-zestaw",
-   "avg": 5.0,
-   "reviews": 9,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 9
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "19183895269",
    "name": "Materac 90x200 cm TWARDY H4 sprężynowy kieszeniowy Antyalergiczny TORA 20cm",
    "shop": "toratex_pl",
@@ -7198,23 +7181,6 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/18952602394",
    "sku": "LN105",
-   "avg": 5.0,
-   "reviews": 9,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 9
-   },
-   "salesBand": "10-49"
-  },
-  {
-   "offerId": "18459736436",
-   "name": "Ręczniki 30x30 cm 100% BAWEŁNA do rąk twarzy 600GSM ZESTAW x10 premium SPA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18459736436",
-   "sku": "LN033L-zestaw",
    "avg": 5.0,
    "reviews": 9,
    "dist": {
@@ -7346,6 +7312,23 @@
    "salesBand": "1-9"
   },
   {
+   "offerId": "18527563402",
+   "name": "Ręcznik TORA 30x30 100% Bawełna GRANAT zestaw 10x do twarzy rąk SPA 600GSM",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/18527563402",
+   "sku": "LN033L-zestaw",
+   "avg": 5.0,
+   "reviews": 10,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 10
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "19068909539",
    "name": "Poduszka 70x80 antyalergiczna HOTELOWA 100% mikrofibra 1600g do domu TORA",
    "shop": "toratex_pl",
@@ -7378,6 +7361,23 @@
     "5": 10
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "18459736436",
+   "name": "Ręczniki 30x30 cm 100% BAWEŁNA do rąk twarzy 600GSM ZESTAW x10 premium SPA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18459736436",
+   "sku": "LN033L-zestaw",
+   "avg": 5.0,
+   "reviews": 10,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 10
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "17626682772",
@@ -7482,23 +7482,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "19239678077",
-   "name": "Dyson suszarka do włosów Supersonic GRANAT 5 AKCESORIÓW + szczotka PREZENT",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19239678077",
-   "sku": "",
-   "avg": 5.0,
-   "reviews": 11,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 11
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "17626812160",
    "name": "Kapcie pantofle męskie twarda podeszwa oddychające wytrzymałe hotelowe x10",
    "shop": "toratex_pl",
@@ -7565,6 +7548,23 @@
     "5": 12
    },
    "salesBand": "0"
+  },
+  {
+   "offerId": "19239678077",
+   "name": "Dyson suszarka do włosów Supersonic GRANAT 5 AKCESORIÓW + szczotka PREZENT",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/19239678077",
+   "sku": "",
+   "avg": 5.0,
+   "reviews": 12,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 12
+   },
+   "salesBand": "1-9"
   },
   {
    "offerId": "18488887868",
@@ -8923,23 +8923,6 @@
     "3": 7,
     "4": 7,
     "5": 254
-   },
-   "salesBand": "10-49"
-  },
-  {
-   "offerId": "19210170286",
-   "name": "Głośnik przenośny JBL GO 3 pomarańczowy 4,2 W wodoodporny BLUETOOTH hit",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19210170286",
-   "sku": "",
-   "avg": 4.93,
-   "reviews": 12376,
-   "dist": {
-    "1": 96,
-    "2": 28,
-    "3": 66,
-    "4": 310,
-    "5": 11876
    },
    "salesBand": "10-49"
   }
