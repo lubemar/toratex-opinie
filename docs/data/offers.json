@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:51:38Z",
+ "updated": "2026-12-27T17:13:32Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -781,7 +781,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18915714999",
@@ -4198,7 +4198,7 @@
     "4": 0,
     "5": 1
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18057303557",
@@ -6051,7 +6051,7 @@
     "4": 0,
     "5": 3
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "19181333682",
@@ -6394,23 +6394,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "17668236910",
-   "name": "Szlafrok MĘSKI Hotelowy SPA miękki puszysty długi z kieszeniami rozmiar L",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17668236910",
-   "sku": "LN128",
-   "avg": 5.0,
-   "reviews": 4,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 4
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "17619514619",
    "name": "Ręcznik 50x100 do rąk 100% bawełna mega chłonny miękki trwały 300 prań",
    "shop": "toratex_pl",
@@ -6715,6 +6698,23 @@
     "5": 5
    },
    "salesBand": "0"
+  },
+  {
+   "offerId": "17668236910",
+   "name": "Szlafrok MĘSKI Hotelowy SPA miękki puszysty długi z kieszeniami rozmiar L",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17668236910",
+   "sku": "LN128",
+   "avg": 5.0,
+   "reviews": 5,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 5
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "17668190356",
@@ -8621,57 +8621,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18256405995",
-   "name": "Poduszka Hotelowa 50x70 1000g 100% Bawełna Antyalergiczna",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18256405995",
-   "sku": "LN093",
-   "avg": 4.8,
-   "reviews": 40,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 1,
-    "4": 2,
-    "5": 36
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "17649306642",
-   "name": "Poduszka 50x70 antyalergiczna hotelowa na zamek KOMFORT SNU BAWEŁNA 1000g",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17649306642",
-   "sku": "LN093",
-   "avg": 4.8,
-   "reviews": 40,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 1,
-    "4": 2,
-    "5": 36
-   },
-   "salesBand": "50-99"
-  },
-  {
-   "offerId": "17215776241",
-   "name": "PODUSZKA 50x70 BAWEŁNA ANTYALERGICZNA PIKOWANA PREMIUM HOTELOWA ZAMEK",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17215776241",
-   "sku": "LN093",
-   "avg": 4.8,
-   "reviews": 40,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 1,
-    "4": 2,
-    "5": 36
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "18260334434",
    "name": "Poduszka do Spania 70x80 Hotelowa 1200g Miękka Sprężysta Komfortowa",
    "shop": "tora_official",
@@ -8723,19 +8672,70 @@
    "salesBand": "1-9"
   },
   {
+   "offerId": "18256405995",
+   "name": "Poduszka Hotelowa 50x70 1000g 100% Bawełna Antyalergiczna",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/18256405995",
+   "sku": "LN093",
+   "avg": 4.8,
+   "reviews": 41,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "5": 37
+   },
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "17649306642",
+   "name": "Poduszka 50x70 antyalergiczna hotelowa na zamek KOMFORT SNU BAWEŁNA 1000g",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17649306642",
+   "sku": "LN093",
+   "avg": 4.8,
+   "reviews": 41,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "5": 37
+   },
+   "salesBand": "50-99"
+  },
+  {
+   "offerId": "17215776241",
+   "name": "PODUSZKA 50x70 BAWEŁNA ANTYALERGICZNA PIKOWANA PREMIUM HOTELOWA ZAMEK",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/17215776241",
+   "sku": "LN093",
+   "avg": 4.8,
+   "reviews": 41,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "5": 37
+   },
+   "salesBand": "1-9"
+  },
+  {
    "offerId": "17668996138",
    "name": "Kapcie klapki pantofle męskie miękkie przepuszczające powietrze 40-43 TORA",
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/17668996138",
    "sku": "LN126",
    "avg": 4.93,
-   "reviews": 40,
+   "reviews": 41,
    "dist": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 3,
-    "5": 37
+    "5": 38
    },
    "salesBand": "10-49"
   },
@@ -8746,13 +8746,13 @@
    "url": "https://allegro.pl/oferta/17619126647",
    "sku": "LN126",
    "avg": 4.93,
-   "reviews": 40,
+   "reviews": 41,
    "dist": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 3,
-    "5": 37
+    "5": 38
    },
    "salesBand": "10-49"
   },
@@ -8763,13 +8763,13 @@
    "url": "https://allegro.pl/oferta/17533061215",
    "sku": "ZEST-LN126-10",
    "avg": 4.93,
-   "reviews": 40,
+   "reviews": 41,
    "dist": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 3,
-    "5": 37
+    "5": 38
    },
    "salesBand": "10-49"
   },
@@ -8916,13 +8916,13 @@
    "url": "https://allegro.pl/oferta/19213118862",
    "sku": "",
    "avg": 4.63,
-   "reviews": 290,
+   "reviews": 291,
    "dist": {
     "1": 21,
     "2": 1,
     "3": 7,
     "4": 7,
-    "5": 254
+    "5": 255
    },
    "salesBand": "10-49"
   }
