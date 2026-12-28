@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:42:27Z",
+ "updated": "2026-12-28T23:08:29Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -629,23 +629,6 @@
     "5": 0
    },
    "salesBand": "0"
-  },
-  {
-   "offerId": "19201818194",
-   "name": "Ręcznik 90x150 cm plażowy 100% bawełna 700GSM gruby MIĘKKI premium SPA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19201818194",
-   "sku": "LN251",
-   "avg": 0,
-   "reviews": 0,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 0
-   },
-   "salesBand": "10-49"
   },
   {
    "offerId": "19088691670",
@@ -3706,6 +3689,23 @@
     "5": 1
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "19201818194",
+   "name": "Ręcznik 90x150 cm plażowy 100% bawełna 700GSM gruby MIĘKKI premium SPA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19201818194",
+   "sku": "LN251",
+   "avg": 5.0,
+   "reviews": 1,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "19148283448",
@@ -7873,40 +7873,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "19148284830",
-   "name": "Ręcznik 40x40 cm 100% BAWEŁNA do rąk twarzy 700GSM premium SPA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/19148284830",
-   "sku": "LN237L",
-   "avg": 5.0,
-   "reviews": 16,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 16
-   },
-   "salesBand": "10-49"
-  },
-  {
-   "offerId": "18485802417",
-   "name": "Ręcznik 40x40 cm 100% BAWEŁNA do rąk twarzy 700GSM premium SPA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18485802417",
-   "sku": "LN237L",
-   "avg": 5.0,
-   "reviews": 16,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 16
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "19231102245",
    "name": "Prostownica do włosów DYSON Airstrait HT01 SUSZARKO PROSTOWNICA 2W1 fiolet",
    "shop": "TORATEX",
@@ -7924,21 +7890,38 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "19239596193",
-   "name": "Dyson prostownica do włosów Airstrait 1600W HIT PREZENT Red Velvet/Gold",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19239596193",
-   "sku": "",
-   "avg": 4.56,
-   "reviews": 18,
+   "offerId": "19148284830",
+   "name": "Ręcznik 40x40 cm 100% BAWEŁNA do rąk twarzy 700GSM premium SPA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/19148284830",
+   "sku": "LN237L",
+   "avg": 5.0,
+   "reviews": 17,
    "dist": {
-    "1": 2,
+    "1": 0,
     "2": 0,
     "3": 0,
     "4": 0,
-    "5": 16
+    "5": 17
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "18485802417",
+   "name": "Ręcznik 40x40 cm 100% BAWEŁNA do rąk twarzy 700GSM premium SPA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18485802417",
+   "sku": "LN237L",
+   "avg": 5.0,
+   "reviews": 17,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 17
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "17774211097",
@@ -8094,23 +8077,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "17736860426",
-   "name": "Poszewka na poduszkę 70x80 ANTYALERGICZNA certyfikowana bawełna 100%koperta",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17736860426",
-   "sku": "LN106",
-   "avg": 5.0,
-   "reviews": 21,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 21
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "18187585355",
    "name": "Poduszka 40x40 Bawełna 100% Pikowana SoftCloud 330g Antyalergiczna",
    "shop": "tora_official",
@@ -8209,6 +8175,23 @@
     "3": 0,
     "4": 1,
     "5": 21
+   },
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "17736860426",
+   "name": "Poszewka na poduszkę 70x80 ANTYALERGICZNA certyfikowana bawełna 100%koperta",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17736860426",
+   "sku": "LN106",
+   "avg": 5.0,
+   "reviews": 22,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 22
    },
    "salesBand": "10-49"
   },
@@ -8570,23 +8553,6 @@
    "salesBand": "10-49"
   },
   {
-   "offerId": "17607027219",
-   "name": "Ręcznik 30x30 cm biały do rąk twarzy ciała 100% bawełna chłonny miękki SPA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17607027219",
-   "sku": "LN032",
-   "avg": 4.95,
-   "reviews": 39,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 2,
-    "5": 37
-   },
-   "salesBand": "100+"
-  },
-  {
    "offerId": "19148289151",
    "name": "Poszewka na poduszkę 50x70 100% bawełna ADAMASZEK piękne paski hotelowe",
    "shop": "toratex_pl",
@@ -8672,6 +8638,23 @@
    "salesBand": "1-9"
   },
   {
+   "offerId": "17607027219",
+   "name": "Ręcznik 30x30 cm biały do rąk twarzy ciała 100% bawełna chłonny miękki SPA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17607027219",
+   "sku": "LN032",
+   "avg": 4.95,
+   "reviews": 40,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 38
+   },
+   "salesBand": "100+"
+  },
+  {
    "offerId": "18256405995",
    "name": "Poduszka Hotelowa 50x70 1000g 100% Bawełna Antyalergiczna",
    "shop": "tora_official",
@@ -8703,7 +8686,7 @@
     "4": 2,
     "5": 37
    },
-   "salesBand": "50-99"
+   "salesBand": "10-49"
   },
   {
    "offerId": "17215776241",
@@ -8825,23 +8808,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "19239636716",
-   "name": "Prostownica Dyson Airstrait HT01 AERODYNAMICZNA Granat/Miedź + mata",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19239636716",
-   "sku": "",
-   "avg": 4.77,
-   "reviews": 56,
-   "dist": {
-    "1": 2,
-    "2": 1,
-    "3": 0,
-    "4": 2,
-    "5": 51
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "19230783031",
    "name": "Dyson suszarka do włosów Supersonic GRANAT 5 AKCESORIÓW + szczotka PREZENT",
    "shop": "TORATEX",
@@ -8916,13 +8882,13 @@
    "url": "https://allegro.pl/oferta/19213118862",
    "sku": "",
    "avg": 4.63,
-   "reviews": 291,
+   "reviews": 293,
    "dist": {
     "1": 21,
     "2": 1,
     "3": 7,
     "4": 7,
-    "5": 255
+    "5": 257
    },
    "salesBand": "10-49"
   }
