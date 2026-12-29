@@ -1,8 +1,8 @@
 {
- "lastSuccess": "2026-12-28T23:08:29Z",
- "lastRun": "2026-12-28T23:06:35Z",
- "offersChecked": 523,
- "lastDeltas": 6,
+ "lastSuccess": "2026-12-29T11:52:30Z",
+ "lastRun": "2026-12-29T11:50:43Z",
+ "offersChecked": 521,
+ "lastDeltas": 8,
  "lastNewReviews": 0,
  "apifyUsage": [
   {
@@ -18,7 +18,7 @@
    "pct": 35.6
   }
  ],
- "pendingOffers": 5,
+ "pendingOffers": 13,
  "lastTier2": "2026-12-27",
  "tier2Paused": false,
  "blockedOffers": 15
