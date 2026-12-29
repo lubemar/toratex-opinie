@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:52:30Z",
+ "updated": "2026-12-29T19:27:31Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -1223,7 +1223,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18523934131",
@@ -1478,7 +1478,7 @@
     "4": 0,
     "5": 0
    },
-   "salesBand": "1-9"
+   "salesBand": "0"
   },
   {
    "offerId": "18505408976",
@@ -3943,7 +3943,7 @@
     "4": 0,
     "5": 1
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18523941895",
@@ -6496,23 +6496,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "18357334870",
-   "name": "Materac 160x200 Sprężynowy Kieszeniowy Twardy 25cm 7 Stref Zdrowy Sen",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18357334870",
-   "sku": "MTP4",
-   "avg": 5.0,
-   "reviews": 5,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 5
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "19148287961",
    "name": "Materac 160x200 H3 H4 Dwustronny Sprężynowo kieszeniowy Antyalergiczny 30cm",
    "shop": "toratex_pl",
@@ -6569,23 +6552,6 @@
    "shop": "toratex_pl",
    "url": "https://allegro.pl/oferta/18075547708",
    "sku": "LN001",
-   "avg": 5.0,
-   "reviews": 5,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 5
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "18034816945",
-   "name": "Materac 160x200 H5 TWARDY Sprężynowy Kieszeniowy ANTYALERGICZNY Tora 25cm",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18034816945",
-   "sku": "MTP4",
    "avg": 5.0,
    "reviews": 5,
    "dist": {
@@ -6802,6 +6768,23 @@
    "salesBand": "1-9"
   },
   {
+   "offerId": "18357334870",
+   "name": "Materac 160x200 Sprężynowy Kieszeniowy Twardy 25cm 7 Stref Zdrowy Sen",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/18357334870",
+   "sku": "MTP4",
+   "avg": 5.0,
+   "reviews": 6,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 6
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "18354899731",
    "name": "Materac 140x200 Sprężynowy Kieszeniowy TWARDY 7 Stref PREMIUM",
    "shop": "tora_official",
@@ -6834,6 +6817,23 @@
     "5": 6
    },
    "salesBand": "10-49"
+  },
+  {
+   "offerId": "18034816945",
+   "name": "Materac 160x200 H5 TWARDY Sprężynowy Kieszeniowy ANTYALERGICZNY Tora 25cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18034816945",
+   "sku": "MTP4",
+   "avg": 5.0,
+   "reviews": 6,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 6
+   },
+   "salesBand": "1-9"
   },
   {
    "offerId": "18034680307",
@@ -7312,23 +7312,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18527563402",
-   "name": "Ręcznik TORA 30x30 100% Bawełna GRANAT zestaw 10x do twarzy rąk SPA 600GSM",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18527563402",
-   "sku": "LN033L-zestaw",
-   "avg": 5.0,
-   "reviews": 10,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 10
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "19068909539",
    "name": "Poduszka 70x80 antyalergiczna HOTELOWA 100% mikrofibra 1600g do domu TORA",
    "shop": "toratex_pl",
@@ -7361,23 +7344,6 @@
     "5": 10
    },
    "salesBand": "1-9"
-  },
-  {
-   "offerId": "18459736436",
-   "name": "Ręczniki 30x30 cm 100% BAWEŁNA do rąk twarzy 600GSM ZESTAW x10 premium SPA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18459736436",
-   "sku": "LN033L-zestaw",
-   "avg": 5.0,
-   "reviews": 10,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 10
-   },
-   "salesBand": "10-49"
   },
   {
    "offerId": "17626682772",
@@ -7480,6 +7446,40 @@
     "5": 10
    },
    "salesBand": "0"
+  },
+  {
+   "offerId": "18527563402",
+   "name": "Ręcznik TORA 30x30 100% Bawełna GRANAT zestaw 10x do twarzy rąk SPA 600GSM",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/18527563402",
+   "sku": "LN033L-zestaw",
+   "avg": 5.0,
+   "reviews": 11,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 11
+   },
+   "salesBand": "0"
+  },
+  {
+   "offerId": "18459736436",
+   "name": "Ręczniki 30x30 cm 100% BAWEŁNA do rąk twarzy 600GSM ZESTAW x10 premium SPA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18459736436",
+   "sku": "LN033L-zestaw",
+   "avg": 5.0,
+   "reviews": 11,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 11
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "17626812160",
@@ -8077,91 +8077,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "18187585355",
-   "name": "Poduszka 40x40 Bawełna 100% Pikowana SoftCloud 330g Antyalergiczna",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18187585355",
-   "sku": "LN092",
-   "avg": 4.82,
-   "reviews": 22,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 21
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "17649443987",
-   "name": "Poduszka 40x40 JASIEK 100% bawełna antyalergiczna hotelowa KOMFORT SNU 330g",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17649443987",
-   "sku": "LN092",
-   "avg": 4.82,
-   "reviews": 22,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 21
-   },
-   "salesBand": "50-99"
-  },
-  {
-   "offerId": "17637712571",
-   "name": "Jasiek 40x40 poduszka mała ANTYALERGICZNA wygodna profilowana 330g",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17637712571",
-   "sku": "LN092",
-   "avg": 4.82,
-   "reviews": 22,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 21
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "17507401035",
-   "name": "PODUSZKA 40X40 jasiek ANTYALERGICZNA bawełna PIKOWANA premium HOTELOWA",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17507401035",
-   "sku": "ZEST-LN092",
-   "avg": 4.82,
-   "reviews": 22,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 21
-   },
-   "salesBand": "10-49"
-  },
-  {
-   "offerId": "17346712602",
-   "name": "PODUSZKA 40x40 ANTYALERGICZNA BAWEŁNA PIKOWANA PREMIUM HOTELOWA",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/17346712602",
-   "sku": "LN092 SUPREME",
-   "avg": 4.82,
-   "reviews": 22,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 21
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "18952633104",
    "name": "Poszewka na poduszkę 50x70 ANTYALERGICZNA 100% bawełna TORA",
    "shop": "toratex_pl",
@@ -8211,6 +8126,91 @@
     "5": 22
    },
    "salesBand": "10-49"
+  },
+  {
+   "offerId": "18187585355",
+   "name": "Poduszka 40x40 Bawełna 100% Pikowana SoftCloud 330g Antyalergiczna",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/18187585355",
+   "sku": "LN092",
+   "avg": 4.83,
+   "reviews": 23,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 22
+   },
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "17649443987",
+   "name": "Poduszka 40x40 JASIEK 100% bawełna antyalergiczna hotelowa KOMFORT SNU 330g",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17649443987",
+   "sku": "LN092",
+   "avg": 4.83,
+   "reviews": 23,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 22
+   },
+   "salesBand": "50-99"
+  },
+  {
+   "offerId": "17637712571",
+   "name": "Jasiek 40x40 poduszka mała ANTYALERGICZNA wygodna profilowana 330g",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17637712571",
+   "sku": "LN092",
+   "avg": 4.83,
+   "reviews": 23,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 22
+   },
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "17507401035",
+   "name": "PODUSZKA 40X40 jasiek ANTYALERGICZNA bawełna PIKOWANA premium HOTELOWA",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/17507401035",
+   "sku": "ZEST-LN092",
+   "avg": 4.83,
+   "reviews": 23,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 22
+   },
+   "salesBand": "10-49"
+  },
+  {
+   "offerId": "17346712602",
+   "name": "PODUSZKA 40x40 ANTYALERGICZNA BAWEŁNA PIKOWANA PREMIUM HOTELOWA",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/17346712602",
+   "sku": "LN092 SUPREME",
+   "avg": 4.83,
+   "reviews": 23,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 22
+   },
+   "salesBand": "1-9"
   },
   {
    "offerId": "19247779476",
@@ -8329,7 +8329,7 @@
     "4": 0,
     "5": 23
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18931396451",
@@ -8791,23 +8791,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "19230783031",
-   "name": "Dyson suszarka do włosów Supersonic GRANAT 5 AKCESORIÓW + szczotka PREZENT",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19230783031",
-   "sku": "hd01",
-   "avg": 4.75,
-   "reviews": 72,
-   "dist": {
-    "1": 3,
-    "2": 0,
-    "3": 2,
-    "4": 2,
-    "5": 65
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "18602647349",
    "name": "Popielniczka śmietnik kosz ogrodowy stal nierdzewna z WIADERKIEM 2w1 30L",
    "shop": "toratex_pl",
@@ -8848,13 +8831,13 @@
    "url": "https://allegro.pl/oferta/19213118862",
    "sku": "",
    "avg": 4.63,
-   "reviews": 293,
+   "reviews": 295,
    "dist": {
     "1": 21,
     "2": 1,
     "3": 7,
     "4": 7,
-    "5": 257
+    "5": 259
    },
    "salesBand": "10-49"
   }
