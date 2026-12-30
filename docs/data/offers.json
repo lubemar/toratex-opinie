@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:27:31Z",
+ "updated": "2026-12-30T11:30:27Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -177,23 +177,6 @@
    "shop": "tora_official",
    "url": "https://allegro.pl/oferta/18530073766",
    "sku": "MV2",
-   "avg": 0,
-   "reviews": 0,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 0
-   },
-   "salesBand": "0"
-  },
-  {
-   "offerId": "18529959565",
-   "name": "Materac ROYAL 120x200 H5 Premium 30cm +TOPPER kieszeniowy jednostronny TORA",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18529959565",
-   "sku": "MR2",
    "avg": 0,
    "reviews": 0,
    "dist": {
@@ -2518,23 +2501,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "17871702301",
-   "name": "Materac 120x200 cm Twardy H5 Sprężynowy kieszeniowy z Topperem TORA 30 cm",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17871702301",
-   "sku": "MR2",
-   "avg": 0,
-   "reviews": 0,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 0
-   },
-   "salesBand": "0"
-  },
-  {
    "offerId": "17780242984",
    "name": "Poszwa 200x200 na kołdrę 100% BAWEŁNA certyfikowana Trwała zakładka",
    "shop": "toratex_pl",
@@ -3504,6 +3470,23 @@
    "salesBand": "0"
   },
   {
+   "offerId": "18529959565",
+   "name": "Materac ROYAL 120x200 H5 Premium 30cm +TOPPER kieszeniowy jednostronny TORA",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/18529959565",
+   "sku": "MR2",
+   "avg": 5.0,
+   "reviews": 1,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+   },
+   "salesBand": "0"
+  },
+  {
    "offerId": "18527362525",
    "name": "Ręcznik TORA 70x140 100% Bawełna BALANCE do ciała KĄPIELOWY 400GSM",
    "shop": "tora_official",
@@ -4437,6 +4420,23 @@
     "5": 1
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "17871702301",
+   "name": "Materac 120x200 cm Twardy H5 Sprężynowy kieszeniowy z Topperem TORA 30 cm",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17871702301",
+   "sku": "MR2",
+   "avg": 5.0,
+   "reviews": 1,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+   },
+   "salesBand": "0"
   },
   {
    "offerId": "17770569647",
@@ -6204,7 +6204,7 @@
     "4": 0,
     "5": 4
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18823601749",
@@ -6853,23 +6853,6 @@
    "salesBand": "0"
   },
   {
-   "offerId": "17811949361",
-   "name": "Komplet pościeli 160x200 50x70 x2 zestaw adamaszek paski bawełna hotelowa",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17811949361",
-   "sku": "LN191",
-   "avg": 5.0,
-   "reviews": 6,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 6
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "17780718452",
    "name": "Pokrowiec na materac 90x200 ochraniacz WODOODPORNY nakładka pikowana",
    "shop": "toratex_pl",
@@ -6953,6 +6936,23 @@
     "5": 5
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "17811949361",
+   "name": "Komplet pościeli 160x200 50x70 x2 zestaw adamaszek paski bawełna hotelowa",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17811949361",
+   "sku": "LN191",
+   "avg": 5.0,
+   "reviews": 7,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 7
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "17666054578",
@@ -7873,23 +7873,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "19231102245",
-   "name": "Prostownica do włosów DYSON Airstrait HT01 SUSZARKO PROSTOWNICA 2W1 fiolet",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19231102245",
-   "sku": "",
-   "avg": 5.0,
-   "reviews": 16,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 16
-   },
-   "salesBand": "1-9"
-  },
-  {
    "offerId": "19148284830",
    "name": "Ręcznik 40x40 cm 100% BAWEŁNA do rąk twarzy 700GSM premium SPA",
    "shop": "toratex_pl",
@@ -7988,23 +7971,6 @@
     "3": 0,
     "4": 0,
     "5": 18
-   },
-   "salesBand": "10-49"
-  },
-  {
-   "offerId": "19228157902",
-   "name": "Dyson suszarka do włosów Supersonic Nural HIT 5 AKCESORIÓW śliwkowa HD16",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19228157902",
-   "sku": "",
-   "avg": 5.0,
-   "reviews": 19,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 19
    },
    "salesBand": "10-49"
   },
@@ -8457,13 +8423,13 @@
    "url": "https://allegro.pl/oferta/19148290022",
    "sku": "LN017",
    "avg": 4.97,
-   "reviews": 30,
+   "reviews": 31,
    "dist": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 1,
-    "5": 29
+    "5": 30
    },
    "salesBand": "100+"
   },
@@ -8570,57 +8536,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18260334434",
-   "name": "Poduszka do Spania 70x80 Hotelowa 1200g Miękka Sprężysta Komfortowa",
-   "shop": "tora_official",
-   "url": "https://allegro.pl/oferta/18260334434",
-   "sku": "LN018",
-   "avg": 4.88,
-   "reviews": 40,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 0,
-    "4": 1,
-    "5": 38
-   },
-   "salesBand": "1-9"
-  },
-  {
-   "offerId": "17702908317",
-   "name": "Poduszka 70x80 antyalergiczna hotelowa komfortowa średnie podparcie 1200g",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/17702908317",
-   "sku": "LN018",
-   "avg": 4.88,
-   "reviews": 40,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 0,
-    "4": 1,
-    "5": 38
-   },
-   "salesBand": "100+"
-  },
-  {
-   "offerId": "16003362238",
-   "name": "PODUSZKA 70X80CM ANTYALERGICZNA HOTELOWA GRUBA CLASSIC",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/16003362238",
-   "sku": "LN018 CLASSIC",
-   "avg": 4.88,
-   "reviews": 40,
-   "dist": {
-    "1": 1,
-    "2": 0,
-    "3": 0,
-    "4": 1,
-    "5": 38
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "17607027219",
    "name": "Ręcznik 30x30 cm biały do rąk twarzy ciała 100% bawełna chłonny miękki SPA",
    "shop": "toratex_pl",
@@ -8687,6 +8602,57 @@
     "5": 37
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "18260334434",
+   "name": "Poduszka do Spania 70x80 Hotelowa 1200g Miękka Sprężysta Komfortowa",
+   "shop": "tora_official",
+   "url": "https://allegro.pl/oferta/18260334434",
+   "sku": "LN018",
+   "avg": 4.88,
+   "reviews": 41,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 39
+   },
+   "salesBand": "1-9"
+  },
+  {
+   "offerId": "17702908317",
+   "name": "Poduszka 70x80 antyalergiczna hotelowa komfortowa średnie podparcie 1200g",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17702908317",
+   "sku": "LN018",
+   "avg": 4.88,
+   "reviews": 41,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 39
+   },
+   "salesBand": "100+"
+  },
+  {
+   "offerId": "16003362238",
+   "name": "PODUSZKA 70X80CM ANTYALERGICZNA HOTELOWA GRUBA CLASSIC",
+   "shop": "TORATEX",
+   "url": "https://allegro.pl/oferta/16003362238",
+   "sku": "LN018 CLASSIC",
+   "avg": 4.88,
+   "reviews": 41,
+   "dist": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 39
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "17668996138",
@@ -8788,7 +8754,7 @@
     "4": 2,
     "5": 40
    },
-   "salesBand": "0"
+   "salesBand": "1-9"
   },
   {
    "offerId": "18602647349",
