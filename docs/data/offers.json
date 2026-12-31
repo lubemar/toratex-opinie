@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:46:58Z",
+ "updated": "2026-12-31T19:18:33Z",
  "offers": [
   {
    "offerId": "19203078036",
@@ -5082,7 +5082,7 @@
     "4": 0,
     "5": 2
    },
-   "salesBand": "1-9"
+   "salesBand": "10-49"
   },
   {
    "offerId": "18489115804",
@@ -7567,23 +7567,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18488887868",
-   "name": "Prześcieradło gumka 4 rogi 160x200x25 hotelowe 100% bawełna wytrzymałe TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18488887868",
-   "sku": "LN003B",
-   "avg": 5.0,
-   "reviews": 13,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 13
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "18253512780",
    "name": "Poduszka 40x40 Bawełna 100% Pikowana SoftCloud 500g Antyalergiczna",
    "shop": "tora_official",
@@ -7650,6 +7633,23 @@
     "5": 13
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "18488887868",
+   "name": "Prześcieradło gumka 4 rogi 160x200x25 hotelowe 100% bawełna wytrzymałe TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18488887868",
+   "sku": "LN003B",
+   "avg": 5.0,
+   "reviews": 14,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 14
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "18618247638",
@@ -7924,23 +7924,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "19239596193",
-   "name": "Dyson prostownica do włosów Airstrait 1600W HIT PREZENT Red Velvet/Gold",
-   "shop": "TORATEX",
-   "url": "https://allegro.pl/oferta/19239596193",
-   "sku": "",
-   "avg": 4.56,
-   "reviews": 18,
-   "dist": {
-    "1": 2,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 16
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "17774211097",
    "name": "Ręcznik do kąpieli Ręczniki GRUBE BAWEŁNA 600GSM 3 ROZMIARY 8 SZT",
    "shop": "toratex_pl",
@@ -8014,10 +7997,10 @@
    "shop": "TORATEX",
    "url": "https://allegro.pl/oferta/19228157902",
    "sku": "",
-   "avg": 5.0,
-   "reviews": 19,
+   "avg": 4.8,
+   "reviews": 20,
    "dist": {
-    "1": 0,
+    "1": 1,
     "2": 0,
     "3": 0,
     "4": 0,
@@ -8383,23 +8366,6 @@
    "salesBand": "1-9"
   },
   {
-   "offerId": "18789000876",
-   "name": "Poduszka 70x80 100% bawełna 1600g HOTELOWA wysoka biała TORA",
-   "shop": "toratex_pl",
-   "url": "https://allegro.pl/oferta/18789000876",
-   "sku": "LN097",
-   "avg": 4.92,
-   "reviews": 26,
-   "dist": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 2,
-    "5": 24
-   },
-   "salesBand": "10-49"
-  },
-  {
    "offerId": "17931116022",
    "name": "Kapcie klapki pantofle unisex rozm 40-43 przepuszczające powietrze otwarte",
    "shop": "toratex_pl",
@@ -8415,6 +8381,23 @@
     "5": 25
    },
    "salesBand": "1-9"
+  },
+  {
+   "offerId": "18789000876",
+   "name": "Poduszka 70x80 100% bawełna 1600g HOTELOWA wysoka biała TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18789000876",
+   "sku": "LN097",
+   "avg": 4.85,
+   "reviews": 27,
+   "dist": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "5": 24
+   },
+   "salesBand": "10-49"
   },
   {
    "offerId": "19148285134",
