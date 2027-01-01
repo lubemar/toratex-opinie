@@ -1,17 +1,17 @@
 {
- "lastRun": "2026-12-31T19:14:47Z",
+ "lastRun": "2027-01-01T11:59:03Z",
  "auth": {
   "tora_official": {
-   "lastRotation": "2026-12-31T19:14:52Z",
-   "lastRefreshOk": "2026-12-31T19:14:52Z"
+   "lastRotation": "2027-01-01T11:59:04Z",
+   "lastRefreshOk": "2027-01-01T11:59:04Z"
   },
   "toratex_pl": {
-   "lastRotation": "2026-12-31T19:15:13Z",
-   "lastRefreshOk": "2026-12-31T19:15:13Z"
+   "lastRotation": "2027-01-01T11:59:20Z",
+   "lastRefreshOk": "2027-01-01T11:59:20Z"
   },
   "TORATEX": {
-   "lastRotation": "2026-12-31T19:16:44Z",
-   "lastRefreshOk": "2026-12-31T19:16:44Z"
+   "lastRotation": "2027-01-01T12:00:28Z",
+   "lastRefreshOk": "2027-01-01T12:00:28Z"
   }
  },
  "apifyUsage": [
@@ -23,20 +23,20 @@
   },
   {
    "token": 2,
-   "usedUsd": 2.16,
+   "usedUsd": 2.21,
    "limitUsd": 5.0,
-   "pct": 43.1
+   "pct": 44.1
   }
  ],
- "lastSuccess": "2026-12-31T19:18:33Z",
+ "lastSuccess": "2027-01-01T12:01:42Z",
  "offersChecked": 521,
  "lastDeltas": 3,
- "lastNewReviews": 4,
+ "lastNewReviews": 2,
  "digestSent": "2026-12-28",
- "tier2Date": "2026-12-31",
+ "tier2Date": "2027-01-01",
  "emptyStreak": 0,
- "pendingOffers": 8,
- "apifyWarn_1": "2026-12",
+ "pendingOffers": 3,
+ "apifyWarn_1": "2027-01",
  "blockedOffers": {
   "19210170286": {
    "reason": "ponad 200 ocen (12367) — produkt ogolnodostepny",

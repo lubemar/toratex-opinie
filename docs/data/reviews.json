@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-31T19:18:32Z",
+ "updated": "2027-01-01T12:01:39Z",
  "reviews": [
+  {
+   "id": "6b3794728ed7ae160777df9d",
+   "offerId": "18523737210",
+   "offerName": "Poszewka na kołdrę 140x200 100% BAWEŁNA Poszwa hotelowa Gęstość 200TC TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18523737210",
+   "rating": 5.0,
+   "content": "Bardzo dobra jakość.",
+   "author": "e...4",
+   "date": "2027-01-01T11:56:34Z",
+   "pros": "",
+   "cons": "",
+   "sku": "LN108B",
+   "ean": "",
+   "firstSeen": "2027-01-01T12:01:39Z"
+  },
+  {
+   "id": "6b3675f387c086d79cc9dc44",
+   "offerId": "18789000876",
+   "offerName": "Poduszka 70x80 100% bawełna 1600g HOTELOWA wysoka biała TORA",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/18789000876",
+   "rating": 3.0,
+   "content": "Poduszka nie warta ceny. To samo miałem z marketu za 50zł. Robi się z niej placek tak jak i z poduszek marketowych. Myślałem że ta będzie lepszej jakości.",
+   "author": "t...k",
+   "date": "2026-12-31T15:34:11Z",
+   "pros": "Brak",
+   "cons": "Cena, jakość",
+   "sku": "LN097",
+   "ean": "",
+   "firstSeen": "2027-01-01T12:01:39Z"
+  },
   {
    "id": "6b36704287c086d79cc9dafa",
    "offerId": "18488887868",
