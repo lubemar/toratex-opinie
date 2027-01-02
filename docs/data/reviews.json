@@ -1,6 +1,22 @@
 {
- "updated": "2027-01-01T19:33:25Z",
+ "updated": "2027-01-02T11:01:19Z",
  "reviews": [
+  {
+   "id": "6b3806be5125ad9790239863",
+   "offerId": "17649517391",
+   "offerName": "Poduszka 50x70 hotelowa 100% mikrofibra miękka puszysta komfort 1250g",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17649517391",
+   "rating": 5.0,
+   "content": "Świetna poduszka, konkretnie \"nadziana\"",
+   "author": "b...5",
+   "date": "2027-01-01T20:04:14Z",
+   "pros": "",
+   "cons": "",
+   "sku": "LN099",
+   "ean": "",
+   "firstSeen": "2027-01-02T11:01:19Z"
+  },
   {
    "id": "6b3794728ed7ae160777df9d",
    "offerId": "18523737210",
@@ -80,6 +96,22 @@
    "sku": "MV5",
    "ean": "",
    "firstSeen": "2026-12-31T19:18:32Z"
+  },
+  {
+   "id": "6b35077f535c06cb087c3583",
+   "offerId": "17702908317",
+   "offerName": "Poduszka 70x80 antyalergiczna hotelowa komfortowa średnie podparcie 1200g",
+   "shop": "toratex_pl",
+   "url": "https://allegro.pl/oferta/17702908317",
+   "rating": 1.0,
+   "content": "Beznadziejna. Odradzam kupować poduszkę. Jest tak płaska, że poprzednia, którą wymieniasz ma więcej wypełnienia niż ta. Każda na targu jaką kupicie będzie lepsza niż ta. Zastanów się przed kupnem bo chyba nie zwrócisz ze względów higienicznych.",
+   "author": "C...5",
+   "date": "2026-12-30T13:30:39Z",
+   "pros": "Miękka",
+   "cons": "Płaska",
+   "sku": "LN018",
+   "ean": "",
+   "firstSeen": "2027-01-02T11:01:19Z"
   },
   {
    "id": "6b34f16d5125ad9790230dba",
